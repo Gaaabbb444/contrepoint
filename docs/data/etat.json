@@ -1,5 +1,5 @@
 {
- "derniere_execution_utc": "2026-11-28T13:37:56Z",
+ "derniere_execution_utc": "2026-11-29T13:47:50Z",
  "donnees": {
   "performance_derniere_seance": "2026-11-27",
   "performance_provisoire": false,
@@ -9,81 +9,75 @@
   "performance": {
    "statut": "ok",
    "message": "5 ETF, séance du 2026-11-27, 1429 séances communes",
-   "derniere_reussite_utc": "2026-11-28T13:37:56Z"
+   "derniere_reussite_utc": "2026-11-29T13:47:50Z"
   },
   "secteurs": {
    "statut": "ok",
    "message": "4 compositions, 4 mesures d'effet sectoriel",
-   "derniere_reussite_utc": "2026-11-28T13:37:56Z"
+   "derniere_reussite_utc": "2026-11-29T13:47:50Z"
   },
   "sentiment": {
    "statut": "ok",
    "message": "journée du 2026-11-27 : marche neutre (solde 1.9, n=156), esg neutre (solde 9.3, n=43)",
-   "derniere_reussite_utc": "2026-11-28T13:37:56Z"
+   "derniere_reussite_utc": "2026-11-29T13:47:50Z"
   },
   "parallele": {
    "statut": "ok",
    "message": "25 / 60 jours exploitables (estimation : 2027-01-21)",
-   "derniere_reussite_utc": "2026-11-28T13:37:56Z"
+   "derniere_reussite_utc": "2026-11-29T13:47:50Z"
   },
   "synthese": {
    "statut": "ok",
    "message": "Humeur du marché : neutre le vendredi 27/11 (solde +2, marge ±14, 156 articles). Sur les 5 dernières journées de bourse : 3 négatives, 2 neutres. Actualité ESG : neutre le vendredi 27/11 (solde +9, marge ±18, 43 articles). Sur 5 séances, l'ETF World SRI surperforme le MSCI World de 0,6 point (+4,2 %",
-   "derniere_reussite_utc": "2026-11-28T13:37:56Z"
+   "derniere_reussite_utc": "2026-11-29T13:47:50Z"
   }
  },
  "tout_va_bien": true,
  "alertes_24h": [
   {
-   "horodatage_utc": "2026-11-28 13:37:54",
+   "horodatage_utc": "2026-11-29 13:47:47",
    "etape": "secteurs:msci_world",
    "statut": "avertissement",
    "message": "composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/251882/ishares-core-msci-world-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe"
   },
   {
-   "horodatage_utc": "2026-11-28 13:37:54",
+   "horodatage_utc": "2026-11-29 13:47:47",
    "etape": "secteurs:screened",
    "statut": "avertissement",
    "message": "composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/305419/ishares-msci-world-screened-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe"
   },
   {
-   "horodatage_utc": "2026-11-28 13:37:54",
+   "horodatage_utc": "2026-11-29 13:47:47",
    "etape": "secteurs:sri",
    "statut": "avertissement",
    "message": "composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/290846/ishares-msci-world-sri-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe"
   },
   {
-   "horodatage_utc": "2026-11-28 13:37:54",
+   "horodatage_utc": "2026-11-29 13:47:48",
    "etape": "secteurs:paris",
    "statut": "avertissement",
    "message": "composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/318383/ishares-msci-world-paris-aligned-climate-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe"
   },
   {
-   "horodatage_utc": "2026-11-28 13:37:56",
+   "horodatage_utc": "2026-11-29 13:47:50",
    "etape": "sentiment",
    "statut": "avertissement",
    "message": "Bloomberg pèse 47.0 % du groupe marche sur 20 séances (plafond de 25 % dépassé)"
   },
   {
-   "horodatage_utc": "2026-11-27 14:22:00",
-   "etape": "sentiment",
-   "statut": "avertissement",
-   "message": "Bloomberg pèse 47.7 % du groupe marche sur 20 séances (plafond de 25 % dépassé)"
-  },
-  {
-   "horodatage_utc": "2026-11-27 23:37:08",
+   "horodatage_utc": "2026-11-28 17:41:44",
    "etape": "flux:Guardian Business",
    "statut": "avertissement",
    "message": "flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
   },
   {
-   "horodatage_utc": "2026-11-27 23:37:08",
+   "horodatage_utc": "2026-11-28 17:41:44",
    "etape": "flux:Guardian Economics",
    "statut": "avertissement",
    "message": "flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss"
   },
   {
-   "horodatage_utc": "2026-11-27 23:37:09",
+   "horodatage_utc": "2026-11-28 17:41:45",
    "etape": "flux:Euronews Business",
    "statut": "avertissement",
    "message": "flux indisponible : 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=vertical&name=business"
