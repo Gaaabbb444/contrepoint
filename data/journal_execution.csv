@@ -799,3 +799,8 @@
 2026-12-01 23:12:38,sentiment,ok,"journée du 2026-12-01 : marche neutre (solde 0.0, n=79), esg signal insuffisant (solde 29.2, n=24)"
 2026-12-01 23:12:38,parallele,ok,25 / 60 jours exploitables (estimation : 2027-01-25)
 2026-12-01 23:12:38,synthese,ok,"Humeur du marché : neutre le mardi 01/12 (solde 0, marge ±20, 79 articles) — journée partiellement relevée. Sur les 5 dernières journées de bourse : 2 négatives, 3 neutres. Actualité ESG le mardi 01/12 : signal insuffisant (24 articles) — journée partiellement relevée. Sur 5 séances, l'ETF World SRI"
+2026-12-02 03:12:02,flux:Guardian Business,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss
+2026-12-02 03:12:02,flux:Guardian Economics,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+2026-12-02 03:12:03,flux:Euronews Business,avertissement,flux indisponible : 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=vertical&name=business
+2026-12-02 03:12:04,flux:ESG News,avertissement,flux indisponible : 500 Server Error: Internal Server Error for url: https://esgnews.com/feed/
+2026-12-02 03:12:24,collecte_titres,ok,"282 articles lus, 88 doublons, 194 nouveaux {'marche': 135, 'esg': 59}, 4 flux en panne"
