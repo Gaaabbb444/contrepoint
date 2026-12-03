@@ -804,3 +804,7 @@
 2026-12-02 03:12:03,flux:Euronews Business,avertissement,flux indisponible : 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=vertical&name=business
 2026-12-02 03:12:04,flux:ESG News,avertissement,flux indisponible : 500 Server Error: Internal Server Error for url: https://esgnews.com/feed/
 2026-12-02 03:12:24,collecte_titres,ok,"282 articles lus, 88 doublons, 194 nouveaux {'marche': 135, 'esg': 59}, 4 flux en panne"
+2026-12-03 02:46:43,flux:Guardian Business,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss
+2026-12-03 02:46:43,flux:Guardian Economics,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+2026-12-03 02:46:43,flux:Euronews Business,avertissement,flux indisponible : 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=vertical&name=business
+2026-12-03 02:46:59,collecte_titres,ok,"268 articles lus, 85 doublons, 183 nouveaux {'marche': 134, 'esg': 49}, 3 flux en panne"
