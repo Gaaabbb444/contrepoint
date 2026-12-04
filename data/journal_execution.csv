@@ -818,3 +818,7 @@
 2026-12-03 04:21:02,sentiment,ok,"journée du 2026-12-02 : marche neutre (solde -12.2, n=139), esg positif (solde 28.3, n=60)"
 2026-12-03 04:21:02,parallele,ok,25 / 60 jours exploitables (estimation : 2027-01-26)
 2026-12-03 04:21:02,synthese,ok,"Humeur du marché : neutre le mercredi 02/12 (solde −12, marge ±13, 139 articles) — journée partiellement relevée. Sur les 5 dernières journées de bourse : 1 négative, 4 neutres. Actualité ESG : positive le mercredi 02/12 (solde +28, marge ±15, 60 articles) — journée partiellement relevée. Sur 5 séan"
+2026-12-04 04:38:42,flux:Guardian Business,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss
+2026-12-04 04:38:42,flux:Guardian Economics,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+2026-12-04 04:38:42,flux:Euronews Business,avertissement,flux indisponible : 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=vertical&name=business
+2026-12-04 04:39:12,collecte_titres,ok,"267 articles lus, 79 doublons, 188 nouveaux {'marche': 142, 'esg': 46}, 3 flux en panne"
