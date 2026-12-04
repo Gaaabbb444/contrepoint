@@ -1,37 +1,37 @@
 {
- "genere_le_utc": "2026-12-03T04:20:59Z",
+ "genere_le_utc": "2026-12-04T05:35:26Z",
  "avertissement_periode": "Ces résultats dépendent fortement de la période observée. De 2023 à 2026, les grandes valeurs technologiques américaines ont porté le marché : un indice qui les sous-pondère a mécaniquement fait moins bien. Sur une autre période (par exemple une baisse de la technologie ou une hausse de l'énergie), le classement peut s'inverser.",
  "compositions": {
   "msci_world": {
-   "date_composition": "2026-11-05",
-   "releve_le_utc": "2026-11-07T05:28:52Z",
+   "date_composition": "2026-11-10",
+   "releve_le_utc": "2026-12-04T05:35:26Z",
    "source": "https://www.ishares.com/uk/individual/en/products/251882/ishares-core-msci-world-ucits-etf/latest-holdings.csv",
-   "nb_lignes": 1280,
+   "nb_lignes": 1285,
    "secteurs_pct": {
-    "Technologies de l'information": 27.86,
-    "Finance": 16.92,
-    "Industrie": 10.78,
-    "Santé": 10.38,
-    "Consommation discrétionnaire": 9.15,
-    "Services de communication": 7.36,
-    "Consommation de base": 5.61,
-    "Énergie": 4.17,
-    "Matériaux": 3.3,
-    "Services aux collectivités": 2.57,
-    "Immobilier": 1.72,
+    "Technologies de l'information": 28.11,
+    "Finance": 16.63,
+    "Industrie": 10.85,
+    "Santé": 10.35,
+    "Consommation discrétionnaire": 9.22,
+    "Services de communication": 7.43,
+    "Consommation de base": 5.48,
+    "Énergie": 4.07,
+    "Matériaux": 3.21,
+    "Services aux collectivités": 2.52,
+    "Immobilier": 1.7,
     "Liquidités et autres": 0.47
    },
    "grandes_tech": {
-    "total_pct": 23.62,
+    "total_pct": 23.34,
     "detail": {
-     "APPLE": 5.73,
-     "NVIDIA": 4.74,
-     "MICROSOFT": 4.29,
-     "AMAZON.COM INC": 2.86,
+     "APPLE": 5.72,
+     "NVIDIA": 4.34,
+     "MICROSOFT": 4.2,
+     "AMAZON.COM INC": 2.93,
      "ALPHABET CLASS A": 1.88,
-     "META PLATFORMS CLASS A": 1.51,
+     "META PLATFORMS CLASS A": 1.57,
      "ALPHABET CLASS C": 1.49,
-     "TESLA INC": 1.12
+     "TESLA INC": 1.21
     }
    }
   },
@@ -131,145 +131,122 @@
  "effet_sectoriel": {
   "screened": {
    "debut": "2023-12-04",
-   "fin": "2026-12-01",
-   "nb_seances": 757,
-   "r2_pct": 50.5,
+   "fin": "2026-12-02",
+   "nb_seances": 758,
+   "r2_pct": 50.2,
    "sensibilites": {
     "grandes_tech": 0.034,
     "energie": -0.029
    },
-   "ecart_relatif_pct": 0.64,
-   "ecart_somme_quotidienne_pts": 0.93,
+   "ecart_relatif_pct": 0.53,
+   "ecart_somme_quotidienne_pts": 0.82,
    "contributions_pts": {
-    "grandes_tech": 1.34,
-    "energie": -0.09,
-    "autres_facteurs": -0.31
+    "grandes_tech": 1.26,
+    "energie": -0.11,
+    "autres_facteurs": -0.33
    },
    "parts_de_l_ecart_pct": {
-    "grandes_tech": 143,
-    "energie": -10,
-    "autres_facteurs": -34
+    "grandes_tech": 153,
+    "energie": -13,
+    "autres_facteurs": -40
    }
   },
   "sri": {
    "debut": "2023-12-04",
-   "fin": "2026-12-01",
-   "nb_seances": 757,
-   "r2_pct": 17.7,
+   "fin": "2026-12-02",
+   "nb_seances": 758,
+   "r2_pct": 18.3,
    "sensibilites": {
-    "grandes_tech": -0.116,
+    "grandes_tech": -0.119,
     "energie": -0.051
    },
-   "ecart_relatif_pct": -10.77,
-   "ecart_somme_quotidienne_pts": -11.19,
+   "ecart_relatif_pct": -10.8,
+   "ecart_somme_quotidienne_pts": -11.21,
    "contributions_pts": {
-    "grandes_tech": -4.54,
-    "energie": -0.16,
-    "autres_facteurs": -6.49
+    "grandes_tech": -4.41,
+    "energie": -0.19,
+    "autres_facteurs": -6.61
    },
    "parts_de_l_ecart_pct": {
-    "grandes_tech": 41,
-    "energie": 1,
-    "autres_facteurs": 58
-   }
-  },
-  "paris": {
-   "debut": "2023-12-04",
-   "fin": "2026-12-01",
-   "nb_seances": 757,
-   "r2_pct": 2.1,
-   "sensibilites": {
-    "grandes_tech": 0.028,
-    "energie": -0.029
-   },
-   "ecart_relatif_pct": -4.11,
-   "ecart_somme_quotidienne_pts": -3.84,
-   "contributions_pts": {
-    "grandes_tech": 1.08,
-    "energie": -0.09,
-    "autres_facteurs": -4.83
-   },
-   "parts_de_l_ecart_pct": {
-    "grandes_tech": -28,
+    "grandes_tech": 39,
     "energie": 2,
-    "autres_facteurs": 126
-   },
-   "fiabilite_reduite": "cours quotidiens bruités avant le 2025-08-25 (cotation d'Amsterdam convertie) : mesure peu fiable"
+    "autres_facteurs": 59
+   }
   },
   "bnp_sri_pab": {
    "debut": "2023-12-04",
-   "fin": "2026-12-01",
-   "nb_seances": 757,
-   "r2_pct": 27.1,
+   "fin": "2026-12-02",
+   "nb_seances": 758,
+   "r2_pct": 27.2,
    "sensibilites": {
-    "grandes_tech": -0.218,
+    "grandes_tech": -0.221,
     "energie": -0.05
    },
-   "ecart_relatif_pct": -14.04,
-   "ecart_somme_quotidienne_pts": -15.22,
+   "ecart_relatif_pct": -14.02,
+   "ecart_somme_quotidienne_pts": -15.19,
    "contributions_pts": {
-    "grandes_tech": -8.54,
-    "energie": -0.16,
-    "autres_facteurs": -6.52
+    "grandes_tech": -8.16,
+    "energie": -0.19,
+    "autres_facteurs": -6.84
    },
    "parts_de_l_ecart_pct": {
-    "grandes_tech": 56,
+    "grandes_tech": 54,
     "energie": 1,
-    "autres_facteurs": 43
+    "autres_facteurs": 45
    }
   }
  },
  "ecarts_secteurs_pts": {
   "screened": {
-   "Consommation de base": -2.48,
-   "Consommation discrétionnaire": 0.56,
-   "Finance": 1.22,
-   "Immobilier": 0.13,
-   "Industrie": -0.59,
+   "Consommation de base": -2.35,
+   "Consommation discrétionnaire": 0.49,
+   "Finance": 1.51,
+   "Immobilier": 0.15,
+   "Industrie": -0.66,
    "Liquidités et autres": 0.09,
-   "Matériaux": -0.01,
-   "Santé": 0.87,
-   "Services aux collectivités": -0.76,
-   "Services de communication": 0.67,
-   "Technologies de l'information": 2.38,
-   "Énergie": -2.15
+   "Matériaux": 0.08,
+   "Santé": 0.9,
+   "Services aux collectivités": -0.71,
+   "Services de communication": 0.6,
+   "Technologies de l'information": 2.13,
+   "Énergie": -2.05
   },
   "sri": {
-   "Consommation de base": 0.6,
-   "Consommation discrétionnaire": 0.96,
-   "Finance": 1.71,
-   "Immobilier": 0.19,
-   "Industrie": 1.21,
+   "Consommation de base": 0.73,
+   "Consommation discrétionnaire": 0.89,
+   "Finance": 2.0,
+   "Immobilier": 0.21,
+   "Industrie": 1.14,
    "Liquidités et autres": -0.04,
-   "Matériaux": 0.51,
-   "Santé": 0.46,
-   "Services aux collectivités": -0.93,
-   "Services de communication": 1.29,
-   "Technologies de l'information": -2.04,
-   "Énergie": -4.17
+   "Matériaux": 0.6,
+   "Santé": 0.49,
+   "Services aux collectivités": -0.88,
+   "Services de communication": 1.22,
+   "Technologies de l'information": -2.29,
+   "Énergie": -4.07
   },
   "paris": {
-   "Consommation de base": -2.47,
-   "Consommation discrétionnaire": -0.62,
-   "Finance": 2.34,
-   "Immobilier": 1.75,
-   "Industrie": -0.65,
+   "Consommation de base": -2.34,
+   "Consommation discrétionnaire": -0.69,
+   "Finance": 2.63,
+   "Immobilier": 1.77,
+   "Industrie": -0.72,
    "Liquidités et autres": 0.09,
-   "Matériaux": 0.86,
-   "Santé": 0.75,
-   "Services aux collectivités": 0.13,
-   "Services de communication": 0.39,
-   "Technologies de l'information": 1.76,
-   "Énergie": -3.98
+   "Matériaux": 0.95,
+   "Santé": 0.78,
+   "Services aux collectivités": 0.18,
+   "Services de communication": 0.32,
+   "Technologies de l'information": 1.51,
+   "Énergie": -3.88
   }
  },
  "poids_facteur_grandes_tech": {
-  "AAPL": 5.73,
-  "MSFT": 4.29,
-  "NVDA": 4.74,
-  "AMZN": 2.86,
-  "META": 1.51,
-  "TSLA": 1.12,
+  "AAPL": 5.72,
+  "MSFT": 4.2,
+  "NVDA": 4.34,
+  "AMZN": 2.93,
+  "META": 1.57,
+  "TSLA": 1.21,
   "GOOGL": 3.37
  },
  "effet_sectoriel_source": {

@@ -822,3 +822,17 @@
 2026-12-04 04:38:42,flux:Guardian Economics,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
 2026-12-04 04:38:42,flux:Euronews Business,avertissement,flux indisponible : 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=vertical&name=business
 2026-12-04 04:39:12,collecte_titres,ok,"267 articles lus, 79 doublons, 188 nouveaux {'marche': 142, 'esg': 46}, 3 flux en panne"
+2026-12-04 05:35:24,bce:eurusd,echec,503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2009-01-01&format=csvdata
+2026-12-04 05:35:25,bce:estr,echec,503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?startPeriod=2019-10-01&format=csvdata
+2026-12-04 05:35:26,prix:WPAB.AS,echec,conversion en euros impossible
+2026-12-04 05:35:26,prix:paris,echec,"historique ancien indisponible, ETF écarté"
+2026-12-04 05:35:26,qualite:bnp_sri_pab,avertissement,cours erroné écarté le 2020-03-12 (écart de 9.65 % avec les autres ETF)
+2026-12-04 05:35:26,performance,ok,"4 ETF, séance du 2026-12-03, 1973 séances communes"
+2026-12-04 05:35:27,secteurs:screened,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/305419/ishares-msci-world-screened-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2026-12-04 05:35:27,secteurs:sri,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/290846/ishares-msci-world-sri-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2026-12-04 05:35:27,secteurs:paris,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/318383/ishares-msci-world-paris-aligned-climate-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2026-12-04 05:35:29,secteurs,ok,"4 compositions, 3 mesures d'effet sectoriel"
+2026-12-04 05:35:29,sentiment,avertissement,Bloomberg pèse 43.9 % du groupe marche sur 20 séances (plafond de 25 % dépassé)
+2026-12-04 05:35:29,sentiment,ok,"journée du 2026-12-03 : marche neutre (solde -12.5, n=144), esg positif (solde 25.5, n=47)"
+2026-12-04 05:35:29,parallele,ok,25 / 60 jours exploitables (estimation : 2027-01-27)
+2026-12-04 05:35:29,synthese,ok,"Humeur du marché : neutre le jeudi 03/12 (solde −12, marge ±13, 144 articles) — journée partiellement relevée. Sur les 5 dernières journées de bourse : 5 neutres. Actualité ESG : positive le jeudi 03/12 (solde +26, marge ±17, 47 articles) — journée partiellement relevée. Sur 5 séances, l'ETF World S"
