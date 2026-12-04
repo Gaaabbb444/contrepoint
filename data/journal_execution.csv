@@ -836,3 +836,6 @@
 2026-12-04 05:35:29,sentiment,ok,"journée du 2026-12-03 : marche neutre (solde -12.5, n=144), esg positif (solde 25.5, n=47)"
 2026-12-04 05:35:29,parallele,ok,25 / 60 jours exploitables (estimation : 2027-01-27)
 2026-12-04 05:35:29,synthese,ok,"Humeur du marché : neutre le jeudi 03/12 (solde −12, marge ±13, 144 articles) — journée partiellement relevée. Sur les 5 dernières journées de bourse : 5 neutres. Actualité ESG : positive le jeudi 03/12 (solde +26, marge ±17, 47 articles) — journée partiellement relevée. Sur 5 séances, l'ETF World S"
+2026-12-04 15:09:32,flux:Guardian Business,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss
+2026-12-04 15:09:32,flux:Guardian Economics,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+2026-12-04 15:09:43,collecte_titres,ok,"288 articles lus, 163 doublons, 125 nouveaux {'marche': 100, 'esg': 25}, 2 flux en panne"
