@@ -847,3 +847,12 @@
 2026-12-05 08:08:27,flux:Guardian Economics,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
 2026-12-05 08:08:27,flux:NYT Business,avertissement,flux indisponible : 503 Server Error: Backend is unhealthy for url: https://rss.nytimes.com/services/xml/rss/nyt/Business.xml
 2026-12-05 08:08:35,collecte_titres,ok,"215 articles lus, 184 doublons, 31 nouveaux {'marche': 24, 'esg': 7}, 3 flux en panne"
+2026-12-05 13:46:32,performance,ok,"5 ETF, séance du 2026-12-04, 1434 séances communes"
+2026-12-05 13:46:32,secteurs:screened,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/305419/ishares-msci-world-screened-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2026-12-05 13:46:32,secteurs:sri,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/290846/ishares-msci-world-sri-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2026-12-05 13:46:32,secteurs:paris,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/318383/ishares-msci-world-paris-aligned-climate-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2026-12-05 13:46:34,secteurs,ok,"4 compositions, 4 mesures d'effet sectoriel"
+2026-12-05 13:46:34,sentiment,avertissement,Bloomberg pèse 42.8 % du groupe marche sur 20 séances (plafond de 25 % dépassé)
+2026-12-05 13:46:34,sentiment,ok,"journée du 2026-12-04 : marche négatif (solde -12.9, n=178), esg neutre (solde 7.3, n=55)"
+2026-12-05 13:46:34,parallele,ok,25 / 60 jours exploitables (estimation : 2027-01-28)
+2026-12-05 13:46:34,synthese,ok,"Humeur du marché : négative le vendredi 04/12 (solde −13, marge ±12, 178 articles) — journée partiellement relevée. Sur les 5 dernières journées de bourse : 2 négatives, 3 neutres. Actualité ESG : neutre le vendredi 04/12 (solde +7, marge ±17, 55 articles) — journée partiellement relevée. Sur 5 séan"
