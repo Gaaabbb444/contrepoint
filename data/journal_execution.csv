@@ -843,3 +843,7 @@
 2026-12-04 22:39:52,flux:Guardian Economics,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
 2026-12-04 22:39:52,flux:Euronews Business,avertissement,flux indisponible : 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=vertical&name=business
 2026-12-04 22:40:05,collecte_titres,ok,"304 articles lus, 224 doublons, 80 nouveaux {'marche': 56, 'esg': 24}, 3 flux en panne"
+2026-12-05 08:08:27,flux:Guardian Business,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss
+2026-12-05 08:08:27,flux:Guardian Economics,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+2026-12-05 08:08:27,flux:NYT Business,avertissement,flux indisponible : 503 Server Error: Backend is unhealthy for url: https://rss.nytimes.com/services/xml/rss/nyt/Business.xml
+2026-12-05 08:08:35,collecte_titres,ok,"215 articles lus, 184 doublons, 31 nouveaux {'marche': 24, 'esg': 7}, 3 flux en panne"
