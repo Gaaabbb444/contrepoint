@@ -1,5 +1,5 @@
 {
- "genere_le_utc": "2026-12-06T13:57:54Z",
+ "genere_le_utc": "2026-12-07T16:19:57Z",
  "methode": "Phrases générées par des règles fixes (aucune intelligence artificielle) : voir pipeline/synthese.py.",
  "defaut": "sri",
  "par_etf": {
@@ -21,7 +21,6 @@
    "Humeur du marché : négative le vendredi 04/12 (solde −13, marge ±12, 178 articles) — journée partiellement relevée.",
    "Sur les 5 dernières journées de bourse : 2 négatives, 3 neutres.",
    "Actualité ESG : neutre le vendredi 04/12 (solde +7, marge ±17, 55 articles) — journée partiellement relevée.",
-   "Sur 5 séances, l'ETF World Paris-Aligned sous-performe le MSCI World de 0,3 point (+1,7 % contre +1,9 %) ; sur un an, l'écart est de −3,5 points.",
    "Test principal (sentiment du marché du jour et performance relative de l'ETF World SRI le lendemain) : pas encore interprétable (25 / 60 jours de bourse exploitables ; résultats attendus vers le 28/01/2027)."
   ],
   "bnp_sri_pab": [
@@ -42,8 +41,7 @@
    "Sur 5 séances, l'ETF World SRI surperforme le MSCI World de 0,4 point (+2,4 % contre +1,9 %) ; sur un an, l'écart est de +1,4 point."
   ],
   "paris": [
-   "Humeur du marché : négative le vendredi 04/12 (solde −13, marge ±12, 178 articles) — journée partiellement relevée.",
-   "Sur 5 séances, l'ETF World Paris-Aligned sous-performe le MSCI World de 0,3 point (+1,7 % contre +1,9 %) ; sur un an, l'écart est de −3,5 points."
+   "Humeur du marché : négative le vendredi 04/12 (solde −13, marge ±12, 178 articles) — journée partiellement relevée."
   ],
   "bnp_sri_pab": [
    "Humeur du marché : négative le vendredi 04/12 (solde −13, marge ±12, 178 articles) — journée partiellement relevée.",

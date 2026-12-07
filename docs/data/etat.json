@@ -1,5 +1,5 @@
 {
- "derniere_execution_utc": "2026-12-06T13:57:54Z",
+ "derniere_execution_utc": "2026-12-07T16:19:57Z",
  "donnees": {
   "performance_derniere_seance": "2026-12-04",
   "performance_provisoire": false,
@@ -8,70 +8,100 @@
  "etapes": {
   "performance": {
    "statut": "ok",
-   "message": "5 ETF, séance du 2026-12-04, 1434 séances communes",
-   "derniere_reussite_utc": "2026-12-06T13:57:54Z"
+   "message": "4 ETF, séance du 2026-12-04, 1974 séances communes",
+   "derniere_reussite_utc": "2026-12-07T16:19:57Z"
   },
   "secteurs": {
    "statut": "ok",
-   "message": "4 compositions, 4 mesures d'effet sectoriel",
-   "derniere_reussite_utc": "2026-12-06T13:57:54Z"
+   "message": "4 compositions, 3 mesures d'effet sectoriel",
+   "derniere_reussite_utc": "2026-12-07T16:19:57Z"
   },
   "sentiment": {
    "statut": "ok",
    "message": "journée du 2026-12-04 : marche négatif (solde -12.9, n=178), esg neutre (solde 7.3, n=55)",
-   "derniere_reussite_utc": "2026-12-06T13:57:54Z"
+   "derniere_reussite_utc": "2026-12-07T16:19:57Z"
   },
   "parallele": {
    "statut": "ok",
    "message": "25 / 60 jours exploitables (estimation : 2027-01-28)",
-   "derniere_reussite_utc": "2026-12-06T13:57:54Z"
+   "derniere_reussite_utc": "2026-12-07T16:19:57Z"
   },
   "synthese": {
    "statut": "ok",
    "message": "Humeur du marché : négative le vendredi 04/12 (solde −13, marge ±12, 178 articles) — journée partiellement relevée. Sur les 5 dernières journées de bourse : 2 négatives, 3 neutres. Actualité ESG : neutre le vendredi 04/12 (solde +7, marge ±17, 55 articles) — journée partiellement relevée. Sur 5 séan",
-   "derniere_reussite_utc": "2026-12-06T13:57:54Z"
+   "derniere_reussite_utc": "2026-12-07T16:19:57Z"
   }
  },
  "tout_va_bien": true,
  "alertes_24h": [
   {
-   "horodatage_utc": "2026-12-06 13:57:52",
+   "horodatage_utc": "2026-12-07 16:19:53",
+   "etape": "bce:eurusd",
+   "statut": "echec",
+   "message": "503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2009-01-01&format=csvdata"
+  },
+  {
+   "horodatage_utc": "2026-12-07 16:19:53",
+   "etape": "bce:estr",
+   "statut": "echec",
+   "message": "503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?startPeriod=2019-10-01&format=csvdata"
+  },
+  {
+   "horodatage_utc": "2026-12-07 16:19:54",
+   "etape": "prix:WPAB.AS",
+   "statut": "echec",
+   "message": "conversion en euros impossible"
+  },
+  {
+   "horodatage_utc": "2026-12-07 16:19:54",
+   "etape": "prix:paris",
+   "statut": "echec",
+   "message": "historique ancien indisponible, ETF écarté"
+  },
+  {
+   "horodatage_utc": "2026-12-07 16:19:54",
+   "etape": "qualite:bnp_sri_pab",
+   "statut": "avertissement",
+   "message": "cours erroné écarté le 2020-03-12 (écart de 9.65 % avec les autres ETF)"
+  },
+  {
+   "horodatage_utc": "2026-12-07 16:19:55",
    "etape": "secteurs:screened",
    "statut": "avertissement",
    "message": "composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/305419/ishares-msci-world-screened-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe"
   },
   {
-   "horodatage_utc": "2026-12-06 13:57:52",
+   "horodatage_utc": "2026-12-07 16:19:55",
    "etape": "secteurs:sri",
    "statut": "avertissement",
    "message": "composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/290846/ishares-msci-world-sri-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe"
   },
   {
-   "horodatage_utc": "2026-12-06 13:57:53",
+   "horodatage_utc": "2026-12-07 16:19:55",
    "etape": "secteurs:paris",
    "statut": "avertissement",
    "message": "composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/318383/ishares-msci-world-paris-aligned-climate-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe"
   },
   {
-   "horodatage_utc": "2026-12-06 13:57:54",
+   "horodatage_utc": "2026-12-07 16:19:57",
    "etape": "sentiment",
    "statut": "avertissement",
    "message": "Bloomberg pèse 42.8 % du groupe marche sur 20 séances (plafond de 25 % dépassé)"
   },
   {
-   "horodatage_utc": "2026-12-05 18:16:06",
+   "horodatage_utc": "2026-12-06 18:02:53",
    "etape": "flux:Guardian Business",
    "statut": "avertissement",
    "message": "flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
   },
   {
-   "horodatage_utc": "2026-12-05 18:16:06",
+   "horodatage_utc": "2026-12-06 18:02:53",
    "etape": "flux:Guardian Economics",
    "statut": "avertissement",
    "message": "flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss"
   },
   {
-   "horodatage_utc": "2026-12-06 00:21:04",
+   "horodatage_utc": "2026-12-06 18:02:53",
    "etape": "flux:Euronews Business",
    "statut": "avertissement",
    "message": "flux indisponible : 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=vertical&name=business"
