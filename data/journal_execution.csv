@@ -907,3 +907,13 @@
 2026-12-08 04:31:22,flux:Euronews Business,avertissement,flux indisponible : 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=vertical&name=business
 2026-12-08 04:31:29,flux:Google Actualités : sustainable finance,avertissement,flux indisponible : 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22sustainable+finance%22+when:1d&hl=en-US&gl=US&ceid=US:en
 2026-12-08 04:31:33,collecte_titres,ok,"209 articles lus, 101 doublons, 108 nouveaux {'marche': 86, 'esg': 22}, 4 flux en panne"
+2026-12-08 15:57:49,bce:estr,echec,503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?startPeriod=2019-10-01&format=csvdata
+2026-12-08 15:57:51,performance,ok,"5 ETF, séance du 2026-12-07, 1435 séances communes"
+2026-12-08 15:57:52,secteurs:screened,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/305419/ishares-msci-world-screened-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2026-12-08 15:57:52,secteurs:sri,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/290846/ishares-msci-world-sri-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2026-12-08 15:57:52,secteurs:paris,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/318383/ishares-msci-world-paris-aligned-climate-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2026-12-08 15:57:55,secteurs,ok,"4 compositions, 4 mesures d'effet sectoriel"
+2026-12-08 15:57:55,sentiment,avertissement,Bloomberg pèse 42.1 % du groupe marche sur 20 séances (plafond de 25 % dépassé)
+2026-12-08 15:57:55,sentiment,ok,"journée du 2026-12-07 : marche négatif (solde -19.7, n=315), esg positif (solde 16.9, n=65)"
+2026-12-08 15:57:55,parallele,ok,25 / 60 jours exploitables (estimation : 2027-01-29)
+2026-12-08 15:57:55,synthese,ok,"Humeur du marché : négative le lundi 07/12 (solde −20, marge ±8, 315 articles) — journée partiellement relevée. Sur les 5 dernières journées de bourse : 3 négatives, 2 neutres. Actualité ESG : positive le lundi 07/12 (solde +17, marge ±14, 65 articles) — journée partiellement relevée. Sur 5 séances,"
