@@ -6,7 +6,7 @@
      "jours_exploitables": 25,
      "jours_requis": 60,
      "pourcentage": 42,
-     "date_estimee": "2027-01-29",
+     "date_estimee": "2027-02-02",
      "hypothese": "si chaque séance à venir est exploitable (articles suffisants et relevés complets)"
     },
     "correlation_meme_jour": {
@@ -185,7 +185,7 @@
      "jours_exploitables": 25,
      "jours_requis": 60,
      "pourcentage": 42,
-     "date_estimee": "2027-01-29",
+     "date_estimee": "2027-02-02",
      "hypothese": "si chaque séance à venir est exploitable (articles suffisants et relevés complets)"
     },
     "correlation_meme_jour": {
@@ -366,7 +366,7 @@
      "jours_exploitables": 25,
      "jours_requis": 60,
      "pourcentage": 42,
-     "date_estimee": "2027-01-29",
+     "date_estimee": "2027-02-02",
      "hypothese": "si chaque séance à venir est exploitable (articles suffisants et relevés complets)"
     },
     "correlation_meme_jour": {
@@ -545,7 +545,7 @@
      "jours_exploitables": 25,
      "jours_requis": 60,
      "pourcentage": 42,
-     "date_estimee": "2027-01-29",
+     "date_estimee": "2027-02-02",
      "hypothese": "si chaque séance à venir est exploitable (articles suffisants et relevés complets)"
     },
     "correlation_meme_jour": {
@@ -726,7 +726,7 @@
      "jours_exploitables": 25,
      "jours_requis": 60,
      "pourcentage": 42,
-     "date_estimee": "2027-01-29",
+     "date_estimee": "2027-02-02",
      "hypothese": "si chaque séance à venir est exploitable (articles suffisants et relevés complets)"
     },
     "correlation_meme_jour": {
@@ -905,7 +905,7 @@
      "jours_exploitables": 25,
      "jours_requis": 60,
      "pourcentage": 42,
-     "date_estimee": "2027-01-29",
+     "date_estimee": "2027-02-02",
      "hypothese": "si chaque séance à venir est exploitable (articles suffisants et relevés complets)"
     },
     "correlation_meme_jour": {
@@ -1086,7 +1086,7 @@
      "jours_exploitables": 25,
      "jours_requis": 60,
      "pourcentage": 42,
-     "date_estimee": "2027-01-29",
+     "date_estimee": "2027-02-02",
      "hypothese": "si chaque séance à venir est exploitable (articles suffisants et relevés complets)"
     },
     "correlation_meme_jour": {
@@ -1265,7 +1265,7 @@
      "jours_exploitables": 25,
      "jours_requis": 60,
      "pourcentage": 42,
-     "date_estimee": "2027-01-29",
+     "date_estimee": "2027-02-02",
      "hypothese": "si chaque séance à venir est exploitable (articles suffisants et relevés complets)"
     },
     "correlation_meme_jour": {
@@ -1447,7 +1447,7 @@
    "jours_exploitables": 25,
    "jours_requis": 60,
    "pourcentage": 42,
-   "date_estimee": "2027-01-29",
+   "date_estimee": "2027-02-02",
    "hypothese": "si chaque séance à venir est exploitable (articles suffisants et relevés complets)"
   },
   "correlation": {
@@ -1477,7 +1477,7 @@
    "jours_exploitables": 25,
    "jours_requis": 60,
    "pourcentage": 42,
-   "date_estimee": "2027-01-29",
+   "date_estimee": "2027-02-02",
    "hypothese": "si chaque séance à venir est exploitable (articles suffisants et relevés complets)"
   }
  },
@@ -1487,7 +1487,7 @@
   "seuil": 0.361,
   "explication": "Sur 30 séances, une corrélation comprise entre −seuil et +seuil peut apparaître par pur hasard (95 % des cas) : la courbe ne dit rien tant qu'elle reste dans cette zone."
  },
- "genere_le_utc": "2026-12-08T15:57:55Z",
+ "genere_le_utc": "2026-12-09T18:27:49Z",
  "parametres": {
   "jours_min": 60,
   "jours_min_par_categorie": 15,

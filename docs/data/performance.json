@@ -1,8 +1,8 @@
 {
- "genere_le_utc": "2026-12-08T15:57:51Z",
- "derniere_seance": "2026-12-07",
+ "genere_le_utc": "2026-12-09T18:27:45Z",
+ "derniere_seance": "2026-12-09",
  "premiere_seance_commune": "2021-04-22",
- "nb_seances_communes": 1435,
+ "nb_seances_communes": 1437,
  "devise": "EUR",
  "reference": "msci_world",
  "defaut_esg": "sri",
@@ -41,8 +41,8 @@
    "disponible": true,
    "qualite": {
     "premier_cours": "2021-04-22",
-    "dernier_cours": "2026-12-07",
-    "nb_cours": 1435,
+    "dernier_cours": "2026-12-09",
+    "nb_cours": 1437,
     "episodes_cours_figes": 1,
     "variations_aberrantes": []
    },
@@ -85,8 +85,8 @@
    "disponible": true,
    "qualite": {
     "premier_cours": "2021-04-22",
-    "dernier_cours": "2026-12-07",
-    "nb_cours": 1435,
+    "dernier_cours": "2026-12-09",
+    "nb_cours": 1437,
     "episodes_cours_figes": 1,
     "variations_aberrantes": []
    },
@@ -129,8 +129,8 @@
    "disponible": true,
    "qualite": {
     "premier_cours": "2021-04-22",
-    "dernier_cours": "2026-12-07",
-    "nb_cours": 1435,
+    "dernier_cours": "2026-12-09",
+    "nb_cours": 1437,
     "episodes_cours_figes": 1,
     "variations_aberrantes": []
    },
@@ -173,8 +173,8 @@
    "disponible": true,
    "qualite": {
     "premier_cours": "2021-04-22",
-    "dernier_cours": "2026-12-07",
-    "nb_cours": 1435,
+    "dernier_cours": "2026-12-09",
+    "nb_cours": 1437,
     "episodes_cours_figes": 0,
     "variations_aberrantes": []
    },
@@ -227,8 +227,8 @@
    "disponible": true,
    "qualite": {
     "premier_cours": "2021-04-22",
-    "dernier_cours": "2026-12-07",
-    "nb_cours": 1435,
+    "dernier_cours": "2026-12-09",
+    "nb_cours": 1437,
     "episodes_cours_figes": 0,
     "variations_aberrantes": []
    },
@@ -239,215 +239,215 @@
   {
    "id": "1m",
    "libelle": "1 mois",
-   "fin": "2026-12-07",
+   "fin": "2026-12-09",
    "disponible": true,
-   "debut": "2026-11-06",
-   "nb_seances": 21,
+   "debut": "2026-11-09",
+   "nb_seances": 22,
    "taux_sans_risque_pct": null,
    "etf": {
     "msci_world": {
-     "perf_cumulee_pct": 0.34,
+     "perf_cumulee_pct": -0.09,
      "perf_annualisee_pct": null,
-     "volatilite_pct": 25.75,
+     "volatilite_pct": 25.03,
      "perte_max_pct": -7.13,
      "sharpe": null
     },
     "screened": {
-     "perf_cumulee_pct": 0.08,
+     "perf_cumulee_pct": -0.4,
      "perf_annualisee_pct": null,
-     "volatilite_pct": 27.4,
+     "volatilite_pct": 26.58,
      "perte_max_pct": -7.36,
      "sharpe": null,
-     "perf_relative_pts": -0.26,
-     "ecart_suivi_pct": 2.06
+     "perf_relative_pts": -0.31,
+     "ecart_suivi_pct": 1.97
     },
     "sri": {
-     "perf_cumulee_pct": -0.1,
+     "perf_cumulee_pct": -0.37,
      "perf_annualisee_pct": null,
-     "volatilite_pct": 26.24,
+     "volatilite_pct": 25.58,
      "perte_max_pct": -6.56,
      "sharpe": null,
-     "perf_relative_pts": -0.44,
-     "ecart_suivi_pct": 5.63
+     "perf_relative_pts": -0.28,
+     "ecart_suivi_pct": 5.43
     },
     "paris": {
-     "perf_cumulee_pct": 0.34,
+     "perf_cumulee_pct": -0.38,
      "perf_annualisee_pct": null,
-     "volatilite_pct": 25.13,
+     "volatilite_pct": 24.32,
      "perte_max_pct": -6.74,
      "sharpe": null,
-     "perf_relative_pts": -0.0,
-     "ecart_suivi_pct": 1.4
+     "perf_relative_pts": -0.28,
+     "ecart_suivi_pct": 1.43
     },
     "bnp_sri_pab": {
-     "perf_cumulee_pct": 0.37,
+     "perf_cumulee_pct": 0.17,
      "perf_annualisee_pct": null,
-     "volatilite_pct": 25.3,
+     "volatilite_pct": 24.69,
      "perte_max_pct": -6.2,
      "sharpe": null,
-     "perf_relative_pts": 0.03,
-     "ecart_suivi_pct": 4.38
+     "perf_relative_pts": 0.26,
+     "ecart_suivi_pct": 4.17
     }
    }
   },
   {
    "id": "3m",
    "libelle": "3 mois",
-   "fin": "2026-12-07",
+   "fin": "2026-12-09",
    "disponible": true,
-   "debut": "2026-09-07",
+   "debut": "2026-09-09",
    "nb_seances": 65,
    "taux_sans_risque_pct": null,
    "etf": {
     "msci_world": {
-     "perf_cumulee_pct": 0.33,
+     "perf_cumulee_pct": 1.83,
      "perf_annualisee_pct": null,
-     "volatilite_pct": 16.88,
+     "volatilite_pct": 16.82,
      "perte_max_pct": -7.57,
      "sharpe": null
     },
     "screened": {
-     "perf_cumulee_pct": -0.32,
+     "perf_cumulee_pct": 1.28,
      "perf_annualisee_pct": null,
-     "volatilite_pct": 18.14,
+     "volatilite_pct": 18.09,
      "perte_max_pct": -8.15,
      "sharpe": null,
-     "perf_relative_pts": -0.65,
-     "ecart_suivi_pct": 1.65
+     "perf_relative_pts": -0.55,
+     "ecart_suivi_pct": 1.66
     },
     "sri": {
-     "perf_cumulee_pct": 0.13,
+     "perf_cumulee_pct": 1.85,
      "perf_annualisee_pct": null,
-     "volatilite_pct": 17.12,
+     "volatilite_pct": 17.02,
      "perte_max_pct": -7.53,
      "sharpe": null,
-     "perf_relative_pts": -0.2,
-     "ecart_suivi_pct": 4.61
+     "perf_relative_pts": 0.02,
+     "ecart_suivi_pct": 4.59
     },
     "paris": {
-     "perf_cumulee_pct": 0.76,
+     "perf_cumulee_pct": 2.22,
      "perf_annualisee_pct": null,
-     "volatilite_pct": 16.88,
+     "volatilite_pct": 16.79,
      "perte_max_pct": -6.74,
      "sharpe": null,
-     "perf_relative_pts": 0.43,
-     "ecart_suivi_pct": 1.58
+     "perf_relative_pts": 0.39,
+     "ecart_suivi_pct": 1.61
     },
     "bnp_sri_pab": {
-     "perf_cumulee_pct": 2.25,
+     "perf_cumulee_pct": 3.97,
      "perf_annualisee_pct": null,
-     "volatilite_pct": 16.98,
+     "volatilite_pct": 16.9,
      "perte_max_pct": -7.37,
      "sharpe": null,
-     "perf_relative_pts": 1.92,
-     "ecart_suivi_pct": 4.59
+     "perf_relative_pts": 2.14,
+     "ecart_suivi_pct": 4.54
     }
    }
   },
   {
    "id": "ytd",
    "libelle": "Depuis le 1er janvier",
-   "fin": "2026-12-07",
+   "fin": "2026-12-09",
    "disponible": true,
    "debut": "2025-12-30",
-   "nb_seances": 238,
+   "nb_seances": 240,
    "taux_sans_risque_pct": null,
    "etf": {
     "msci_world": {
-     "perf_cumulee_pct": 14.29,
+     "perf_cumulee_pct": 14.81,
      "perf_annualisee_pct": null,
-     "volatilite_pct": 12.9,
+     "volatilite_pct": 12.85,
      "perte_max_pct": -7.57,
      "sharpe": null
     },
     "screened": {
-     "perf_cumulee_pct": 13.12,
+     "perf_cumulee_pct": 13.73,
      "perf_annualisee_pct": null,
-     "volatilite_pct": 13.94,
+     "volatilite_pct": 13.89,
      "perte_max_pct": -8.15,
      "sharpe": null,
-     "perf_relative_pts": -1.17,
+     "perf_relative_pts": -1.08,
      "ecart_suivi_pct": 1.46
     },
     "sri": {
-     "perf_cumulee_pct": 14.41,
+     "perf_cumulee_pct": 14.82,
      "perf_annualisee_pct": null,
-     "volatilite_pct": 14.33,
+     "volatilite_pct": 14.28,
      "perte_max_pct": -7.81,
      "sharpe": null,
-     "perf_relative_pts": 0.12,
-     "ecart_suivi_pct": 4.9
+     "perf_relative_pts": 0.01,
+     "ecart_suivi_pct": 4.88
     },
     "paris": {
-     "perf_cumulee_pct": 11.05,
+     "perf_cumulee_pct": 11.36,
      "perf_annualisee_pct": null,
-     "volatilite_pct": 13.33,
+     "volatilite_pct": 13.28,
      "perte_max_pct": -8.94,
      "sharpe": null,
-     "perf_relative_pts": -3.25,
+     "perf_relative_pts": -3.44,
      "ecart_suivi_pct": 2.08
     },
     "bnp_sri_pab": {
-     "perf_cumulee_pct": 14.98,
+     "perf_cumulee_pct": 15.45,
      "perf_annualisee_pct": null,
-     "volatilite_pct": 13.65,
+     "volatilite_pct": 13.6,
      "perte_max_pct": -8.44,
      "sharpe": null,
-     "perf_relative_pts": 0.68,
-     "ecart_suivi_pct": 4.81
+     "perf_relative_pts": 0.64,
+     "ecart_suivi_pct": 4.79
     }
    }
   },
   {
    "id": "1a",
    "libelle": "1 an",
-   "fin": "2026-12-07",
+   "fin": "2026-12-09",
    "disponible": true,
-   "debut": "2025-12-05",
+   "debut": "2025-12-09",
    "nb_seances": 252,
-   "taux_sans_risque_pct": null,
+   "taux_sans_risque_pct": 2.17,
    "etf": {
     "msci_world": {
-     "perf_cumulee_pct": 14.35,
+     "perf_cumulee_pct": 14.93,
      "perf_annualisee_pct": null,
-     "volatilite_pct": 12.64,
+     "volatilite_pct": 12.65,
      "perte_max_pct": -7.57,
-     "sharpe": null
+     "sharpe": 1.01
     },
     "screened": {
-     "perf_cumulee_pct": 13.12,
+     "perf_cumulee_pct": 13.84,
      "perf_annualisee_pct": null,
-     "volatilite_pct": 13.66,
+     "volatilite_pct": 13.67,
      "perte_max_pct": -8.15,
-     "sharpe": null,
-     "perf_relative_pts": -1.22,
+     "sharpe": 0.85,
+     "perf_relative_pts": -1.09,
      "ecart_suivi_pct": 1.43
     },
     "sri": {
-     "perf_cumulee_pct": 14.82,
+     "perf_cumulee_pct": 15.73,
      "perf_annualisee_pct": null,
      "volatilite_pct": 14.02,
      "perte_max_pct": -7.81,
-     "sharpe": null,
-     "perf_relative_pts": 0.47,
-     "ecart_suivi_pct": 4.81
+     "sharpe": 0.97,
+     "perf_relative_pts": 0.8,
+     "ecart_suivi_pct": 4.8
     },
     "paris": {
-     "perf_cumulee_pct": 10.9,
+     "perf_cumulee_pct": 11.46,
      "perf_annualisee_pct": null,
-     "volatilite_pct": 13.07,
+     "volatilite_pct": 13.08,
      "perte_max_pct": -8.94,
-     "sharpe": null,
-     "perf_relative_pts": -3.45,
+     "sharpe": 0.71,
+     "perf_relative_pts": -3.47,
      "ecart_suivi_pct": 2.06
     },
     "bnp_sri_pab": {
-     "perf_cumulee_pct": 14.94,
+     "perf_cumulee_pct": 15.71,
      "perf_annualisee_pct": null,
-     "volatilite_pct": 13.33,
+     "volatilite_pct": 13.34,
      "perte_max_pct": -8.44,
-     "sharpe": null,
-     "perf_relative_pts": 0.59,
+     "sharpe": 1.02,
+     "perf_relative_pts": 0.78,
      "ecart_suivi_pct": 4.75
     }
    }
@@ -455,110 +455,110 @@
   {
    "id": "3a",
    "libelle": "3 ans",
-   "fin": "2026-12-07",
+   "fin": "2026-12-09",
    "disponible": true,
-   "debut": "2023-12-07",
-   "nb_seances": 758,
-   "taux_sans_risque_pct": null,
+   "debut": "2023-12-08",
+   "nb_seances": 759,
+   "taux_sans_risque_pct": 2.76,
    "etf": {
     "msci_world": {
-     "perf_cumulee_pct": 58.93,
-     "perf_annualisee_pct": 16.7,
-     "volatilite_pct": 13.75,
+     "perf_cumulee_pct": 58.7,
+     "perf_annualisee_pct": 16.62,
+     "volatilite_pct": 13.74,
      "perte_max_pct": -21.73,
-     "sharpe": null
+     "sharpe": 1.01
     },
     "screened": {
-     "perf_cumulee_pct": 59.43,
-     "perf_annualisee_pct": 16.82,
-     "volatilite_pct": 14.46,
+     "perf_cumulee_pct": 59.26,
+     "perf_annualisee_pct": 16.76,
+     "volatilite_pct": 14.45,
      "perte_max_pct": -22.37,
-     "sharpe": null,
-     "perf_relative_pts": 0.5,
+     "sharpe": 0.97,
+     "perf_relative_pts": 0.56,
      "ecart_suivi_pct": 1.28
     },
     "sri": {
-     "perf_cumulee_pct": 41.88,
-     "perf_annualisee_pct": 12.37,
-     "volatilite_pct": 14.3,
+     "perf_cumulee_pct": 41.62,
+     "perf_annualisee_pct": 12.28,
+     "volatilite_pct": 14.29,
      "perte_max_pct": -21.29,
-     "sharpe": null,
-     "perf_relative_pts": -17.05,
+     "sharpe": 0.67,
+     "perf_relative_pts": -17.09,
      "ecart_suivi_pct": 3.9
     },
     "paris": {
-     "perf_cumulee_pct": 51.22,
-     "perf_annualisee_pct": 14.78,
-     "volatilite_pct": 14.59,
+     "perf_cumulee_pct": 51.15,
+     "perf_annualisee_pct": 14.75,
+     "volatilite_pct": 14.58,
      "perte_max_pct": -21.58,
-     "sharpe": null,
+     "sharpe": 0.82,
      "risque_fiabilite_reduite": true,
-     "perf_relative_pts": -7.72,
-     "ecart_suivi_pct": 5.76
+     "perf_relative_pts": -7.55,
+     "ecart_suivi_pct": 5.75
     },
     "bnp_sri_pab": {
-     "perf_cumulee_pct": 37.08,
-     "perf_annualisee_pct": 11.08,
-     "volatilite_pct": 13.57,
+     "perf_cumulee_pct": 36.93,
+     "perf_annualisee_pct": 11.03,
+     "volatilite_pct": 13.56,
      "perte_max_pct": -20.15,
-     "sharpe": null,
-     "perf_relative_pts": -21.85,
-     "ecart_suivi_pct": 5.5
+     "sharpe": 0.61,
+     "perf_relative_pts": -21.77,
+     "ecart_suivi_pct": 5.49
     }
    }
   },
   {
    "id": "5a",
    "libelle": "5 ans",
-   "fin": "2026-12-07",
+   "fin": "2026-12-09",
    "disponible": true,
-   "debut": "2021-12-07",
+   "debut": "2021-12-09",
    "nb_seances": 1272,
-   "taux_sans_risque_pct": null,
+   "taux_sans_risque_pct": 2.26,
    "etf": {
     "msci_world": {
-     "perf_cumulee_pct": 63.09,
-     "perf_annualisee_pct": 10.28,
+     "perf_cumulee_pct": 64.61,
+     "perf_annualisee_pct": 10.48,
      "volatilite_pct": 14.3,
      "perte_max_pct": -21.73,
-     "sharpe": null
+     "sharpe": 0.58
     },
     "screened": {
-     "perf_cumulee_pct": 63.38,
-     "perf_annualisee_pct": 10.32,
-     "volatilite_pct": 14.82,
+     "perf_cumulee_pct": 64.98,
+     "perf_annualisee_pct": 10.53,
+     "volatilite_pct": 14.81,
      "perte_max_pct": -22.37,
-     "sharpe": null,
-     "perf_relative_pts": 0.29,
+     "sharpe": 0.56,
+     "perf_relative_pts": 0.37,
      "ecart_suivi_pct": 1.29
     },
     "sri": {
-     "perf_cumulee_pct": 40.74,
-     "perf_annualisee_pct": 7.07,
+     "perf_cumulee_pct": 42.19,
+     "perf_annualisee_pct": 7.29,
      "volatilite_pct": 14.78,
      "perte_max_pct": -21.29,
-     "sharpe": null,
-     "perf_relative_pts": -22.35,
+     "sharpe": 0.34,
+     "perf_relative_pts": -22.42,
      "ecart_suivi_pct": 3.65
     },
     "paris": {
-     "perf_cumulee_pct": 49.29,
-     "perf_annualisee_pct": 8.35,
+     "perf_cumulee_pct": 50.49,
+     "perf_annualisee_pct": 8.52,
      "volatilite_pct": 15.56,
      "perte_max_pct": -21.58,
-     "sharpe": null,
+     "sharpe": 0.4,
      "risque_fiabilite_reduite": true,
-     "perf_relative_pts": -13.8,
+     "perf_relative_pts": -14.12,
      "ecart_suivi_pct": 8.43
     },
     "bnp_sri_pab": {
-     "perf_cumulee_pct": 29.61,
-     "perf_annualisee_pct": 5.33,
-     "volatilite_pct": 14.37,
+     "perf_cumulee_pct": 31.12,
+     "perf_annualisee_pct": 5.57,
+     "volatilite_pct": 14.36,
      "perte_max_pct": -20.46,
-     "sharpe": null,
-     "perf_relative_pts": -33.47,
-     "ecart_suivi_pct": 5.13
+     "sharpe": 0.23,
+     "perf_relative_pts": -33.49,
+     "ecart_suivi_pct": 5.12
     }
    }
   }
@@ -1999,7 +1999,9 @@
    "2026-12-02",
    "2026-12-03",
    "2026-12-04",
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09"
   ],
   "base100": {
    "msci_world": [
@@ -3437,7 +3439,9 @@
     194.39977,
     195.062552,
     193.148635,
-    190.274056
+    190.274056,
+    190.035742,
+    191.130471
    ],
    "screened": [
     100.0,
@@ -4874,7 +4878,9 @@
     195.76516,
     196.567201,
     194.578115,
-    191.369906
+    191.369906,
+    191.305731,
+    192.396536
    ],
    "sri": [
     100.0,
@@ -6311,7 +6317,9 @@
     173.221466,
     174.85104,
     173.513321,
-    169.767734
+    169.767734,
+    169.524508,
+    170.375787
    ],
    "paris": [
     100.0,
@@ -7748,7 +7756,9 @@
     181.444251,
     182.021555,
     180.385843,
-    177.739828
+    177.739828,
+    177.547393,
+    178.244973
    ],
    "bnp_sri_pab": [
     100.0,
@@ -9185,7 +9195,9 @@
     160.387892,
     161.429823,
     160.483726,
-    157.844255
+    157.844255,
+    157.611136,
+    158.489881
    ]
   }
  }
