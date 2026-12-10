@@ -1,226 +1,236 @@
 {
- "genere_le_utc": "2026-12-09T18:27:49Z",
- "derniere_seance": "2026-12-09",
+ "genere_le_utc": "2026-12-10T20:15:37Z",
+ "derniere_seance": "2026-12-10",
  "fenetre": {
-  "debut": "2026-12-08T17:30:00+01:00",
-  "fin": "2026-12-09T17:30:00+01:00",
+  "debut": "2026-12-09T17:30:00+01:00",
+  "fin": "2026-12-10T17:30:00+01:00",
   "definition": "articles publiés après la clôture de la séance précédente et au plus tard à la clôture de cette séance (heure de Paris)"
  },
  "groupes": {
   "marche": {
-   "nb_articles": 80,
-   "nb_sources": 6,
+   "nb_articles": 197,
+   "nb_sources": 8,
    "nb_dates_approximatives": 0,
-   "solde_dates_fiables": -31.2,
-   "part_media_principal_pct": 48.8,
+   "solde_dates_fiables": -27.4,
+   "part_media_principal_pct": 31.5,
    "media_principal": "Bloomberg",
-   "solde_avec_plafond": -30.3,
-   "positif_pct": 25.0,
-   "neutre_pct": 18.8,
-   "negatif_pct": 56.2,
-   "solde": -31.2,
-   "marge_erreur": 18.5,
+   "solde_avec_plafond": -28.8,
+   "positif_pct": 19.8,
+   "neutre_pct": 33.0,
+   "negatif_pct": 47.2,
+   "solde": -27.4,
+   "marge_erreur": 10.8,
    "etiquette": "négatif",
    "plus_positifs": [
     {
-     "titre": "ECB’s Measured Rate Increases Appropriate, Vujcic Tells Euronews",
+     "titre": "EU agrees on deal to create a digital version of the euro",
+     "source": "Euronews Business",
+     "lien": "https://www.euronews.com/2026/12/10/eu-agrees-on-deal-to-create-a-digital-version-of-the-euro",
+     "score": 0.93,
+     "p_positif": 0.9443,
+     "p_negatif": 0.0143,
+     "probabilite": 0.944,
+     "date_publication_utc": "2026-12-10T06:45:56Z"
+    },
+    {
+     "titre": "Egypt steps up port expansion with international investment in bid to become a regional logistics hub",
+     "source": "Euronews Business",
+     "lien": "https://www.euronews.com/2026/12/09/egypt-steps-up-port-expansion-with-international-investment-in-bid-to-become-a-regional-lo",
+     "score": 0.93,
+     "p_positif": 0.9418,
+     "p_negatif": 0.0122,
+     "probabilite": 0.942,
+     "date_publication_utc": "2026-12-09T18:59:54Z"
+    },
+    {
+     "titre": "Brazil Debuts in Panda Bond Market in Push to Diversify Funding",
+     "source": "Bloomberg Markets",
+     "lien": "https://www.bloomberg.com/news/articles/2026-12-10/brazil-debuts-in-panda-bond-market-in-push-to-diversify-funding",
+     "score": 0.927,
+     "p_positif": 0.9406,
+     "p_negatif": 0.0133,
+     "probabilite": 0.941,
+     "date_publication_utc": "2026-12-10T13:47:17Z"
+    },
+    {
+     "titre": "Humana Sees Profits Ahead of Wall Street Views in Next Two Years",
+     "source": "Bloomberg Markets",
+     "lien": "https://www.bloomberg.com/news/articles/2026-12-10/humana-sees-profits-ahead-of-wall-street-views-in-next-two-years",
+     "score": 0.926,
+     "p_positif": 0.9443,
+     "p_negatif": 0.0178,
+     "probabilite": 0.944,
+     "date_publication_utc": "2026-12-10T14:07:40Z"
+    },
+    {
+     "titre": "South African Consumer Confidence Ticks Up Before Holiday Season",
      "source": "Bloomberg Economics",
-     "lien": "https://www.bloomberg.com/news/articles/2026-12-08/ecb-s-measured-rate-increases-appropriate-vujcic-tells-euronews",
-     "score": 0.908,
-     "p_positif": 0.9353,
-     "p_negatif": 0.0277,
-     "probabilite": 0.935,
-     "date_publication_utc": "2026-12-08T20:10:00Z"
-    },
-    {
-     "titre": "Wall Street Sees Record Muni Sales Above $600 Billion in 2027",
-     "source": "Bloomberg Markets",
-     "lien": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-sees-record-muni-sales-above-600-billion-in-2027",
-     "score": 0.902,
-     "p_positif": 0.9225,
-     "p_negatif": 0.02,
-     "probabilite": 0.922,
-     "date_publication_utc": "2026-12-08T18:12:42Z"
-    },
-    {
-     "titre": "India Share Placements Top $10 Billion Amid Corporate Fundraising Rush",
-     "source": "Bloomberg Markets",
-     "lien": "https://www.bloomberg.com/news/newsletters/2026-12-09/india-share-placements-top-10-billion-amid-corporate-fundraising-rush",
-     "score": 0.9,
-     "p_positif": 0.913,
-     "p_negatif": 0.013,
-     "probabilite": 0.913,
-     "date_publication_utc": "2026-12-09T02:33:15Z"
-    },
-    {
-     "titre": "Indonesia’s First IPO Since MSCI Threat Pops 25% in Rare Debut",
-     "source": "Bloomberg Markets",
-     "lien": "https://www.bloomberg.com/news/articles/2026-12-09/indonesia-s-first-ipo-since-msci-threat-pops-25-in-rare-debut",
-     "score": 0.898,
-     "p_positif": 0.9369,
-     "p_negatif": 0.0384,
-     "probabilite": 0.937,
-     "date_publication_utc": "2026-12-09T03:27:37Z"
-    },
-    {
-     "titre": "Vietnam Says US Trade Deal Done Days After Unveiling Trump Tower",
-     "source": "Bloomberg Economics",
-     "lien": "https://www.bloomberg.com/news/articles/2026-12-09/vietnam-says-us-trade-deal-done-days-after-unveiling-trump-tower",
-     "score": 0.868,
-     "p_positif": 0.8956,
-     "p_negatif": 0.0274,
-     "probabilite": 0.896,
-     "date_publication_utc": "2026-12-09T05:28:25Z"
+     "lien": "https://www.bloomberg.com/news/articles/2026-12-10/south-african-consumer-confidence-ticks-up-before-holiday-season",
+     "score": 0.925,
+     "p_positif": 0.9519,
+     "p_negatif": 0.0267,
+     "probabilite": 0.952,
+     "date_publication_utc": "2026-12-10T08:41:13Z"
     }
    ],
    "plus_negatifs": [
     {
-     "titre": "China’s Supply Glut Adds to Cheaper Oil in Driving Down Prices",
-     "source": "Bloomberg Economics",
-     "lien": "https://www.bloomberg.com/news/articles/2026-12-09/china-s-producer-inflation-cools-for-first-time-in-four-months",
-     "score": -0.964,
-     "p_positif": 0.0093,
-     "p_negatif": 0.9732,
-     "probabilite": 0.973,
-     "date_publication_utc": "2026-12-09T01:34:19Z"
-    },
-    {
-     "titre": "Corn Falls to Two-Week Low on Weak Demand for Exports, Ethanol",
-     "source": "Bloomberg Markets",
-     "lien": "https://www.bloomberg.com/news/articles/2026-12-09/corn-falls-to-two-week-low-on-weak-demand-for-exports-ethanol",
-     "score": -0.962,
-     "p_positif": 0.0105,
-     "p_negatif": 0.9729,
-     "probabilite": 0.973,
-     "date_publication_utc": "2026-12-09T04:24:38Z"
-    },
-    {
-     "titre": "Gold Prices Fall Ahead of Fed Decision",
+     "titre": "European Indexes Fall as Tech, Bank Stocks Weaken",
      "source": "WSJ Markets",
-     "lien": "https://www.wsj.com/finance/investing/gold-prices-fall-ahead-of-fed-decision-8525bc87",
-     "score": -0.962,
-     "p_positif": 0.0116,
-     "p_negatif": 0.9733,
+     "lien": "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-led-by-chip-stocks-d0c448b8",
+     "score": -0.965,
+     "p_positif": 0.0089,
+     "p_negatif": 0.9735,
+     "probabilite": 0.974,
+     "date_publication_utc": "2026-12-10T08:37:00Z"
+    },
+    {
+     "titre": "US existing home sales hit 16-year low in sign of housing market stress",
+     "source": "FT Global Economy",
+     "lien": "https://www.ft.com/content/4d028654-23fb-4eee-8fb0-606d9ec30b73?syn-25a6b1a6=1",
+     "score": -0.964,
+     "p_positif": 0.0089,
+     "p_negatif": 0.9731,
      "probabilite": 0.973,
-     "date_publication_utc": "2026-12-09T02:18:00Z"
+     "date_publication_utc": "2026-12-09T18:47:55Z"
     },
     {
-     "titre": "Container Shipping Windfall Year Set to Give Way to Vessel Glut",
-     "source": "Bloomberg Economics",
-     "lien": "https://www.bloomberg.com/news/articles/2026-12-09/container-shipping-windfall-year-set-to-give-way-to-vessel-glut",
-     "score": -0.961,
-     "p_positif": 0.0113,
-     "p_negatif": 0.9718,
+     "titre": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+     "source": "CNBC Economy",
+     "lien": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+     "score": -0.963,
+     "p_positif": 0.0089,
+     "p_negatif": 0.9722,
      "probabilite": 0.972,
-     "date_publication_utc": "2026-12-09T02:00:00Z"
+     "date_publication_utc": "2026-12-09T21:38:45Z"
     },
     {
-     "titre": "Philippine Builder Vista Land Risks First Bond Payment Miss",
-     "source": "Bloomberg Markets",
-     "lien": "https://www.bloomberg.com/news/articles/2026-12-09/philippines-vista-land-bonds-halted-pending-payment-disclosure",
-     "score": -0.959,
-     "p_positif": 0.011,
-     "p_negatif": 0.9703,
-     "probabilite": 0.97,
-     "date_publication_utc": "2026-12-09T00:48:57Z"
+     "titre": "UK House Price Gauge Plunges to a Three-Year Low",
+     "source": "Bloomberg Economics",
+     "lien": "https://www.bloomberg.com/news/articles/2026-12-10/uk-house-price-gauge-plunges-to-a-three-year-low",
+     "score": -0.963,
+     "p_positif": 0.0079,
+     "p_negatif": 0.9706,
+     "probabilite": 0.971,
+     "date_publication_utc": "2026-12-10T00:01:00Z"
+    },
+    {
+     "titre": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+     "source": "CNBC Europe",
+     "lien": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+     "score": -0.961,
+     "p_positif": 0.0079,
+     "p_negatif": 0.969,
+     "probabilite": 0.969,
+     "date_publication_utc": "2026-12-09T21:02:07Z"
     }
    ],
    "releves_reussis": 4,
    "releves_attendus": 8,
-   "plus_long_trou_heures": 11.1,
+   "plus_long_trou_heures": 17.2,
    "couverture_partielle": true
   },
   "esg": {
-   "nb_articles": 17,
-   "nb_sources": 13,
+   "nb_articles": 39,
+   "nb_sources": 27,
    "nb_dates_approximatives": 0,
-   "solde_dates_fiables": 17.6,
-   "part_media_principal_pct": 17.6,
+   "solde_dates_fiables": 25.6,
+   "part_media_principal_pct": 15.4,
    "media_principal": "Edie",
-   "solde_avec_plafond": 17.6,
-   "positif_pct": 29.4,
-   "neutre_pct": 58.8,
-   "negatif_pct": 11.8,
-   "solde": 17.6,
-   "marge_erreur": 29.3,
-   "etiquette": "signal insuffisant",
+   "solde_avec_plafond": 25.6,
+   "positif_pct": 33.3,
+   "neutre_pct": 59.0,
+   "negatif_pct": 7.7,
+   "solde": 25.6,
+   "marge_erreur": 18.4,
+   "etiquette": "positif",
    "plus_positifs": [
     {
-     "titre": "FAB achieves A- CDP climate change score",
-     "source": "www.wam.ae",
-     "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdDd4b1BSRTc4VExuUEMzM3ZMOWNjdlYtUF9QbXZYVm5OYTY1SkRITmJ4Rk1UOUEyeko3TzU1dVBwSzFqN3lmeTNRWTl1dHB4RzJ3dzdlcjFCV3FqTlF2cnF0aVhOYlp3dGJDUmVjQlZBeGR4NDNBY1ZIOV9mZVd1NA?oc=5",
-     "score": 0.881,
-     "p_positif": 0.8912,
-     "p_negatif": 0.01,
-     "probabilite": 0.891,
-     "date_publication_utc": "2026-12-08T17:03:47Z"
-    },
-    {
-     "titre": "HSBC launches SAF program to decarbonize business travel",
-     "source": "ESG Dive",
-     "lien": "https://www.esgdive.com/news/hsbc-launches-saf-program-to-decarbonize-business-travel/876709/",
-     "score": 0.852,
-     "p_positif": 0.8607,
-     "p_negatif": 0.0086,
-     "probabilite": 0.861,
-     "date_publication_utc": "2026-12-08T17:30:01Z"
-    },
-    {
-     "titre": "HSBC to fund SAF purchases through business travel programme",
+     "titre": "Study: Matching Scottish offshore wind with grid build-out could have saved consumers £1.2bn",
      "source": "Edie",
-     "lien": "https://www.edie.net/hsbc-to-fund-saf-purchases-through-business-travel-programme/",
-     "score": 0.83,
-     "p_positif": 0.8366,
-     "p_negatif": 0.0069,
-     "probabilite": 0.837,
-     "date_publication_utc": "2026-12-08T16:56:11Z"
+     "lien": "https://www.edie.net/study-matching-scottish-offshore-wind-with-grid-build-out-could-have-saved-consumers-1-2bn/",
+     "score": 0.889,
+     "p_positif": 0.9193,
+     "p_negatif": 0.0298,
+     "probabilite": 0.919,
+     "date_publication_utc": "2026-12-09T17:16:39Z"
     },
     {
-     "titre": "World Bank Group, FirstRand to boost small business lending, climate finance and jobs across sub-Saharan Africa",
-     "source": "CitiNewsroom.com",
-     "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa3Q1Z3FjbHFEVVpuWjBTVG42bGlveUttQ09WZnVSVDRtMXVnSG5GSFM1MlNmdkxudmNfclAtLWlMZmpzWXJjNm9TMm1IME1uUDh0VGNCTkNjbWQzSk9tY0RLdHY2SVU0UG9hUDc2ejF0YkF3dTR6RHZtYnpINjBpREktanVudlFGbFlKYlhBVGljaDEtbVhhWWpVUHdlSGVpZWxqRlZBaW0wX0pUYlFscnlOUFoyZDF0dGRwZ1l0MG5QMXNPTXQ2OUEtc2dfbnNxLXNULW1RNmoyTTdrRVliRw?oc=5",
-     "score": 0.741,
-     "p_positif": 0.7488,
-     "p_negatif": 0.0074,
-     "probabilite": 0.749,
-     "date_publication_utc": "2026-12-08T17:03:45Z"
+     "titre": "Meta's Emissions Jump 45% to 11.9 Million Tons, Putting 2030 Net-Zero Date Under Review",
+     "source": "ESG News",
+     "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xV181S0toX3UxMTlHMVg5OExjdlZWdURuN2RQdmxCM19FQUZjOVlSdUhSU3RLbHBzU0pod19IbmVZZXotX0FOQlpEa1RfMWlMN1hGMEpLYXhtR09MLTBuQWlVM1c?oc=5",
+     "score": 0.882,
+     "p_positif": 0.9202,
+     "p_negatif": 0.0383,
+     "probabilite": 0.92,
+     "date_publication_utc": "2026-12-10T13:53:46Z"
     },
     {
-     "titre": "England unveils new flood strategy as CCC warns Scotland is ‘not prepared’",
-     "source": "Edie",
-     "lien": "https://www.edie.net/england-unveils-new-flood-strategy-as-ccc-warns-scotland-is-not-prepared/",
-     "score": 0.173,
-     "p_positif": 0.5399,
-     "p_negatif": 0.3665,
-     "probabilite": 0.54,
-     "date_publication_utc": "2026-12-09T00:01:14Z"
+     "titre": "Copenhagen Infrastructure Partners Raises €2.5 Billion for Energy Transition Credit Fund",
+     "source": "ESG Today",
+     "lien": "https://www.esgtoday.com/copenhagen-infrastructure-partners-raises-e2-5-billion-for-energy-transition-credit-fund/",
+     "score": 0.866,
+     "p_positif": 0.8769,
+     "p_negatif": 0.0108,
+     "probabilite": 0.877,
+     "date_publication_utc": "2026-12-10T11:54:04Z"
+    },
+    {
+     "titre": "Himadri Speciality Chemical scores 84 in S&P Global ESG assessment",
+     "source": "Manufacturing Today India",
+     "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFakR3aTU3Q3EzLS1WMDVVcmM4N3lUekZGX3MxNG9hTW9EbE9Fd0YyT1lBSTlqYnl1THQ0WU1GSmxsaEZZVENBNml2dEdCa0NvS0ctcnVIUTVocXhwVUdKZ1haS3ZyQXhvUjZIYmdyV083dkszTGMtYl9B?oc=5",
+     "score": 0.862,
+     "p_positif": 0.8844,
+     "p_negatif": 0.022,
+     "probabilite": 0.884,
+     "date_publication_utc": "2026-12-10T07:22:16Z"
+    },
+    {
+     "titre": "HDBank has been in the Top 100 Sustainable Development Enterprises for 8 consecutive years.",
+     "source": "Vietnam.vn",
+     "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRUZGWGg2M1pPTFVMcWlaQm13TmhZdzZJMEhPLVFNRGVwUG9YMFU4SHdpckNfTTVtdTNUZlVUWlpJQ2xxdzBCWThZVGJhbE9TaGZHMTZaelBnS040TEdMOFlMVGZ5c2pWZ0hLWWNLWnFsOFJDeTM5RjM3dVl6a2swSjR5d0gtdFlMVXBodmg4WDlDMG5vd19BWA?oc=5",
+     "score": 0.844,
+     "p_positif": 0.853,
+     "p_negatif": 0.0092,
+     "probabilite": 0.853,
+     "date_publication_utc": "2026-12-10T05:38:11Z"
     }
    ],
    "plus_negatifs": [
     {
-     "titre": "Nestlé and Bunge block Fangiono Group palm oil suppliers over deforestation concerns",
-     "source": "Edie",
-     "lien": "https://www.edie.net/nestle-and-bunge-block-fangiono-group-palm-oil-suppliers-over-deforestation-concerns/",
-     "score": -0.943,
-     "p_positif": 0.0086,
-     "p_negatif": 0.9513,
-     "probabilite": 0.951,
-     "date_publication_utc": "2026-12-08T16:38:20Z"
+     "titre": "US Sustainable Assets Under Management Fall to $5.3 Trillion in 2026",
+     "source": "Wisevoter",
+     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb09pbTRGTGJqMmpJblZtWUNhcjg3UWVBUmNVQTdQVndiOVVKT2s3a0RlM0oxNS1mazZ4NG5fQjFZci1Sa0c3R1BpbVZiUlVyQ1hhN2lLdjJ5VnR2UC1Fa2lDVTBEV3JGQXlqVHJCUFJLMFVpMkZIOTI3d1lvWUl2NnhxZzJfVG8y?oc=5",
+     "score": -0.965,
+     "p_positif": 0.0082,
+     "p_negatif": 0.973,
+     "probabilite": 0.973,
+     "date_publication_utc": "2026-12-10T04:39:00Z"
     },
     {
-     "titre": "The Airline Graveyard Has a Governance Problem",
-     "source": "ESG News.earth",
-     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdENrUkdPRFZoNy1BU2VCZ0VadFl0SEloQWdVSzk4Y0wwcm0yNUlDWUlOWjdzLV9DQ09vZW55QkdjalpUS1dXc1ZzeENVeVpGSFhKZFVlQTU5WnljcWJrYmxNdnBPeTVhUEJaSG9CYjRVZENNc1Z1aEtDeklST192T29wZ2taV1dQcVowV1E3TVNPZ3lVdkdacDQybw?oc=5",
-     "score": -0.705,
-     "p_positif": 0.0207,
-     "p_negatif": 0.7256,
-     "probabilite": 0.726,
-     "date_publication_utc": "2026-12-09T05:31:46Z"
+     "titre": "The rise of ‘greenhushing’ and the fall of sustainable assets in US SIF latest tally",
+     "source": "ImpactAlpha",
+     "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOME1Kd1F4YkVnQTZ5Wmc4YlFtT2tMaW1LZHZyY0hvc08zVUFIT082dF81bkRuM1Nyc1JwSUtiTjJIQ256OUxORTc2UklxTTB6TUhLVzh2cGdJRkRyUlJieDJ2NVQ5czNVTTVRWmlIdjZlVUZqaVdua2gxbVFtOU9MSXBQVWtncU9PTTEzVWtWWE1ZRHJ0dDl6MWhYY081ZHlYdEZub01Ed1ZDM1E?oc=5",
+     "score": -0.894,
+     "p_positif": 0.0319,
+     "p_negatif": 0.9257,
+     "probabilite": 0.926,
+     "date_publication_utc": "2026-12-10T04:41:45Z"
+    },
+    {
+     "titre": "Why SBTi no longer focuses on 1.5 C of warming",
+     "source": "Trellis",
+     "lien": "https://trellis.net/article/sbti-net-zero-standard-temperature-alignment/",
+     "score": -0.535,
+     "p_positif": 0.0313,
+     "p_negatif": 0.5661,
+     "probabilite": 0.566,
+     "date_publication_utc": "2026-12-10T11:00:00Z"
     }
    ],
    "releves_reussis": 4,
    "releves_attendus": 8,
-   "plus_long_trou_heures": 11.1,
+   "plus_long_trou_heures": 17.2,
    "couverture_partielle": true
   }
  },
@@ -1866,84 +1876,126 @@
   {
    "seance": "2026-12-09",
    "groupe": "esg",
-   "nb_articles": 17,
-   "nb_sources": 13,
-   "positif_pct": 29.4,
-   "neutre_pct": 58.8,
-   "negatif_pct": 11.8,
-   "solde": 17.6,
-   "marge_erreur": 29.3,
-   "etiquette": "signal insuffisant",
+   "nb_articles": 52,
+   "nb_sources": 29,
+   "positif_pct": 30.8,
+   "neutre_pct": 48.1,
+   "negatif_pct": 21.2,
+   "solde": 9.6,
+   "marge_erreur": 19.4,
+   "etiquette": "neutre",
    "couverture_partielle": true,
    "releves_reussis": 4.0,
    "releves_attendus": 8.0,
-   "plus_long_trou_heures": 11.1,
+   "plus_long_trou_heures": 15.5,
    "nb_dates_approximatives": 0.0,
-   "solde_dates_fiables": 17.6,
+   "solde_dates_fiables": 9.6,
    "media_principal": "Edie",
-   "part_media_principal_pct": 17.6,
-   "solde_avec_plafond": 17.6
+   "part_media_principal_pct": 13.5,
+   "solde_avec_plafond": 9.6
   },
   {
    "seance": "2026-12-09",
    "groupe": "marche",
-   "nb_articles": 80,
-   "nb_sources": 6,
-   "positif_pct": 25.0,
-   "neutre_pct": 18.8,
-   "negatif_pct": 56.2,
-   "solde": -31.2,
-   "marge_erreur": 18.5,
+   "nb_articles": 141,
+   "nb_sources": 8,
+   "positif_pct": 24.1,
+   "neutre_pct": 24.8,
+   "negatif_pct": 51.1,
+   "solde": -27.0,
+   "marge_erreur": 13.6,
    "etiquette": "négatif",
    "couverture_partielle": true,
    "releves_reussis": 4.0,
    "releves_attendus": 8.0,
-   "plus_long_trou_heures": 11.1,
+   "plus_long_trou_heures": 15.5,
    "nb_dates_approximatives": 0.0,
-   "solde_dates_fiables": -31.2,
+   "solde_dates_fiables": -27.0,
    "media_principal": "Bloomberg",
-   "part_media_principal_pct": 48.8,
-   "solde_avec_plafond": -30.3
+   "part_media_principal_pct": 36.9,
+   "solde_avec_plafond": -26.6
+  },
+  {
+   "seance": "2026-12-10",
+   "groupe": "esg",
+   "nb_articles": 39,
+   "nb_sources": 27,
+   "positif_pct": 33.3,
+   "neutre_pct": 59.0,
+   "negatif_pct": 7.7,
+   "solde": 25.6,
+   "marge_erreur": 18.4,
+   "etiquette": "positif",
+   "couverture_partielle": true,
+   "releves_reussis": 4.0,
+   "releves_attendus": 8.0,
+   "plus_long_trou_heures": 17.2,
+   "nb_dates_approximatives": 0.0,
+   "solde_dates_fiables": 25.6,
+   "media_principal": "Edie",
+   "part_media_principal_pct": 15.4,
+   "solde_avec_plafond": 25.6
+  },
+  {
+   "seance": "2026-12-10",
+   "groupe": "marche",
+   "nb_articles": 197,
+   "nb_sources": 8,
+   "positif_pct": 19.8,
+   "neutre_pct": 33.0,
+   "negatif_pct": 47.2,
+   "solde": -27.4,
+   "marge_erreur": 10.8,
+   "etiquette": "négatif",
+   "couverture_partielle": true,
+   "releves_reussis": 4.0,
+   "releves_attendus": 8.0,
+   "plus_long_trou_heures": 17.2,
+   "nb_dates_approximatives": 0.0,
+   "solde_dates_fiables": -27.4,
+   "media_principal": "Bloomberg",
+   "part_media_principal_pct": 31.5,
+   "solde_avec_plafond": -28.8
   }
  ],
  "repartition_medias": {
   "marche": {
-   "nb_articles": 4031,
+   "nb_articles": 4052,
    "nb_seances": 20,
    "parts_pct": {
-    "Bloomberg": 40.8,
-    "Wall Street Journal": 17.1,
-    "Financial Times": 14.0,
-    "New York Times": 10.9,
-    "BBC": 7.5,
-    "CNBC": 4.5,
-    "Euronews": 2.9,
-    "The Guardian": 1.6,
+    "Bloomberg": 39.2,
+    "Wall Street Journal": 17.3,
+    "Financial Times": 14.4,
+    "New York Times": 11.2,
+    "BBC": 7.8,
+    "CNBC": 4.8,
+    "Euronews": 3.2,
+    "The Guardian": 1.4,
     "Deutsche Welle": 0.7
    },
    "autres_medias_pct": 0.0
   },
   "esg": {
-   "nb_articles": 1217,
+   "nb_articles": 1233,
    "nb_seances": 20,
    "parts_pct": {
-    "Edie": 10.6,
+    "Edie": 10.8,
     "ESG Today": 8.4,
-    "ESG News": 6.2,
+    "ESG News": 5.9,
     "Responsible Investor": 5.4,
-    "Financial Times": 4.4,
+    "Financial Times": 4.5,
     "ESG Dive": 3.0,
+    "Trellis": 2.3,
     "Yahoo Finance UK": 2.1,
-    "Trellis": 2.1,
-    "Vietnam.vn": 1.6,
-    "Sustainable Views": 1.4,
-    "Yahoo Finance": 1.2,
+    "Vietnam.vn": 1.7,
+    "Sustainable Views": 1.5,
+    "Yahoo Finance": 1.1,
+    "Wisevoter": 1.1,
     "GreenMoney": 1.0,
-    "Wisevoter": 1.0,
-    "New Private Markets": 0.9,
-    "Reuters": 0.9
+    "Asset Publishing and Research": 0.9,
+    "Investment Week": 0.8
    },
-   "autres_medias_pct": 56.1
+   "autres_medias_pct": 56.0
   }
  },
  "agregats": {
@@ -2016,10 +2068,10 @@
     {
      "debut": "2026-12-07",
      "fin": "2026-12-13",
-     "derniere_seance": "2026-12-09",
+     "derniere_seance": "2026-12-10",
      "solde_moyen": null,
      "nb_jours": 0,
-     "nb_jours_ecartes": 3
+     "nb_jours_ecartes": 4
     }
    ],
    "mois": [
@@ -2042,10 +2094,10 @@
     {
      "debut": "2026-12-01",
      "fin": "2026-12-31",
-     "derniere_seance": "2026-12-09",
+     "derniere_seance": "2026-12-10",
      "solde_moyen": null,
      "nb_jours": 0,
-     "nb_jours_ecartes": 7
+     "nb_jours_ecartes": 8
     }
    ]
   },
@@ -2118,10 +2170,10 @@
     {
      "debut": "2026-12-07",
      "fin": "2026-12-13",
-     "derniere_seance": "2026-12-09",
+     "derniere_seance": "2026-12-10",
      "solde_moyen": null,
      "nb_jours": 0,
-     "nb_jours_ecartes": 3
+     "nb_jours_ecartes": 4
     }
    ],
    "mois": [
@@ -2144,10 +2196,10 @@
     {
      "debut": "2026-12-01",
      "fin": "2026-12-31",
-     "derniere_seance": "2026-12-09",
+     "derniere_seance": "2026-12-10",
      "solde_moyen": null,
      "nb_jours": 0,
-     "nb_jours_ecartes": 7
+     "nb_jours_ecartes": 8
     }
    ]
   }
