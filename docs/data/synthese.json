@@ -1,52 +1,52 @@
 {
- "genere_le_utc": "2026-12-11T21:26:41Z",
+ "genere_le_utc": "2026-12-12T20:08:41Z",
  "methode": "Phrases générées par des règles fixes (aucune intelligence artificielle) : voir pipeline/synthese.py.",
  "defaut": "sri",
  "par_etf": {
   "screened": [
-   "Humeur du marché : négative le vendredi 11/12 (solde −34, marge ±16, 87 articles) — journée partiellement relevée.",
+   "Humeur du marché : négative le vendredi 11/12 (solde −36, marge ±13, 132 articles) — journée partiellement relevée.",
    "Sur les 5 dernières journées de bourse : 5 négatives.",
-   "Actualité ESG le vendredi 11/12 : signal insuffisant (20 articles) — journée partiellement relevée.",
+   "Actualité ESG : positive le vendredi 11/12 (solde +14, marge ±12, 66 articles) — journée partiellement relevée.",
    "Sur 5 séances, l'ETF World Screened fait jeu égal avec le MSCI World (−2,3 % contre −2,3 %) ; sur un an, l'écart est de −1,0 point.",
    "Test principal (sentiment du marché du jour et performance relative de l'ETF World SRI le lendemain) : pas encore interprétable (25 / 60 jours de bourse exploitables ; résultats attendus vers le 04/02/2027)."
   ],
   "sri": [
-   "Humeur du marché : négative le vendredi 11/12 (solde −34, marge ±16, 87 articles) — journée partiellement relevée.",
+   "Humeur du marché : négative le vendredi 11/12 (solde −36, marge ±13, 132 articles) — journée partiellement relevée.",
    "Sur les 5 dernières journées de bourse : 5 négatives.",
-   "Actualité ESG le vendredi 11/12 : signal insuffisant (20 articles) — journée partiellement relevée.",
+   "Actualité ESG : positive le vendredi 11/12 (solde +14, marge ±12, 66 articles) — journée partiellement relevée.",
    "Sur 5 séances, l'ETF World SRI sous-performe le MSCI World de 0,8 point (−3,1 % contre −2,3 %) ; sur un an, l'écart est de +0,5 point.",
    "Test principal (sentiment du marché du jour et performance relative de l'ETF World SRI le lendemain) : pas encore interprétable (25 / 60 jours de bourse exploitables ; résultats attendus vers le 04/02/2027)."
   ],
   "paris": [
-   "Humeur du marché : négative le vendredi 11/12 (solde −34, marge ±16, 87 articles) — journée partiellement relevée.",
+   "Humeur du marché : négative le vendredi 11/12 (solde −36, marge ±13, 132 articles) — journée partiellement relevée.",
    "Sur les 5 dernières journées de bourse : 5 négatives.",
-   "Actualité ESG le vendredi 11/12 : signal insuffisant (20 articles) — journée partiellement relevée.",
+   "Actualité ESG : positive le vendredi 11/12 (solde +14, marge ±12, 66 articles) — journée partiellement relevée.",
    "Sur 5 séances, l'ETF World Paris-Aligned fait jeu égal avec le MSCI World (−2,3 % contre −2,3 %) ; sur un an, l'écart est de −2,9 points.",
    "Test principal (sentiment du marché du jour et performance relative de l'ETF World SRI le lendemain) : pas encore interprétable (25 / 60 jours de bourse exploitables ; résultats attendus vers le 04/02/2027)."
   ],
   "bnp_sri_pab": [
-   "Humeur du marché : négative le vendredi 11/12 (solde −34, marge ±16, 87 articles) — journée partiellement relevée.",
+   "Humeur du marché : négative le vendredi 11/12 (solde −36, marge ±13, 132 articles) — journée partiellement relevée.",
    "Sur les 5 dernières journées de bourse : 5 négatives.",
-   "Actualité ESG le vendredi 11/12 : signal insuffisant (20 articles) — journée partiellement relevée.",
+   "Actualité ESG : positive le vendredi 11/12 (solde +14, marge ±12, 66 articles) — journée partiellement relevée.",
    "Sur 5 séances, l'ETF BNP Easy SRI PAB sous-performe le MSCI World de 0,2 point (−2,6 % contre −2,3 %) ; sur un an, l'écart est de +0,7 point.",
    "Test principal (sentiment du marché du jour et performance relative de l'ETF World SRI le lendemain) : pas encore interprétable (25 / 60 jours de bourse exploitables ; résultats attendus vers le 04/02/2027)."
   ]
  },
  "essentiel_par_etf": {
   "screened": [
-   "Humeur du marché : négative le vendredi 11/12 (solde −34, marge ±16, 87 articles) — journée partiellement relevée.",
+   "Humeur du marché : négative le vendredi 11/12 (solde −36, marge ±13, 132 articles) — journée partiellement relevée.",
    "Sur 5 séances, l'ETF World Screened fait jeu égal avec le MSCI World (−2,3 % contre −2,3 %) ; sur un an, l'écart est de −1,0 point."
   ],
   "sri": [
-   "Humeur du marché : négative le vendredi 11/12 (solde −34, marge ±16, 87 articles) — journée partiellement relevée.",
+   "Humeur du marché : négative le vendredi 11/12 (solde −36, marge ±13, 132 articles) — journée partiellement relevée.",
    "Sur 5 séances, l'ETF World SRI sous-performe le MSCI World de 0,8 point (−3,1 % contre −2,3 %) ; sur un an, l'écart est de +0,5 point."
   ],
   "paris": [
-   "Humeur du marché : négative le vendredi 11/12 (solde −34, marge ±16, 87 articles) — journée partiellement relevée.",
+   "Humeur du marché : négative le vendredi 11/12 (solde −36, marge ±13, 132 articles) — journée partiellement relevée.",
    "Sur 5 séances, l'ETF World Paris-Aligned fait jeu égal avec le MSCI World (−2,3 % contre −2,3 %) ; sur un an, l'écart est de −2,9 points."
   ],
   "bnp_sri_pab": [
-   "Humeur du marché : négative le vendredi 11/12 (solde −34, marge ±16, 87 articles) — journée partiellement relevée.",
+   "Humeur du marché : négative le vendredi 11/12 (solde −36, marge ±13, 132 articles) — journée partiellement relevée.",
    "Sur 5 séances, l'ETF BNP Easy SRI PAB sous-performe le MSCI World de 0,2 point (−2,6 % contre −2,3 %) ; sur un an, l'écart est de +0,7 point."
   ]
  }

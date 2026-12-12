@@ -1,5 +1,5 @@
 {
- "genere_le_utc": "2026-12-11T21:26:41Z",
+ "genere_le_utc": "2026-12-12T20:08:41Z",
  "derniere_seance": "2026-12-11",
  "fenetre": {
   "debut": "2026-12-10T17:30:00+01:00",
@@ -8,20 +8,30 @@
  },
  "groupes": {
   "marche": {
-   "nb_articles": 87,
-   "nb_sources": 6,
+   "nb_articles": 132,
+   "nb_sources": 7,
    "nb_dates_approximatives": 0,
-   "solde_dates_fiables": -34.5,
-   "part_media_principal_pct": 40.2,
+   "solde_dates_fiables": -36.4,
+   "part_media_principal_pct": 35.6,
    "media_principal": "Bloomberg",
-   "solde_avec_plafond": -38.9,
-   "positif_pct": 18.4,
-   "neutre_pct": 28.7,
-   "negatif_pct": 52.9,
-   "solde": -34.5,
-   "marge_erreur": 16.2,
+   "solde_avec_plafond": -38.8,
+   "positif_pct": 18.2,
+   "neutre_pct": 27.3,
+   "negatif_pct": 54.5,
+   "solde": -36.4,
+   "marge_erreur": 13.2,
    "etiquette": "négatif",
    "plus_positifs": [
+    {
+     "titre": "Elon Musk Spurs European Effort to Narrow Gaps in Global Space Race",
+     "source": "NYT Business",
+     "lien": "https://www.nytimes.com/2026/12/11/business/europe-space-airbus-leonardo-thales.html",
+     "score": 0.931,
+     "p_positif": 0.9502,
+     "p_negatif": 0.0193,
+     "probabilite": 0.95,
+     "date_publication_utc": "2026-12-11T15:06:54Z"
+    },
     {
      "titre": "Fitch Lifts Global Growth Outlook on AI Boom",
      "source": "WSJ Economy",
@@ -61,19 +71,29 @@
      "p_negatif": 0.0158,
      "probabilite": 0.931,
      "date_publication_utc": "2026-12-10T21:55:20Z"
-    },
-    {
-     "titre": "UK close to finalising plans to increase tariffs on Chinese EVs",
-     "source": "FT Global Economy",
-     "lien": "https://www.ft.com/content/d0d85644-b592-4146-a8b6-80965496d2fa?syn-25a6b1a6=1",
-     "score": 0.903,
-     "p_positif": 0.9189,
-     "p_negatif": 0.0155,
-     "probabilite": 0.919,
-     "date_publication_utc": "2026-12-11T05:00:30Z"
     }
    ],
    "plus_negatifs": [
+    {
+     "titre": "Thailand Faces Weaker Tourism in 2027 as Chinese Arrivals Shrink",
+     "source": "Bloomberg Economics",
+     "lien": "https://www.bloomberg.com/news/articles/2026-12-11/thailand-faces-weaker-tourism-in-2027-as-chinese-arrivals-shrink",
+     "score": -0.963,
+     "p_positif": 0.0096,
+     "p_negatif": 0.9731,
+     "probabilite": 0.973,
+     "date_publication_utc": "2026-12-11T08:32:02Z"
+    },
+    {
+     "titre": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+     "source": "CNBC Europe",
+     "lien": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+     "score": -0.963,
+     "p_positif": 0.0087,
+     "p_negatif": 0.9717,
+     "probabilite": 0.972,
+     "date_publication_utc": "2026-12-11T10:32:28Z"
+    },
     {
      "titre": "Iron Ore Slumps to Three-Week Low on Weak China Steel Demand",
      "source": "Bloomberg Markets",
@@ -103,48 +123,48 @@
      "p_negatif": 0.9702,
      "probabilite": 0.97,
      "date_publication_utc": "2026-12-10T22:11:47Z"
-    },
-    {
-     "titre": "Long-Dated U.S. Treasury Yields Hit Two-Week Low",
-     "source": "WSJ Markets",
-     "lien": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a",
-     "score": -0.961,
-     "p_positif": 0.0087,
-     "p_negatif": 0.9699,
-     "probabilite": 0.97,
-     "date_publication_utc": "2026-12-11T07:30:00Z"
-    },
-    {
-     "titre": "U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears",
-     "source": "WSJ Markets",
-     "lien": "https://www.wsj.com/finance/investing/u-s-stocks-slide-on-inflation-nvidia-ai-funding-fears-b29dcc33",
-     "score": -0.96,
-     "p_positif": 0.0107,
-     "p_negatif": 0.9706,
-     "probabilite": 0.971,
-     "date_publication_utc": "2026-12-10T22:45:00Z"
     }
    ],
    "releves_reussis": 2,
    "releves_attendus": 8,
-   "plus_long_trou_heures": 15.2,
+   "plus_long_trou_heures": 18.9,
    "couverture_partielle": true
   },
   "esg": {
-   "nb_articles": 20,
-   "nb_sources": 18,
+   "nb_articles": 66,
+   "nb_sources": 38,
    "nb_dates_approximatives": 0,
-   "solde_dates_fiables": 5.0,
-   "part_media_principal_pct": 10.0,
-   "media_principal": "www.wam.ae",
-   "solde_avec_plafond": 5.0,
-   "positif_pct": 15.0,
-   "neutre_pct": 75.0,
-   "negatif_pct": 10.0,
-   "solde": 5.0,
-   "marge_erreur": 21.8,
-   "etiquette": "signal insuffisant",
+   "solde_dates_fiables": 13.6,
+   "part_media_principal_pct": 25.8,
+   "media_principal": "ESG News",
+   "solde_avec_plafond": 13.6,
+   "positif_pct": 21.2,
+   "neutre_pct": 71.2,
+   "negatif_pct": 7.6,
+   "solde": 13.6,
+   "marge_erreur": 12.5,
+   "etiquette": "positif",
    "plus_positifs": [
+    {
+     "titre": "Green credit awaits a boost from interest rate support of 2% per annum.",
+     "source": "Vietnam.vn",
+     "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYU1ZcVRRQkt1N195VS1YZWUxWmZDX0pJeldxNE1meGZ3Ry1ncnFXX2RIYUFLUjdPNmN5M1A3akJqRlZySk9nLXhiMk44Umo4dEpjNjUxTjk5TUZXekRiNmdpS2VtRF9vRjZaY28yc2ViekxtMWNLM2NXQ09sRkRrbldn?oc=5",
+     "score": 0.933,
+     "p_positif": 0.9495,
+     "p_negatif": 0.0161,
+     "probabilite": 0.95,
+     "date_publication_utc": "2026-12-11T05:03:06Z"
+    },
+    {
+     "titre": "Sustainable investment market regaining momentum in United States",
+     "source": "Sustainability Online",
+     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaGhfQUF2YUR0SDZDQTlhU29pX1JUVEUwd3dNblBFRUxvbGVWejlraExPSHR3OWVnYXE2WXBLTE1NRE14YnJMbnlHVlk3UE5wbF9ORUlvSDBuTjBtZGtXVHByUU5VU2IwNmNwNU9ROUhMcWRsbEtfOEtYUVM5bTFvNy1BVmJsd0RWaHFvVmRDLXBmaTVuNmZoa19OemxfTG0tNmNJUTZ1VQ?oc=5",
+     "score": 0.909,
+     "p_positif": 0.9272,
+     "p_negatif": 0.0182,
+     "probabilite": 0.927,
+     "date_publication_utc": "2026-12-11T08:30:00Z"
+    },
     {
      "titre": "Goldman Sachs Surpasses $750 Billion Sustainable Finance Goal Early",
      "source": "www.tokenpost.com",
@@ -156,24 +176,24 @@
      "date_publication_utc": "2026-12-11T02:05:00Z"
     },
     {
-     "titre": "Goldman Sachs Hits $750 Bln Sustainable Finance Goal Early",
-     "source": "RTTNews",
-     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeEFzSkNOT21OTUJmRFBrc3NjU0Z1Z3BaOWNiUUJoNWZIVTIxeHpKcTI2Tm92aDJRU0tBRldzNjg0dTZsc0tacE9GSnhFdGpkdlVnMU9wdGVMU1pJOENOX0R3S01TR0lDS3l3UzNFNjNMUGxDcWhIZXBXajA5U284bVFFZHVnQ3VfbXRfSi1oVG5ZbmZXZVYxT1RlQ0kyZG8?oc=5",
-     "score": 0.763,
-     "p_positif": 0.78,
-     "p_negatif": 0.0173,
-     "probabilite": 0.78,
-     "date_publication_utc": "2026-12-10T22:31:00Z"
+     "titre": "UN Water Conference renews efforts to improve global water and sanitation conditions",
+     "source": "Edie",
+     "lien": "https://www.edie.net/un-water-conference-renews-efforts-to-improve-global-water-and-sanitation-conditions/",
+     "score": 0.854,
+     "p_positif": 0.8625,
+     "p_negatif": 0.0084,
+     "probabilite": 0.863,
+     "date_publication_utc": "2026-12-11T12:35:31Z"
     },
     {
-     "titre": "India, UK explore cooperation in FinTech, AI and sustainable finance",
-     "source": "The Financial Express",
-     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdDJYdzlCUmdWbXlLWDA1cWxVV25wMkFSUVdRWTM1NFdZS0pVT1R2a0d1WWlTbXhGLXcwQ2dZR0VrLWVkdV82b01tWko4R3NkT05MeWJDRjNQYmNvZ29BaVZZbG5zQ0ZfWEFzQkZ4VzRaaXota3FNSWVkRVlPcDItSkw2aVlUUkc3bW15VTROT0dVbkNBbEQzdHRaMkMySTJqR0NMVy1UYlY3djJIU1p2N05QQTlGU3BfbkJZQWhLZjHSAccBQVVfeXFMUDYxYUJESy0zR0J1ZTBNMTMzejNnUWhEeENhbG1hbzVTMndNMV9vXzR2RjZYbFJJVWRsYUZNZUhGdDdaSjF2ejJQbXNpWkJRS1VDakphY0VZQmg4aExDenoxYllxYWFJQy1PMGJyaklva3owTzRKU05ZRXlvTlpYNU1Ob29BSmxOUHd3ZzVkbnFVZTM5WXh0VFVva1k0TEVQNDhQU3hlMmRaWkNKbDNqR1Q1eGJkakY3SlY5MUJNRUVMVFpTTEItMA?oc=5",
-     "score": 0.581,
-     "p_positif": 0.5911,
-     "p_negatif": 0.0096,
-     "probabilite": 0.591,
-     "date_publication_utc": "2026-12-10T18:04:53Z"
+     "titre": "EthiFinance bids to become Europe’s ESG data and ratings champion",
+     "source": "Responsible Investor",
+     "lien": "https://www.responsible-investor.com/ethifinances-ceo-on-its-bid-to-become-a-european-esg-champion/",
+     "score": 0.849,
+     "p_positif": 0.857,
+     "p_negatif": 0.0085,
+     "probabilite": 0.857,
+     "date_publication_utc": "2026-12-11T11:20:15Z"
     }
    ],
    "plus_negatifs": [
@@ -196,11 +216,41 @@
      "p_negatif": 0.9655,
      "probabilite": 0.966,
      "date_publication_utc": "2026-12-11T05:00:20Z"
+    },
+    {
+     "titre": "Climate Change Weekly # 599— Most States Fail Their Residents on Energy, New Report Shows",
+     "source": "The Heartland Institute",
+     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWmx2SEwxYmVFdkdkc2lHQnBRSElDTWxKTkpEMW1Na1BEdU9XeFJFaHVudDRzdlJSTUQ5dVZUa1N5SmJtdE9GYm1hZ3ByRUVFVUpNZzg2cEVHWWlHRDJTY1RrM1pRbVhsWHdkNEFFS2JoMUxzdEUyNDYwZnRzeW5xam4zWFJ1N0dBZnhJdUY4dGZuR0x3TEd3M19XbGVBRnJyU3AtMllFYlgzMHQybDRENlhJaVZOOWM?oc=5",
+     "score": -0.836,
+     "p_positif": 0.02,
+     "p_negatif": 0.8564,
+     "probabilite": 0.856,
+     "date_publication_utc": "2026-12-11T12:27:03Z"
+    },
+    {
+     "titre": "Aukera Closes Société Générale Financing for 63 MWp Loch Fergus Solar and Battery Project in Scotland",
+     "source": "ESG News",
+     "lien": "https://esgnews.com/aukera-loch-fergus-solar-battery-financing-societe-generale/",
+     "score": -0.802,
+     "p_positif": 0.0109,
+     "p_negatif": 0.8128,
+     "probabilite": 0.813,
+     "date_publication_utc": "2026-12-11T16:29:28Z"
+    },
+    {
+     "titre": "SEBI proposes easing ESG rating rules, lowers entry net worth to Rs 50 lakh for new applicants",
+     "source": "ANI News",
+     "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaVlTRG9XTHpsY2diWENPMkFKZFVvQXhCQkdTaE1STnVZSkxGeWlaVVZyaUZwMmhmX3pQVHRGbDNlQmp1RDk5T3ZjdHBPVUFkRV94VTJDMGpVTlNBMUk2RjY4V2ttR3JrbTQ0U1p4a18ybE9lT3VaTkpoR0dZalFTYVJiUFdXaDViTWxoYUFPS29zWThMR0ZWaUp5VGcwZ0xIX3JHcVlSdFhiS0x0c2I4cUJET0U4MEhGRmtYbDM5ZW5oYUNneEFNblZybWExYnB1OXFScWpxeXJwbXRueVE?oc=5",
+     "score": -0.621,
+     "p_positif": 0.1135,
+     "p_negatif": 0.7344,
+     "probabilite": 0.734,
+     "date_publication_utc": "2026-12-11T03:51:00Z"
     }
    ],
    "releves_reussis": 2,
    "releves_attendus": 8,
-   "plus_long_trou_heures": 15.2,
+   "plus_long_trou_heures": 18.9,
    "couverture_partielle": true
   }
  },
@@ -1930,56 +1980,56 @@
   {
    "seance": "2026-12-11",
    "groupe": "esg",
-   "nb_articles": 20,
-   "nb_sources": 18,
-   "positif_pct": 15.0,
-   "neutre_pct": 75.0,
-   "negatif_pct": 10.0,
-   "solde": 5.0,
-   "marge_erreur": 21.8,
-   "etiquette": "signal insuffisant",
+   "nb_articles": 66,
+   "nb_sources": 38,
+   "positif_pct": 21.2,
+   "neutre_pct": 71.2,
+   "negatif_pct": 7.6,
+   "solde": 13.6,
+   "marge_erreur": 12.5,
+   "etiquette": "positif",
    "couverture_partielle": true,
    "releves_reussis": 2.0,
    "releves_attendus": 8.0,
-   "plus_long_trou_heures": 15.2,
+   "plus_long_trou_heures": 18.9,
    "nb_dates_approximatives": 0.0,
-   "solde_dates_fiables": 5.0,
-   "media_principal": "www.wam.ae",
-   "part_media_principal_pct": 10.0,
-   "solde_avec_plafond": 5.0
+   "solde_dates_fiables": 13.6,
+   "media_principal": "ESG News",
+   "part_media_principal_pct": 25.8,
+   "solde_avec_plafond": 13.6
   },
   {
    "seance": "2026-12-11",
    "groupe": "marche",
-   "nb_articles": 87,
-   "nb_sources": 6,
-   "positif_pct": 18.4,
-   "neutre_pct": 28.7,
-   "negatif_pct": 52.9,
-   "solde": -34.5,
-   "marge_erreur": 16.2,
+   "nb_articles": 132,
+   "nb_sources": 7,
+   "positif_pct": 18.2,
+   "neutre_pct": 27.3,
+   "negatif_pct": 54.5,
+   "solde": -36.4,
+   "marge_erreur": 13.2,
    "etiquette": "négatif",
    "couverture_partielle": true,
    "releves_reussis": 2.0,
    "releves_attendus": 8.0,
-   "plus_long_trou_heures": 15.2,
+   "plus_long_trou_heures": 18.9,
    "nb_dates_approximatives": 0.0,
-   "solde_dates_fiables": -34.5,
+   "solde_dates_fiables": -36.4,
    "media_principal": "Bloomberg",
-   "part_media_principal_pct": 40.2,
-   "solde_avec_plafond": -38.9
+   "part_media_principal_pct": 35.6,
+   "solde_avec_plafond": -38.8
   }
  ],
  "repartition_medias": {
   "marche": {
-   "nb_articles": 3900,
+   "nb_articles": 3945,
    "nb_seances": 20,
    "parts_pct": {
-    "Bloomberg": 38.3,
-    "Wall Street Journal": 17.4,
-    "Financial Times": 14.9,
-    "New York Times": 11.4,
-    "BBC": 8.0,
+    "Bloomberg": 38.1,
+    "Wall Street Journal": 17.5,
+    "Financial Times": 14.8,
+    "New York Times": 11.5,
+    "BBC": 8.1,
     "CNBC": 4.9,
     "Euronews": 3.1,
     "The Guardian": 1.3,
@@ -1988,26 +2038,26 @@
    "autres_medias_pct": 0.0
   },
   "esg": {
-   "nb_articles": 1216,
+   "nb_articles": 1262,
    "nb_seances": 20,
    "parts_pct": {
-    "Edie": 10.5,
-    "ESG Today": 8.5,
-    "ESG News": 5.8,
-    "Responsible Investor": 5.4,
-    "Financial Times": 4.4,
-    "ESG Dive": 3.0,
-    "Trellis": 2.4,
+    "Edie": 10.4,
+    "ESG Today": 8.2,
+    "ESG News": 7.0,
+    "Responsible Investor": 5.5,
+    "Financial Times": 4.3,
+    "ESG Dive": 2.9,
+    "Trellis": 2.3,
     "Yahoo Finance UK": 2.1,
-    "Vietnam.vn": 1.6,
-    "Sustainable Views": 1.5,
-    "Yahoo Finance": 1.2,
-    "Wisevoter": 1.2,
+    "Vietnam.vn": 1.7,
+    "Sustainable Views": 1.4,
+    "Yahoo Finance": 1.3,
+    "Wisevoter": 1.1,
     "Asset Publishing and Research": 1.0,
     "GreenMoney": 1.0,
     "New Private Markets": 0.8
    },
-   "autres_medias_pct": 55.3
+   "autres_medias_pct": 56.6
   }
  },
  "agregats": {
