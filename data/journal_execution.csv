@@ -1029,3 +1029,7 @@
 2026-12-16 00:46:18,sentiment,ok,"journée du 2026-12-15 : marche négatif (solde -16.7, n=156), esg positif (solde 13.3, n=105)"
 2026-12-16 00:46:18,parallele,ok,25 / 60 jours exploitables (estimation : 2027-02-08)
 2026-12-16 00:46:18,synthese,ok,"Humeur du marché : négative le mardi 15/12 (solde −17, marge ±13, 156 articles) — journée partiellement relevée. Sur les 5 dernières journées de bourse : 5 négatives. Actualité ESG : positive le mardi 15/12 (solde +13, marge ±11, 105 articles) — journée partiellement relevée. Sur 5 séances, l'ETF Wo"
+2026-12-16 08:45:09,flux:Guardian Business,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss
+2026-12-16 08:45:09,flux:Guardian Economics,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+2026-12-16 08:45:09,flux:Euronews Business,avertissement,flux indisponible : 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=vertical&name=business
+2026-12-16 08:45:36,collecte_titres,ok,"340 articles lus, 165 doublons, 175 nouveaux {'marche': 104, 'esg': 71}, 3 flux en panne"
