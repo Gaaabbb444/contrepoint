@@ -1,5 +1,5 @@
 {
- "genere_le_utc": "2026-12-16T00:46:16Z",
+ "genere_le_utc": "2026-12-16T15:39:27Z",
  "derniere_seance": "2026-12-15",
  "premiere_seance_commune": "2021-04-22",
  "nb_seances_communes": 1441,
@@ -8,34 +8,8 @@
  "defaut_esg": "sri",
  "etf_indisponibles": [],
  "cours_errones_ecartes": [],
- "valeurs_provisoires": [
-  {
-   "etf": "msci_world",
-   "ticker": "EUNL.DE",
-   "date": "2026-12-15"
-  },
-  {
-   "etf": "screened",
-   "ticker": "SNAW.DE",
-   "date": "2026-12-15"
-  },
-  {
-   "etf": "sri",
-   "ticker": "2B7K.DE",
-   "date": "2026-12-15"
-  },
-  {
-   "etf": "paris",
-   "ticker": "WPAB.DE",
-   "date": "2026-12-15"
-  },
-  {
-   "etf": "bnp_sri_pab",
-   "ticker": "EMWE.PA",
-   "date": "2026-12-15"
-  }
- ],
- "derniere_seance_provisoire": true,
+ "valeurs_provisoires": [],
+ "derniere_seance_provisoire": false,
  "etf": [
   {
    "id": "msci_world",
@@ -3475,7 +3449,7 @@
     189.075068,
     188.61335,
     188.077156,
-    185.180222
+    185.180225
    ],
    "screened": [
     100.0,
@@ -4918,7 +4892,7 @@
     190.279116,
     190.022447,
     189.284565,
-    186.429253
+    186.429249
    ],
    "sri": [
     100.0,
@@ -6361,7 +6335,7 @@
     168.040868,
     168.11384,
     167.6274,
-    165.219515
+    165.21952
    ],
    "paris": [
     100.0,
@@ -7804,7 +7778,7 @@
     176.248444,
     176.224391,
     175.695181,
-    173.049172
+    173.049166
    ],
    "bnp_sri_pab": [
     100.0,
@@ -9247,7 +9221,7 @@
     156.161242,
     156.347735,
     155.930706,
-    153.815767
+    153.815769
    ]
   }
  }

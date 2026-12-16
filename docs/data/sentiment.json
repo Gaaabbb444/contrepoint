@@ -1,5 +1,5 @@
 {
- "genere_le_utc": "2026-12-16T00:46:18Z",
+ "genere_le_utc": "2026-12-16T15:39:29Z",
  "derniere_seance": "2026-12-15",
  "fenetre": {
   "debut": "2026-12-14T17:30:00+01:00",
@@ -8,18 +8,18 @@
  },
  "groupes": {
   "marche": {
-   "nb_articles": 156,
+   "nb_articles": 162,
    "nb_sources": 6,
    "nb_dates_approximatives": 0,
    "solde_dates_fiables": -16.7,
-   "part_media_principal_pct": 37.8,
+   "part_media_principal_pct": 37.0,
    "media_principal": "Bloomberg",
-   "solde_avec_plafond": -22.8,
-   "positif_pct": 26.3,
-   "neutre_pct": 30.8,
-   "negatif_pct": 42.9,
+   "solde_avec_plafond": -22.6,
+   "positif_pct": 25.9,
+   "neutre_pct": 31.5,
+   "negatif_pct": 42.6,
    "solde": -16.7,
-   "marge_erreur": 12.8,
+   "marge_erreur": 12.5,
    "etiquette": "négatif",
    "plus_positifs": [
     {
@@ -131,18 +131,18 @@
    "couverture_partielle": true
   },
   "esg": {
-   "nb_articles": 105,
-   "nb_sources": 29,
+   "nb_articles": 117,
+   "nb_sources": 33,
    "nb_dates_approximatives": 0,
-   "solde_dates_fiables": 13.3,
-   "part_media_principal_pct": 56.2,
+   "solde_dates_fiables": 13.7,
+   "part_media_principal_pct": 54.7,
    "media_principal": "ESG News",
-   "solde_avec_plafond": 16.8,
-   "positif_pct": 22.9,
-   "neutre_pct": 67.6,
-   "negatif_pct": 9.5,
-   "solde": 13.3,
-   "marge_erreur": 10.6,
+   "solde_avec_plafond": 18.5,
+   "positif_pct": 23.1,
+   "neutre_pct": 67.5,
+   "negatif_pct": 9.4,
+   "solde": 13.7,
+   "marge_erreur": 10.0,
    "etiquette": "positif",
    "plus_positifs": [
     {
@@ -2064,34 +2064,34 @@
   {
    "seance": "2026-12-15",
    "groupe": "esg",
-   "nb_articles": 105,
-   "nb_sources": 29,
-   "positif_pct": 22.9,
-   "neutre_pct": 67.6,
-   "negatif_pct": 9.5,
-   "solde": 13.3,
-   "marge_erreur": 10.6,
+   "nb_articles": 117,
+   "nb_sources": 33,
+   "positif_pct": 23.1,
+   "neutre_pct": 67.5,
+   "negatif_pct": 9.4,
+   "solde": 13.7,
+   "marge_erreur": 10.0,
    "etiquette": "positif",
    "couverture_partielle": true,
    "releves_reussis": 4.0,
    "releves_attendus": 8.0,
    "plus_long_trou_heures": 19.8,
    "nb_dates_approximatives": 0.0,
-   "solde_dates_fiables": 13.3,
+   "solde_dates_fiables": 13.7,
    "media_principal": "ESG News",
-   "part_media_principal_pct": 56.2,
-   "solde_avec_plafond": 16.8
+   "part_media_principal_pct": 54.7,
+   "solde_avec_plafond": 18.5
   },
   {
    "seance": "2026-12-15",
    "groupe": "marche",
-   "nb_articles": 156,
+   "nb_articles": 162,
    "nb_sources": 6,
-   "positif_pct": 26.3,
-   "neutre_pct": 30.8,
-   "negatif_pct": 42.9,
+   "positif_pct": 25.9,
+   "neutre_pct": 31.5,
+   "negatif_pct": 42.6,
    "solde": -16.7,
-   "marge_erreur": 12.8,
+   "marge_erreur": 12.5,
    "etiquette": "négatif",
    "couverture_partielle": true,
    "releves_reussis": 4.0,
@@ -2100,18 +2100,18 @@
    "nb_dates_approximatives": 0.0,
    "solde_dates_fiables": -16.7,
    "media_principal": "Bloomberg",
-   "part_media_principal_pct": 37.8,
-   "solde_avec_plafond": -22.8
+   "part_media_principal_pct": 37.0,
+   "solde_avec_plafond": -22.6
   }
  ],
  "repartition_medias": {
   "marche": {
-   "nb_articles": 3813,
+   "nb_articles": 3819,
    "nb_seances": 20,
    "parts_pct": {
     "Bloomberg": 37.5,
     "Wall Street Journal": 18.1,
-    "Financial Times": 15.3,
+    "Financial Times": 15.2,
     "New York Times": 11.5,
     "BBC": 8.6,
     "CNBC": 4.9,
@@ -2122,14 +2122,14 @@
    "autres_medias_pct": 0.0
   },
   "esg": {
-   "nb_articles": 1358,
+   "nb_articles": 1370,
    "nb_seances": 20,
    "parts_pct": {
-    "ESG News": 14.3,
-    "Edie": 8.6,
+    "ESG News": 14.5,
+    "Edie": 8.5,
     "ESG Today": 7.6,
     "Responsible Investor": 5.2,
-    "Financial Times": 3.8,
+    "Financial Times": 3.7,
     "ESG Dive": 2.8,
     "Trellis": 2.3,
     "Yahoo Finance UK": 1.7,
@@ -2141,7 +2141,7 @@
     "Asset Publishing and Research": 0.7,
     "Kalkine": 0.7
    },
-   "autres_medias_pct": 50.7
+   "autres_medias_pct": 51.2
   }
  },
  "agregats": {
