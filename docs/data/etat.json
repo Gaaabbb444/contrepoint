@@ -1,83 +1,83 @@
 {
- "derniere_execution_utc": "2026-12-16T15:39:30Z",
+ "derniere_execution_utc": "2026-12-17T11:16:22Z",
  "donnees": {
-  "performance_derniere_seance": "2026-12-15",
+  "performance_derniere_seance": "2026-12-16",
   "performance_provisoire": false,
-  "sentiment_derniere_journee": "2026-12-15"
+  "sentiment_derniere_journee": "2026-12-16"
  },
  "etapes": {
   "performance": {
    "statut": "ok",
-   "message": "5 ETF, séance du 2026-12-15, 1441 séances communes",
-   "derniere_reussite_utc": "2026-12-16T15:39:30Z"
+   "message": "5 ETF, séance du 2026-12-16, 1442 séances communes",
+   "derniere_reussite_utc": "2026-12-17T11:16:22Z"
   },
   "secteurs": {
    "statut": "ok",
    "message": "4 compositions, 4 mesures d'effet sectoriel",
-   "derniere_reussite_utc": "2026-12-16T15:39:30Z"
+   "derniere_reussite_utc": "2026-12-17T11:16:22Z"
   },
   "sentiment": {
    "statut": "ok",
-   "message": "journée du 2026-12-15 : marche négatif (solde -16.7, n=162), esg positif (solde 13.7, n=117)",
-   "derniere_reussite_utc": "2026-12-16T15:39:30Z"
+   "message": "journée du 2026-12-16 : marche négatif (solde -22.1, n=145), esg positif (solde 8.9, n=135)",
+   "derniere_reussite_utc": "2026-12-17T11:16:22Z"
   },
   "parallele": {
    "statut": "ok",
-   "message": "25 / 60 jours exploitables (estimation : 2027-02-08)",
-   "derniere_reussite_utc": "2026-12-16T15:39:30Z"
+   "message": "25 / 60 jours exploitables (estimation : 2027-02-09)",
+   "derniere_reussite_utc": "2026-12-17T11:16:22Z"
   },
   "synthese": {
    "statut": "ok",
-   "message": "Humeur du marché : négative le mardi 15/12 (solde −17, marge ±12, 162 articles) — journée partiellement relevée. Sur les 5 dernières journées de bourse : 5 négatives. Actualité ESG : positive le mardi 15/12 (solde +14, marge ±10, 117 articles) — journée partiellement relevée. Sur 5 séances, l'ETF Wo",
-   "derniere_reussite_utc": "2026-12-16T15:39:30Z"
+   "message": "Humeur du marché : négative le mercredi 16/12 (solde −22, marge ±13, 145 articles) — journée partiellement relevée. Sur les 5 dernières journées de bourse : 5 négatives. Actualité ESG : positive le mercredi 16/12 (solde +9, marge ±9, 135 articles) — journée partiellement relevée. Sur 5 séances, l'ET",
+   "derniere_reussite_utc": "2026-12-17T11:16:22Z"
   }
  },
  "tout_va_bien": true,
  "alertes_24h": [
   {
-   "horodatage_utc": "2026-12-16 15:39:27",
+   "horodatage_utc": "2026-12-17 11:16:19",
    "etape": "secteurs:msci_world",
    "statut": "avertissement",
    "message": "composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/251882/ishares-core-msci-world-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe"
   },
   {
-   "horodatage_utc": "2026-12-16 15:39:27",
+   "horodatage_utc": "2026-12-17 11:16:19",
    "etape": "secteurs:screened",
    "statut": "avertissement",
    "message": "composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/305419/ishares-msci-world-screened-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe"
   },
   {
-   "horodatage_utc": "2026-12-16 15:39:28",
+   "horodatage_utc": "2026-12-17 11:16:19",
    "etape": "secteurs:sri",
    "statut": "avertissement",
    "message": "composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/290846/ishares-msci-world-sri-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe"
   },
   {
-   "horodatage_utc": "2026-12-16 15:39:28",
+   "horodatage_utc": "2026-12-17 11:16:20",
    "etape": "secteurs:paris",
    "statut": "avertissement",
    "message": "composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/318383/ishares-msci-world-paris-aligned-climate-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe"
   },
   {
-   "horodatage_utc": "2026-12-16 15:39:30",
+   "horodatage_utc": "2026-12-17 11:16:22",
    "etape": "sentiment",
    "statut": "avertissement",
    "message": "Bloomberg pèse 37.5 % du groupe marche sur 20 séances (plafond de 25 % dépassé)"
   },
   {
-   "horodatage_utc": "2026-12-16 08:45:09",
+   "horodatage_utc": "2026-12-16 19:32:55",
    "etape": "flux:Guardian Business",
    "statut": "avertissement",
    "message": "flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
   },
   {
-   "horodatage_utc": "2026-12-16 08:45:09",
+   "horodatage_utc": "2026-12-16 19:32:55",
    "etape": "flux:Guardian Economics",
    "statut": "avertissement",
    "message": "flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss"
   },
   {
-   "horodatage_utc": "2026-12-16 08:45:09",
+   "horodatage_utc": "2026-12-17 01:51:34",
    "etape": "flux:Euronews Business",
    "statut": "avertissement",
    "message": "flux indisponible : 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=vertical&name=business"
