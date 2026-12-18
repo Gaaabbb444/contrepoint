@@ -1,257 +1,257 @@
 {
- "genere_le_utc": "2026-12-17T11:16:22Z",
- "derniere_seance": "2026-12-16",
+ "genere_le_utc": "2026-12-18T10:48:53Z",
+ "derniere_seance": "2026-12-17",
  "fenetre": {
-  "debut": "2026-12-15T17:30:00+01:00",
-  "fin": "2026-12-16T17:30:00+01:00",
+  "debut": "2026-12-16T17:30:00+01:00",
+  "fin": "2026-12-17T17:30:00+01:00",
   "definition": "articles publiés après la clôture de la séance précédente et au plus tard à la clôture de cette séance (heure de Paris)"
  },
  "groupes": {
   "marche": {
-   "nb_articles": 145,
+   "nb_articles": 246,
    "nb_sources": 8,
    "nb_dates_approximatives": 0,
-   "solde_dates_fiables": -22.1,
-   "part_media_principal_pct": 39.3,
+   "solde_dates_fiables": -2.8,
+   "part_media_principal_pct": 42.7,
    "media_principal": "Bloomberg",
-   "solde_avec_plafond": -25.6,
-   "positif_pct": 24.8,
-   "neutre_pct": 28.3,
-   "negatif_pct": 46.9,
-   "solde": -22.1,
-   "marge_erreur": 13.3,
-   "etiquette": "négatif",
+   "solde_avec_plafond": -6.7,
+   "positif_pct": 37.4,
+   "neutre_pct": 22.4,
+   "negatif_pct": 40.2,
+   "solde": -2.8,
+   "marge_erreur": 11.0,
+   "etiquette": "neutre",
    "plus_positifs": [
     {
-     "titre": "Zara Owner Tops LVMH in Market Value for First Time Since 2017",
-     "source": "Bloomberg Markets",
-     "lien": "https://www.bloomberg.com/news/articles/2026-12-16/zara-owner-tops-lvmh-in-market-value-for-first-time-since-2017",
-     "score": 0.934,
-     "p_positif": 0.9526,
-     "p_negatif": 0.0185,
-     "probabilite": 0.953,
-     "date_publication_utc": "2026-12-16T08:16:48Z"
+     "titre": "What Trump's TRIPP trade corridor means for Russia, Turkey and Iran",
+     "source": "DW Business",
+     "lien": "https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-bus-2091-rdf",
+     "score": 0.933,
+     "p_positif": 0.949,
+     "p_negatif": 0.0156,
+     "probabilite": 0.949,
+     "date_publication_utc": "2026-12-17T15:24:00Z"
     },
     {
-     "titre": "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
+     "titre": "The U.S.’s total healthcare spending—by the government, individuals and businesses—grew to around $16,667 per American, new data shows",
      "source": "WSJ Economy",
-     "lien": "https://www.wsj.com/economy/central-banking/lower-fuel-costs-have-reduced-inflation-risks-bank-of-canada-governor-says-eda75820",
-     "score": 0.921,
-     "p_positif": 0.948,
-     "p_negatif": 0.0269,
+     "lien": "https://www.wsj.com/health/healthcare/see-the-relentless-rise-of-americas-healthcare-spending-6d9839f2",
+     "score": 0.929,
+     "p_positif": 0.9482,
+     "p_negatif": 0.0193,
      "probabilite": 0.948,
-     "date_publication_utc": "2026-12-15T22:08:00Z"
+     "date_publication_utc": "2026-12-16T21:14:00Z"
     },
     {
-     "titre": "Dollar Continues to Rally on U.S. Rate-Rise Bets",
-     "source": "WSJ Markets",
-     "lien": "https://www.wsj.com/finance/currencies/yen-consolidates-against-dollar-but-may-strengthen-before-boj-meeting-b2d92e42",
-     "score": 0.914,
-     "p_positif": 0.9444,
-     "p_negatif": 0.0303,
-     "probabilite": 0.944,
-     "date_publication_utc": "2026-12-16T07:52:00Z"
-    },
-    {
-     "titre": "Corporate America to boost prices sharply again in 2027",
-     "source": "FT Global Economy",
-     "lien": "https://www.ft.com/content/7d6e8cc1-1af4-4a09-92fc-2bf763587b83?syn-25a6b1a6=1",
-     "score": 0.911,
-     "p_positif": 0.9399,
-     "p_negatif": 0.0288,
-     "probabilite": 0.94,
-     "date_publication_utc": "2026-12-16T12:30:09Z"
-    },
-    {
-     "titre": "Argentina Gets US Swap Renewal, IMF Payments to Bolster Finances",
+     "titre": "India, EU Sign Trade Pact in Shift Away From Trump",
      "source": "Bloomberg Economics",
-     "lien": "https://www.bloomberg.com/news/articles/2026-12-15/imf-unlocks-about-900-million-for-argentina-in-program-review",
-     "score": 0.908,
-     "p_positif": 0.9223,
-     "p_negatif": 0.0139,
-     "probabilite": 0.922,
-     "date_publication_utc": "2026-12-15T23:39:25Z"
+     "lien": "https://www.bloomberg.com/news/videos/2026-12-16/india-eu-sign-trade-pact-in-shift-away-from-trump-video",
+     "score": 0.928,
+     "p_positif": 0.9459,
+     "p_negatif": 0.0175,
+     "probabilite": 0.946,
+     "date_publication_utc": "2026-12-16T19:18:26Z"
+    },
+    {
+     "titre": "U.S. Import Prices Increased in November",
+     "source": "WSJ Markets",
+     "lien": "https://www.wsj.com/economy/u-s-import-prices-increased-in-november-c95cd72d",
+     "score": 0.925,
+     "p_positif": 0.9507,
+     "p_negatif": 0.0259,
+     "probabilite": 0.951,
+     "date_publication_utc": "2026-12-17T14:02:00Z"
+    },
+    {
+     "titre": "India, EU Sign Landmark Trade Agreement",
+     "source": "Bloomberg Economics",
+     "lien": "https://www.bloomberg.com/news/videos/2026-12-17/india-eu-sign-landmark-trade-agreement-video",
+     "score": 0.924,
+     "p_positif": 0.9357,
+     "p_negatif": 0.0113,
+     "probabilite": 0.936,
+     "date_publication_utc": "2026-12-17T01:03:46Z"
     }
    ],
    "plus_negatifs": [
     {
-     "titre": "Nvidia shares down 50% from peak as reports of further Huang affairs emerge",
-     "source": "Euronews Business",
-     "lien": "https://www.euronews.com/2026/12/16/nvidia-shares-down-50-from-peak-as-reports-of-further-huang-affairs-emerge",
+     "titre": "Australia Dec. Inflation Expectations Fall to Lowest Since July",
+     "source": "Bloomberg Economics",
+     "lien": "https://www.bloomberg.com/news/articles/2026-12-17/australia-dec-inflation-expectations-fall-to-lowest-since-july",
      "score": -0.968,
-     "p_positif": 0.0075,
-     "p_negatif": 0.9752,
-     "probabilite": 0.975,
-     "date_publication_utc": "2026-12-16T08:06:36Z"
+     "p_positif": 0.0067,
+     "p_negatif": 0.9744,
+     "probabilite": 0.974,
+     "date_publication_utc": "2026-12-17T00:06:30Z"
     },
     {
-     "titre": "France’s Private Sector Shrinks More Than Expected on Election",
+     "titre": "US Jobless Claims Drop to 1960s Levels Amid Cyberattacks",
      "source": "Bloomberg Economics",
-     "lien": "https://www.bloomberg.com/news/articles/2026-12-16/france-s-private-sector-shrinks-more-than-expected-on-election",
-     "score": -0.967,
-     "p_positif": 0.0078,
-     "p_negatif": 0.9751,
-     "probabilite": 0.975,
-     "date_publication_utc": "2026-12-16T08:15:00Z"
-    },
-    {
-     "titre": "Canada Population Growth Plunges to Lowest Since at Least 1947",
-     "source": "Bloomberg Economics",
-     "lien": "https://www.bloomberg.com/news/articles/2026-12-16/canada-population-growth-plunges-to-lowest-since-at-least-1947",
-     "score": -0.967,
-     "p_positif": 0.0083,
-     "p_negatif": 0.9748,
-     "probabilite": 0.975,
-     "date_publication_utc": "2026-12-16T15:24:05Z"
-    },
-    {
-     "titre": "European Indexes Decline, Following U.S., Asia",
-     "source": "WSJ Markets",
-     "lien": "https://www.wsj.com/finance/stocks/nikkei-falls-2-4-tracking-wall-street-losses-fa12c4b1",
-     "score": -0.965,
+     "lien": "https://www.bloomberg.com/news/articles/2026-12-17/us-jobless-claims-drop-to-181-000-amid-state-cyberattack-fallout",
+     "score": -0.968,
      "p_positif": 0.0079,
-     "p_negatif": 0.9725,
-     "probabilite": 0.973,
-     "date_publication_utc": "2026-12-16T08:27:00Z"
+     "p_negatif": 0.9754,
+     "probabilite": 0.975,
+     "date_publication_utc": "2026-12-17T13:35:17Z"
     },
     {
-     "titre": "Why Some Viewers Say They Left ‘60 Minutes’: ‘Trust, Leadership, Bias’",
-     "source": "NYT Business",
-     "lien": "https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html",
-     "score": -0.964,
-     "p_positif": 0.0072,
-     "p_negatif": 0.9715,
-     "probabilite": 0.972,
-     "date_publication_utc": "2026-12-15T20:28:00Z"
+     "titre": "U.S. Housing Starts Fall More Than Expected",
+     "source": "WSJ Economy",
+     "lien": "https://www.wsj.com/economy/housing/u-s-housing-starts-fall-more-than-expected-650e200c",
+     "score": -0.967,
+     "p_positif": 0.0087,
+     "p_negatif": 0.9759,
+     "probabilite": 0.976,
+     "date_publication_utc": "2026-12-17T13:56:00Z"
+    },
+    {
+     "titre": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+     "source": "CNBC Economy",
+     "lien": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+     "score": -0.967,
+     "p_positif": 0.0095,
+     "p_negatif": 0.9764,
+     "probabilite": 0.976,
+     "date_publication_utc": "2026-12-17T03:52:12Z"
+    },
+    {
+     "titre": "US Pending Home Sales Fall to Fresh Record Low on High Rates",
+     "source": "Bloomberg Economics",
+     "lien": "https://www.bloomberg.com/news/articles/2026-12-17/us-pending-home-sales-fall-to-fresh-record-low-on-high-rates",
+     "score": -0.967,
+     "p_positif": 0.0077,
+     "p_negatif": 0.9744,
+     "probabilite": 0.974,
+     "date_publication_utc": "2026-12-17T15:00:00Z"
     }
    ],
-   "releves_reussis": 2,
+   "releves_reussis": 6,
    "releves_attendus": 8,
-   "plus_long_trou_heures": 16.3,
-   "couverture_partielle": true
+   "plus_long_trou_heures": 8.4,
+   "couverture_partielle": false
   },
   "esg": {
-   "nb_articles": 135,
-   "nb_sources": 38,
+   "nb_articles": 77,
+   "nb_sources": 46,
    "nb_dates_approximatives": 0,
-   "solde_dates_fiables": 8.9,
-   "part_media_principal_pct": 49.6,
-   "media_principal": "ESG News",
-   "solde_avec_plafond": 11.0,
-   "positif_pct": 17.8,
-   "neutre_pct": 73.3,
-   "negatif_pct": 8.9,
-   "solde": 8.9,
-   "marge_erreur": 8.6,
-   "etiquette": "positif",
+   "solde_dates_fiables": 11.7,
+   "part_media_principal_pct": 14.3,
+   "media_principal": "Yahoo Finance UK",
+   "solde_avec_plafond": 11.7,
+   "positif_pct": 22.1,
+   "neutre_pct": 67.5,
+   "negatif_pct": 10.4,
+   "solde": 11.7,
+   "marge_erreur": 12.5,
+   "etiquette": "neutre",
    "plus_positifs": [
     {
-     "titre": "Garanti BBVA Strengthens Its Contribution to Sustainable Finance with an Electrification-Themed Syndicated Loan",
-     "source": "BBVA",
-     "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUTVRWTNIcWFmRWlQS09INmpRLXRYMW81bWhJVTR2MnJPUjhyYThJNnVyYlV1dXZJaUlCNzhXZFFid1RVYnlxSnZnUzd2OGhHOVd0aGI3UWF1aVNNMFVWRUFYUnRGc3lfS3VsWHlzUU14blh3RUtUSHBEWWJsM2FPcnFQcGlXTFRSem9VQmlKbGlqVEZfQWVZajJaY3VpaXNRZ002czU3S0JmU1dCZk9zVWQ1SGRsLWE5d0cwVmNzNWl0VVBzQnhraHJNSGJ4Y0dZS1gyV0ZJSDN4eFJFcE9ZWFZqWHFEUkJ3alE?oc=5",
-     "score": 0.934,
-     "p_positif": 0.9426,
-     "p_negatif": 0.0089,
-     "probabilite": 0.943,
-     "date_publication_utc": "2026-12-16T11:22:21Z"
+     "titre": "Modvion Raises €11 Million to Build Taller Wind Turbine Towers out of Wood",
+     "source": "ESG Today",
+     "lien": "https://www.esgtoday.com/modvion-raises-e11-million-to-build-taller-wind-turbine-towers-out-of-wood/",
+     "score": 0.901,
+     "p_positif": 0.9106,
+     "p_negatif": 0.0096,
+     "probabilite": 0.911,
+     "date_publication_utc": "2026-12-17T14:26:16Z"
     },
     {
-     "titre": "360 ONE WAM awarded '77.6' ESG rating by SES ESG Research",
-     "source": "Business Upturn",
-     "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLUpBR3JYY2hCSy0xQjhFOEFvdzd1eW1fWDVBR19JdlJ6V3JMWWZ0bXJsLUgxNlB4VWJzUkV2UEl4Sm8tcm1kR2dVa3h1MUFYRXk1a1UyQUxZMnRZcFFYUS1QRU96OWRrSHNPVzdlcmx1b195UUJtdnFpQU52V0FzYUdFcXBTek02RngzWDBDeTdoZDdWZWRv?oc=5",
-     "score": 0.932,
-     "p_positif": 0.9464,
-     "p_negatif": 0.0142,
-     "probabilite": 0.946,
-     "date_publication_utc": "2026-12-16T07:52:30Z"
+     "titre": "Solid Impact Investments Shares Rally, Highlighting Transaction Optionality",
+     "source": "kalkine.ca",
+     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMldoRUhqWU1seURPTnExRkw4S1didjNOZEtMSEJTVHV3SkphV3JMRVhvTWlQMlhTYWtyVFlJVFpPd0ZJaHpxdjJCSVlhcVBYUDM2VWdNd0thWi13VWVUbGlxUld6cmoya1FBQWx3aEx1c3RsT3Y1MFpPUHBDU1AtMVBaNHpRdkhSaUVSSXo4eERiRlllM3BxR1JwN09kT2dscEVrMG9IR2duRmE5?oc=5",
+     "score": 0.886,
+     "p_positif": 0.9207,
+     "p_negatif": 0.0349,
+     "probabilite": 0.921,
+     "date_publication_utc": "2026-12-17T12:45:00Z"
     },
     {
-     "titre": "AccountAbility Recognized as Best ESG Strategy Development Partner - Global 2026 by Capital Finance International for Sixth Consecutive Year",
-     "source": "Yahoo Finance",
-     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV2VGN0dVcklLVVpCMmJYNVNJSElBWXZfSmZhaGNmdC1RWHJaTEVnWnBjeUtyN3hkNnI3VlVnZHpGRTB4Y0VhSXhVYU5EeTJVU1RHMTZlWE1NeGZkN2J5RnJpZUh1YUZHN2h2RnVlcmJNdTRjYlB3T25IY0RhdHMzNWtZU0tDMFVLRDdHeG0zV1B6dGpGZGxwLWVDeVJiQkVNTDlMQVQ4YW40UGhH?oc=5",
-     "score": 0.922,
-     "p_positif": 0.9411,
-     "p_negatif": 0.0196,
-     "probabilite": 0.941,
-     "date_publication_utc": "2026-12-15T21:20:00Z"
+     "titre": "Cook Islands strengthens biodiversity financing and investment",
+     "source": "United Nations Development Programme",
+     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPamtzMXZTdDBEN1U3VktJc2NPckltemczUWYtN1VvQXdfaENvQnVGcTNQVXdqMUEzNDQwNm9UT2llNGU4UU1lZE84dTZtNld4T0NvZWxBUXlHUHhKbllkZkVpQ05wOHlSYTZoNkEza0JtdjF3X3BfdmRrWW1wVHAxT29UTmswbXUwR2F3YWg5bXZSaHdRR0FQYVk0T1UzUHhWVVUzUUR6Yw?oc=5",
+     "score": 0.879,
+     "p_positif": 0.8901,
+     "p_negatif": 0.0107,
+     "probabilite": 0.89,
+     "date_publication_utc": "2026-12-16T22:29:57Z"
     },
     {
-     "titre": "Climate Change Emerges as fastest-rising topic for China's Major Listed Firms as 96% Reap Tangible Green Gains",
-     "source": "The Manila Times",
-     "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQUXdjLUhheGMwLTkxaHNjenpIUnEyMldadkFFdk1fWUk4WXlnbkwtMkc5MWM3V2lLWjQ4LTJzcnpyMFFFdldjY1JlenNQaVVwUUU0cFJBRjROTlJUN1U0UmFTRmthYUZSTGNfUDY3b0lpNHo1TU1RbXJUU216UktacWl5eVhraDR2R0szalFQYXhxS1E1TGQ4bzA2MGtieXA3RFFnZVlTZ3k5a1lPS2UyWElkWDNmRjN3N3R2ZUd6VWRnNWFVcU1YSkFEaXFoeUFuMVNGbE9WWUZkd0xteFZDcWdVbFJsQ2twazJYOTU2ZWpfbmt2TXo4bU9CeGJZa1lLcVB3MUNLMXdHYmlO0gGSAkFVX3lxTE5SZmNPSjFWYVBqOWJiU3V2Ny1XazdnQm1IbG9fSmg5bFF3Z2FDOGJWRWlOckxfNDN6WE9RbTNCY0hwY2xlLVVvTGZhU21HVDVZVkRmTGRaOC1pWjRIeC1wYnlLSXBheWVpUlVwemJRNnRkR2tYOGlFakFDYWRrVXJON19vRVJ3LXFzd3d2amd1LXVUSm93cWpRVTJmTnVQRTQ3UTFWR0Q0VWt6blVtZ3BKZjhXNV9ZVndXT0NIZU94UlZQUUwzYnB5cmRsazVqaXdGTGM1bmFYRHN1R1JONC0wRnZQdk1YRmhaTW5qWFQxcnEyUVIxWTVMZnNpVmhyWndXRzJRU3VKMEdZM1ZqUHY1TVE?oc=5",
-     "score": 0.89,
-     "p_positif": 0.905,
-     "p_negatif": 0.0154,
-     "probabilite": 0.905,
-     "date_publication_utc": "2026-12-16T12:28:20Z"
+     "titre": "BPI raises $1.25B in record peso sustainability bond sale",
+     "source": "Dealroom",
+     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUlhCT3BYei02eTE3QjBfS21pQkpLc3NpY082elZib1dDaFJrS2x5NU0zQ0RUbVFvcTgwUXJ5a083VDNEYnFzaC1na0g3b0k5YzNpZjJ3QU9tVndxOTFneTVUZ0g3WnFJX3ZBVWZkUmtzVks2ckhtb1M0dmxWQ05kTmdMODcxLXpyajIwZklzS2h3b3RL?oc=5",
+     "score": 0.874,
+     "p_positif": 0.8915,
+     "p_negatif": 0.0175,
+     "probabilite": 0.891,
+     "date_publication_utc": "2026-12-16T19:26:54Z"
     },
     {
-     "titre": "EU installs record 70GW of solar amid electrification employment boom",
-     "source": "Edie",
-     "lien": "https://www.edie.net/eu-installs-record-70gw-of-solar-amid-electrification-employment-boom/",
-     "score": 0.85,
-     "p_positif": 0.8593,
-     "p_negatif": 0.0091,
-     "probabilite": 0.859,
-     "date_publication_utc": "2026-12-16T00:22:31Z"
+     "titre": "Scope 3 reporting hits 76% globally, but US progress lags: KPMG",
+     "source": "ESG Dive",
+     "lien": "https://www.esgdive.com/news/scope-3-reporting-hits-76-percent-globally-but-us-progress-lags-kpmg/886065/",
+     "score": 0.873,
+     "p_positif": 0.9145,
+     "p_negatif": 0.0411,
+     "probabilite": 0.914,
+     "date_publication_utc": "2026-12-16T17:48:00Z"
     }
    ],
    "plus_negatifs": [
     {
-     "titre": "UK businesses report low ESG compliance despite readiness claim",
-     "source": "Ticker News",
-     "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb1JYMTRzb2UxanpZamJPNUxDcnhkVFc2ejRnSkNlcVk1cEk2RkYzd3czUEg3ZTFKbXp0REZhUERTZWc4dllpZnA5MnR5MmE3YlplNEd5cC1fcWZHdUhzWFV4Z3Z1c2RQSGRzTGJ0RTdIOVJTZFBOZmJpVDhJQ2NaeQ?oc=5",
+     "titre": "IKEA, Polestar and Octopus urge Government to maintain EV ambitions",
+     "source": "Edie",
+     "lien": "https://www.edie.net/ikea-polestar-and-octopus-urge-government-to-maintain-ev-ambitions/",
      "score": -0.955,
-     "p_positif": 0.0106,
-     "p_negatif": 0.9656,
+     "p_positif": 0.0116,
+     "p_negatif": 0.9664,
      "probabilite": 0.966,
-     "date_publication_utc": "2026-12-16T16:08:32Z"
+     "date_publication_utc": "2026-12-16T16:31:10Z"
     },
     {
-     "titre": "Banks’ green finance plunges in July-September",
-     "source": "New Age BD",
-     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPek5LdnIxV0ZxWXZWUXp1c0tTeVRxaHpfb213eWNTOGRZeXdsM0pXZDZ4dzhMb20tV3Y5cVlDS1FzNFlNX0NqQ0JENk5BVTZ4bi1paTdRV3Nzb1RLaTA0Q2NfcFhFZUNmQVlkQ1lxNVVya2I5WnVJc2gxRnFLNW5yN3dlZlRnVE1PU1dadXJhX01OWEhX?oc=5",
-     "score": -0.95,
-     "p_positif": 0.0118,
-     "p_negatif": 0.962,
-     "probabilite": 0.962,
-     "date_publication_utc": "2026-12-15T18:00:00Z"
-    },
-    {
-     "titre": "Crunch time for Europe’s carbon market",
-     "source": "FT Moral Money",
-     "lien": "https://www.ft.com/content/0d5c0a8a-1569-4ab6-9ca7-12d0cd4ae388?syn-25a6b1a6=1",
-     "score": -0.94,
-     "p_positif": 0.009,
-     "p_negatif": 0.9493,
-     "probabilite": 0.949,
-     "date_publication_utc": "2026-12-16T12:00:10Z"
-    },
-    {
-     "titre": "Eight States Sue to Void $1.1 Billion Payment Ending RWE’s New York Wind Lease",
-     "source": "ESG News",
-     "lien": "https://esgnews.com/rwe-offshore-wind-lawsuit-states/",
-     "score": -0.9,
-     "p_positif": 0.0107,
-     "p_negatif": 0.9109,
-     "probabilite": 0.911,
-     "date_publication_utc": "2026-12-15T19:06:59Z"
-    },
-    {
-     "titre": "France challenges Italy over EU plans for green vehicle industry",
+     "titre": "US extends $5bn loan to geothermal group with ties to energy secretary",
      "source": "FT Climate Capital",
-     "lien": "https://www.ft.com/content/2c10b243-8a6e-48ac-978a-173e7d61d0ee?syn-25a6b1a6=1",
-     "score": -0.893,
-     "p_positif": 0.0169,
-     "p_negatif": 0.9099,
+     "lien": "https://www.ft.com/content/616c28ce-1be7-4025-b94b-0d6db58806f3?syn-25a6b1a6=1",
+     "score": -0.939,
+     "p_positif": 0.0212,
+     "p_negatif": 0.9601,
+     "probabilite": 0.96,
+     "date_publication_utc": "2026-12-16T19:38:02Z"
+    },
+    {
+     "titre": "Sustainable tech funding rebounds as investors make fewer, bigger bets",
+     "source": "Livemint",
+     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZDIwVVBnVG1sZDdod1FhOU9lZldOdm5aZUJEVVdiREhZRk9tZGNVSXJUR1BqMGJONnl6X2JuSlZ1ZHFScEJ2YWtSTDJBWTNVUm9rM3hMeGJpMXp0UmtPRUFQRkpEWmV1U0pkeXJZdFBTYUluMGw2YzRlNndPdzhvYXRkVW9NclhnYkhLNXFJaHZ0allLaUR6TVZyd1BFZm1zczJmNDdETjdPV090XzZyZEtHbEN0X1QtWlo1ZDUzZmZWX0HSAcgBQVVfeXFMTjhDN25lMWJTSzVYWVJ4ZThFQlR5SlNBSUxtZEljNEFZS3VsMmhnUERYQWphUk0tcm9yUGx1RFNZUENKalk2SkVWVFFkaVd1Q1QtWXYyZHlHZFhXVktKbTVydklKLUpEOGxNeDVOaGhMU1lFT0pKRnU5Z21qTHJvT3VERDhMWW9MR2ZJVU4zU212Wm1DQ1pkMGJHX1NYdG80Qm81QTRsbFV1VWRiaWtucEVHWTZsRmJ6QWh0VTlqdVE1clBUeXRGM18?oc=5",
+     "score": -0.925,
+     "p_positif": 0.025,
+     "p_negatif": 0.9503,
+     "probabilite": 0.95,
+     "date_publication_utc": "2026-12-17T11:07:06Z"
+    },
+    {
+     "titre": "'Lack of skilled ESG professionals major roadblock in achieving India's net-zero goal'",
+     "source": "bfsi.economictimes.indiatimes.com",
+     "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeEJncDViMkhscV9uNTBsSi13QmZXZ2FZTG8zWU1KYnhCdm92emt3R0I0aFY5R19jVUZkc2JyaVJRSExQOGtkT0k5R2x3eURxN05GZXRLNkxuRF9yVGMxZjQxc2ZSRXJua3hfWTZpY3RkTWVoVmhmdGtpXzl6NzJtT0M5SVJXRk5helpicnVDX2tjTG5RcWpDVkNCbnB3THJLUlZvVlB1LTY5QkhLX2xJNm1GRUtLeS11NF9pWUs3a2pFVnFkNkRhWTByLThmS1JSWGZLbTRR0gHbAUFVX3lxTE93aTZKODJFcEl2ZmYtYXFzN0FEWlFYNlRVdzFhMVQ2OXFKMVVxcDBsbENuV2hpd1lfTUhvWVZZZlc4T1VvNjlXSEU4WjRzWVFndWRxTmp3ZGo5bUZUdVM3c3F0ZEIwRXBZeGN5cjdSNlN2dFo3VWdISm9PYzNrbUp4d3RPYmQ1Vk85bUt3Q3Fyd0VkZkRWeG5LbGMwbnJ4QjNRR2lLLS1DN0s3aUI2Qzg5a3BFMmdWSTNtclpxZmNiQVlVOFdkYnZUOG9ReHN6TVYyWlpZRXpFN28xdw?oc=5",
+     "score": -0.887,
+     "p_positif": 0.0235,
+     "p_negatif": 0.9104,
      "probabilite": 0.91,
-     "date_publication_utc": "2026-12-16T11:40:57Z"
+     "date_publication_utc": "2026-12-17T06:37:52Z"
+    },
+    {
+     "titre": "ESMA Finds Widespread Gaps in Corporate Net Zero and Climate Transition Disclosures",
+     "source": "ESG Today",
+     "lien": "https://www.esgtoday.com/esma-finds-widespread-gaps-in-corporate-net-zero-and-climate-transition-disclosures/",
+     "score": -0.722,
+     "p_positif": 0.0187,
+     "p_negatif": 0.7411,
+     "probabilite": 0.741,
+     "date_publication_utc": "2026-12-17T15:39:56Z"
     }
    ],
-   "releves_reussis": 2,
+   "releves_reussis": 6,
    "releves_attendus": 8,
-   "plus_long_trou_heures": 16.3,
-   "couverture_partielle": true
+   "plus_long_trou_heures": 8.4,
+   "couverture_partielle": false
   }
  },
  "historique": [
@@ -2144,38 +2144,80 @@
    "media_principal": "Bloomberg",
    "part_media_principal_pct": 39.3,
    "solde_avec_plafond": -25.6
+  },
+  {
+   "seance": "2026-12-17",
+   "groupe": "esg",
+   "nb_articles": 77,
+   "nb_sources": 46,
+   "positif_pct": 22.1,
+   "neutre_pct": 67.5,
+   "negatif_pct": 10.4,
+   "solde": 11.7,
+   "marge_erreur": 12.5,
+   "etiquette": "neutre",
+   "couverture_partielle": false,
+   "releves_reussis": 6.0,
+   "releves_attendus": 8.0,
+   "plus_long_trou_heures": 8.4,
+   "nb_dates_approximatives": 0.0,
+   "solde_dates_fiables": 11.7,
+   "media_principal": "Yahoo Finance UK",
+   "part_media_principal_pct": 14.3,
+   "solde_avec_plafond": 11.7
+  },
+  {
+   "seance": "2026-12-17",
+   "groupe": "marche",
+   "nb_articles": 246,
+   "nb_sources": 8,
+   "positif_pct": 37.4,
+   "neutre_pct": 22.4,
+   "negatif_pct": 40.2,
+   "solde": -2.8,
+   "marge_erreur": 11.0,
+   "etiquette": "neutre",
+   "couverture_partielle": false,
+   "releves_reussis": 6.0,
+   "releves_attendus": 8.0,
+   "plus_long_trou_heures": 8.4,
+   "nb_dates_approximatives": 0.0,
+   "solde_dates_fiables": -2.8,
+   "media_principal": "Bloomberg",
+   "part_media_principal_pct": 42.7,
+   "solde_avec_plafond": -6.7
   }
  ],
  "repartition_medias": {
   "marche": {
-   "nb_articles": 3768,
+   "nb_articles": 3801,
    "nb_seances": 20,
    "parts_pct": {
-    "Bloomberg": 37.5,
+    "Bloomberg": 37.9,
     "Wall Street Journal": 18.2,
-    "Financial Times": 15.4,
-    "New York Times": 11.3,
-    "BBC": 8.6,
-    "CNBC": 4.9,
-    "Euronews": 2.7,
+    "Financial Times": 15.2,
+    "New York Times": 10.8,
+    "BBC": 8.7,
+    "CNBC": 5.1,
+    "Euronews": 2.9,
     "Deutsche Welle": 0.7,
-    "The Guardian": 0.6
+    "The Guardian": 0.4
    },
    "autres_medias_pct": 0.0
   },
   "esg": {
-   "nb_articles": 1444,
+   "nb_articles": 1461,
    "nb_seances": 20,
    "parts_pct": {
-    "ESG News": 18.3,
-    "Edie": 8.1,
-    "ESG Today": 7.2,
-    "Responsible Investor": 5.0,
-    "Financial Times": 3.5,
-    "ESG Dive": 2.6,
+    "ESG News": 17.7,
+    "Edie": 7.5,
+    "ESG Today": 7.1,
+    "Responsible Investor": 4.9,
+    "Financial Times": 3.4,
+    "ESG Dive": 2.5,
+    "Yahoo Finance UK": 2.3,
     "Trellis": 2.1,
     "Vietnam.vn": 1.8,
-    "Yahoo Finance UK": 1.6,
     "Wisevoter": 1.1,
     "Yahoo Finance": 1.1,
     "Sustainable Views": 1.0,
@@ -2183,7 +2225,7 @@
     "www.tokenpost.com": 0.8,
     "Kalkine": 0.7
    },
-   "autres_medias_pct": 50.8
+   "autres_medias_pct": 51.9
   }
  },
  "agregats": {
@@ -2264,9 +2306,9 @@
     {
      "debut": "2026-12-14",
      "fin": "2026-12-20",
-     "derniere_seance": "2026-12-16",
-     "solde_moyen": null,
-     "nb_jours": 0,
+     "derniere_seance": "2026-12-17",
+     "solde_moyen": -2.8,
+     "nb_jours": 1,
      "nb_jours_ecartes": 3
     }
    ],
@@ -2290,9 +2332,9 @@
     {
      "debut": "2026-12-01",
      "fin": "2026-12-31",
-     "derniere_seance": "2026-12-16",
-     "solde_moyen": null,
-     "nb_jours": 0,
+     "derniere_seance": "2026-12-17",
+     "solde_moyen": -2.8,
+     "nb_jours": 1,
      "nb_jours_ecartes": 12
     }
    ]
@@ -2374,9 +2416,9 @@
     {
      "debut": "2026-12-14",
      "fin": "2026-12-20",
-     "derniere_seance": "2026-12-16",
-     "solde_moyen": null,
-     "nb_jours": 0,
+     "derniere_seance": "2026-12-17",
+     "solde_moyen": 11.7,
+     "nb_jours": 1,
      "nb_jours_ecartes": 3
     }
    ],
@@ -2400,9 +2442,9 @@
     {
      "debut": "2026-12-01",
      "fin": "2026-12-31",
-     "derniere_seance": "2026-12-16",
-     "solde_moyen": null,
-     "nb_jours": 0,
+     "derniere_seance": "2026-12-17",
+     "solde_moyen": 11.7,
+     "nb_jours": 1,
      "nb_jours_ecartes": 12
     }
    ]
@@ -2410,11 +2452,11 @@
  },
  "suivi_taux_neutre": {
   "esg": {
-   "neutre_moyen_pct": 60.5,
+   "neutre_moyen_pct": 61.0,
    "nb_journees": 20
   },
   "marche": {
-   "neutre_moyen_pct": 31.9,
+   "neutre_moyen_pct": 31.0,
    "nb_journees": 20
   }
  },
