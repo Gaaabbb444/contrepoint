@@ -1100,3 +1100,13 @@
 2026-12-19 09:29:27,flux:Guardian Business,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss
 2026-12-19 09:29:27,flux:Guardian Economics,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
 2026-12-19 09:29:33,collecte_titres,ok,"237 articles lus, 207 doublons, 30 nouveaux {'marche': 19, 'esg': 11}, 2 flux en panne"
+2026-12-19 10:20:00,performance,ok,"5 ETF, séance du 2026-12-18, 1444 séances communes"
+2026-12-19 10:20:00,secteurs:msci_world,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/251882/ishares-core-msci-world-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2026-12-19 10:20:01,secteurs:screened,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/305419/ishares-msci-world-screened-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2026-12-19 10:20:01,secteurs:sri,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/290846/ishares-msci-world-sri-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2026-12-19 10:20:01,secteurs:paris,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/318383/ishares-msci-world-paris-aligned-climate-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2026-12-19 10:20:03,secteurs,ok,"4 compositions, 4 mesures d'effet sectoriel"
+2026-12-19 10:20:03,sentiment,avertissement,Bloomberg pèse 38.2 % du groupe marche sur 20 séances (plafond de 25 % dépassé)
+2026-12-19 10:20:03,sentiment,ok,"journée du 2026-12-18 : marche neutre (solde -9.9, n=192), esg neutre (solde 7.6, n=92)"
+2026-12-19 10:20:03,parallele,ok,27 / 60 jours exploitables (estimation : 2027-02-09)
+2026-12-19 10:20:03,synthese,ok,"Humeur du marché : neutre le vendredi 18/12 (solde −10, marge ±12, 192 articles). Sur les 5 dernières journées de bourse : 3 négatives, 2 neutres. Actualité ESG : neutre le vendredi 18/12 (solde +8, marge ±12, 92 articles). Sur 5 séances, l'ETF World SRI surperforme le MSCI World de 0,1 point (+2,9 "
