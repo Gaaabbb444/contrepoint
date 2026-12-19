@@ -1097,3 +1097,6 @@
 2026-12-19 00:45:18,flux:Google Actualités : ESG investing,avertissement,flux indisponible : 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=ESG+investing+when:1d&hl=en-US&gl=US&ceid=US:en
 2026-12-19 00:45:25,flux:Google Actualités : sustainable finance,avertissement,flux indisponible : 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22sustainable+finance%22+when:1d&hl=en-US&gl=US&ceid=US:en
 2026-12-19 00:45:27,collecte_titres,ok,"267 articles lus, 231 doublons, 36 nouveaux {'marche': 33, 'esg': 3}, 4 flux en panne"
+2026-12-19 09:29:27,flux:Guardian Business,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss
+2026-12-19 09:29:27,flux:Guardian Economics,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+2026-12-19 09:29:33,collecte_titres,ok,"237 articles lus, 207 doublons, 30 nouveaux {'marche': 19, 'esg': 11}, 2 flux en panne"
