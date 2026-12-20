@@ -377,7 +377,7 @@
      },
      {
       "seance": "2026-12-18",
-      "solde": 7.6,
+      "solde": 7.5,
       "etiquette": "neutre",
       "relatif_j_pts": -0.062
      }
@@ -761,7 +761,7 @@
      },
      {
       "seance": "2026-12-18",
-      "solde": 7.6,
+      "solde": 7.5,
       "etiquette": "neutre",
       "relatif_j_pts": -0.115
      }
@@ -1145,7 +1145,7 @@
      },
      {
       "seance": "2026-12-18",
-      "solde": 7.6,
+      "solde": 7.5,
       "etiquette": "neutre",
       "relatif_j_pts": 0.059
      }
@@ -1529,7 +1529,7 @@
      },
      {
       "seance": "2026-12-18",
-      "solde": 7.6,
+      "solde": 7.5,
       "etiquette": "neutre",
       "relatif_j_pts": -0.065
      }
@@ -1583,7 +1583,7 @@
   "seuil": 0.361,
   "explication": "Sur 30 séances, une corrélation comprise entre −seuil et +seuil peut apparaître par pur hasard (95 % des cas) : la courbe ne dit rien tant qu'elle reste dans cette zone."
  },
- "genere_le_utc": "2026-12-19T10:20:03Z",
+ "genere_le_utc": "2026-12-20T10:25:34Z",
  "parametres": {
   "jours_min": 60,
   "jours_min_par_categorie": 15,

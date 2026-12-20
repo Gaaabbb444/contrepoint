@@ -1,5 +1,5 @@
 {
- "genere_le_utc": "2026-12-19T10:20:03Z",
+ "genere_le_utc": "2026-12-20T10:25:33Z",
  "derniere_seance": "2026-12-18",
  "fenetre": {
   "debut": "2026-12-17T17:30:00+01:00",
@@ -131,18 +131,18 @@
    "couverture_partielle": false
   },
   "esg": {
-   "nb_articles": 92,
+   "nb_articles": 93,
    "nb_sources": 53,
    "nb_dates_approximatives": 0,
-   "solde_dates_fiables": 7.6,
-   "part_media_principal_pct": 15.2,
+   "solde_dates_fiables": 7.5,
+   "part_media_principal_pct": 15.1,
    "media_principal": "ESG News",
-   "solde_avec_plafond": 7.6,
-   "positif_pct": 20.7,
-   "neutre_pct": 66.3,
-   "negatif_pct": 13.0,
-   "solde": 7.6,
-   "marge_erreur": 11.8,
+   "solde_avec_plafond": 7.5,
+   "positif_pct": 20.4,
+   "neutre_pct": 66.7,
+   "negatif_pct": 12.9,
+   "solde": 7.5,
+   "marge_erreur": 11.6,
    "etiquette": "neutre",
    "plus_positifs": [
     {
@@ -2190,23 +2190,23 @@
   {
    "seance": "2026-12-18",
    "groupe": "esg",
-   "nb_articles": 92,
+   "nb_articles": 93,
    "nb_sources": 53,
-   "positif_pct": 20.7,
-   "neutre_pct": 66.3,
-   "negatif_pct": 13.0,
-   "solde": 7.6,
-   "marge_erreur": 11.8,
+   "positif_pct": 20.4,
+   "neutre_pct": 66.7,
+   "negatif_pct": 12.9,
+   "solde": 7.5,
+   "marge_erreur": 11.6,
    "etiquette": "neutre",
    "couverture_partielle": false,
    "releves_reussis": 8.0,
    "releves_attendus": 8.0,
    "plus_long_trou_heures": 7.4,
    "nb_dates_approximatives": 0.0,
-   "solde_dates_fiables": 7.6,
+   "solde_dates_fiables": 7.5,
    "media_principal": "ESG News",
-   "part_media_principal_pct": 15.2,
-   "solde_avec_plafond": 7.6
+   "part_media_principal_pct": 15.1,
+   "solde_avec_plafond": 7.5
   },
   {
    "seance": "2026-12-18",
@@ -2248,14 +2248,14 @@
    "autres_medias_pct": 0.0
   },
   "esg": {
-   "nb_articles": 1495,
+   "nb_articles": 1496,
    "nb_seances": 20,
    "parts_pct": {
-    "ESG News": 18.3,
+    "ESG News": 18.2,
     "ESG Today": 6.9,
     "Edie": 6.8,
     "Responsible Investor": 4.9,
-    "Financial Times": 3.5,
+    "Financial Times": 3.6,
     "ESG Dive": 2.7,
     "Yahoo Finance UK": 2.2,
     "Trellis": 2.1,
@@ -2494,7 +2494,7 @@
  },
  "suivi_taux_neutre": {
   "esg": {
-   "neutre_moyen_pct": 61.2,
+   "neutre_moyen_pct": 61.3,
    "nb_journees": 20
   },
   "marche": {
