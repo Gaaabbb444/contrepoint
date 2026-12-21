@@ -1138,3 +1138,6 @@
 2026-12-20 19:26:23,flux:Guardian Business,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss
 2026-12-20 19:26:23,flux:Guardian Economics,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
 2026-12-20 19:26:33,collecte_titres,ok,"71 articles lus, 46 doublons, 25 nouveaux {'marche': 25}, 2 flux en panne"
+2026-12-21 00:32:51,flux:Guardian Business,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss
+2026-12-21 00:32:51,flux:Guardian Economics,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+2026-12-21 00:33:02,collecte_titres,ok,"68 articles lus, 55 doublons, 13 nouveaux {'marche': 9, 'esg': 4}, 2 flux en panne"
