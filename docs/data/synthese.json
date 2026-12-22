@@ -1,52 +1,52 @@
 {
- "genere_le_utc": "2026-12-21T12:22:04Z",
+ "genere_le_utc": "2026-12-22T12:07:38Z",
  "methode": "Phrases générées par des règles fixes (aucune intelligence artificielle) : voir pipeline/synthese.py.",
  "defaut": "sri",
  "par_etf": {
   "screened": [
-   "Humeur du marché : neutre le vendredi 18/12 (solde −10, marge ±12, 192 articles).",
-   "Sur les 5 dernières journées de bourse : 3 négatives, 2 neutres.",
-   "Actualité ESG : neutre le vendredi 18/12 (solde +8, marge ±12, 93 articles).",
+   "Humeur du marché : neutre le lundi 21/12 (solde −9, marge ±10, 255 articles).",
+   "Sur les 5 dernières journées de bourse : 2 négatives, 3 neutres.",
+   "Actualité ESG : positive le lundi 21/12 (solde +13, marge ±8, 136 articles).",
    "Sur 5 séances, l'ETF World Screened fait jeu égal avec le MSCI World (+2,8 % contre +2,8 %) ; sur un an, l'écart est de −0,9 point — dernière clôture encore provisoire.",
-   "Test principal (sentiment du marché du jour et performance relative de l'ETF World SRI le lendemain) : pas encore interprétable (27 / 60 jours de bourse exploitables ; résultats attendus vers le 09/02/2027)."
+   "Test principal (sentiment du marché du jour et performance relative de l'ETF World SRI le lendemain) : pas encore interprétable (27 / 60 jours de bourse exploitables ; résultats attendus vers le 10/02/2027)."
   ],
   "sri": [
-   "Humeur du marché : neutre le vendredi 18/12 (solde −10, marge ±12, 192 articles).",
-   "Sur les 5 dernières journées de bourse : 3 négatives, 2 neutres.",
-   "Actualité ESG : neutre le vendredi 18/12 (solde +8, marge ±12, 93 articles).",
+   "Humeur du marché : neutre le lundi 21/12 (solde −9, marge ±10, 255 articles).",
+   "Sur les 5 dernières journées de bourse : 2 négatives, 3 neutres.",
+   "Actualité ESG : positive le lundi 21/12 (solde +13, marge ±8, 136 articles).",
    "Sur 5 séances, l'ETF World SRI surperforme le MSCI World de 0,1 point (+2,9 % contre +2,8 %) ; sur un an, l'écart est de 0,0 point — dernière clôture encore provisoire.",
-   "Test principal (sentiment du marché du jour et performance relative de l'ETF World SRI le lendemain) : pas encore interprétable (27 / 60 jours de bourse exploitables ; résultats attendus vers le 09/02/2027)."
+   "Test principal (sentiment du marché du jour et performance relative de l'ETF World SRI le lendemain) : pas encore interprétable (27 / 60 jours de bourse exploitables ; résultats attendus vers le 10/02/2027)."
   ],
   "paris": [
-   "Humeur du marché : neutre le vendredi 18/12 (solde −10, marge ±12, 192 articles).",
-   "Sur les 5 dernières journées de bourse : 3 négatives, 2 neutres.",
-   "Actualité ESG : neutre le vendredi 18/12 (solde +8, marge ±12, 93 articles).",
+   "Humeur du marché : neutre le lundi 21/12 (solde −9, marge ±10, 255 articles).",
+   "Sur les 5 dernières journées de bourse : 2 négatives, 3 neutres.",
+   "Actualité ESG : positive le lundi 21/12 (solde +13, marge ±8, 136 articles).",
    "Sur 5 séances, l'ETF World Paris-Aligned fait jeu égal avec le MSCI World (+2,8 % contre +2,8 %) ; sur un an, l'écart est de −3,2 points — dernière clôture encore provisoire.",
-   "Test principal (sentiment du marché du jour et performance relative de l'ETF World SRI le lendemain) : pas encore interprétable (27 / 60 jours de bourse exploitables ; résultats attendus vers le 09/02/2027)."
+   "Test principal (sentiment du marché du jour et performance relative de l'ETF World SRI le lendemain) : pas encore interprétable (27 / 60 jours de bourse exploitables ; résultats attendus vers le 10/02/2027)."
   ],
   "bnp_sri_pab": [
-   "Humeur du marché : neutre le vendredi 18/12 (solde −10, marge ±12, 192 articles).",
-   "Sur les 5 dernières journées de bourse : 3 négatives, 2 neutres.",
-   "Actualité ESG : neutre le vendredi 18/12 (solde +8, marge ±12, 93 articles).",
+   "Humeur du marché : neutre le lundi 21/12 (solde −9, marge ±10, 255 articles).",
+   "Sur les 5 dernières journées de bourse : 2 négatives, 3 neutres.",
+   "Actualité ESG : positive le lundi 21/12 (solde +13, marge ±8, 136 articles).",
    "Sur 5 séances, l'ETF BNP Easy SRI PAB surperforme le MSCI World de 0,7 point (+3,5 % contre +2,8 %) ; sur un an, l'écart est de +1,1 point — dernière clôture encore provisoire.",
-   "Test principal (sentiment du marché du jour et performance relative de l'ETF World SRI le lendemain) : pas encore interprétable (27 / 60 jours de bourse exploitables ; résultats attendus vers le 09/02/2027)."
+   "Test principal (sentiment du marché du jour et performance relative de l'ETF World SRI le lendemain) : pas encore interprétable (27 / 60 jours de bourse exploitables ; résultats attendus vers le 10/02/2027)."
   ]
  },
  "essentiel_par_etf": {
   "screened": [
-   "Humeur du marché : neutre le vendredi 18/12 (solde −10, marge ±12, 192 articles).",
+   "Humeur du marché : neutre le lundi 21/12 (solde −9, marge ±10, 255 articles).",
    "Sur 5 séances, l'ETF World Screened fait jeu égal avec le MSCI World (+2,8 % contre +2,8 %) ; sur un an, l'écart est de −0,9 point — dernière clôture encore provisoire."
   ],
   "sri": [
-   "Humeur du marché : neutre le vendredi 18/12 (solde −10, marge ±12, 192 articles).",
+   "Humeur du marché : neutre le lundi 21/12 (solde −9, marge ±10, 255 articles).",
    "Sur 5 séances, l'ETF World SRI surperforme le MSCI World de 0,1 point (+2,9 % contre +2,8 %) ; sur un an, l'écart est de 0,0 point — dernière clôture encore provisoire."
   ],
   "paris": [
-   "Humeur du marché : neutre le vendredi 18/12 (solde −10, marge ±12, 192 articles).",
+   "Humeur du marché : neutre le lundi 21/12 (solde −9, marge ±10, 255 articles).",
    "Sur 5 séances, l'ETF World Paris-Aligned fait jeu égal avec le MSCI World (+2,8 % contre +2,8 %) ; sur un an, l'écart est de −3,2 points — dernière clôture encore provisoire."
   ],
   "bnp_sri_pab": [
-   "Humeur du marché : neutre le vendredi 18/12 (solde −10, marge ±12, 192 articles).",
+   "Humeur du marché : neutre le lundi 21/12 (solde −9, marge ±10, 255 articles).",
    "Sur 5 séances, l'ETF BNP Easy SRI PAB surperforme le MSCI World de 0,7 point (+3,5 % contre +2,8 %) ; sur un an, l'écart est de +1,1 point — dernière clôture encore provisoire."
   ]
  }

@@ -1,5 +1,5 @@
 {
- "genere_le_utc": "2026-12-21T12:22:01Z",
+ "genere_le_utc": "2026-12-22T12:07:35Z",
  "derniere_seance": "2026-12-18",
  "premiere_seance_commune": "2021-04-22",
  "nb_seances_communes": 1444,
@@ -431,21 +431,21 @@
    "disponible": true,
    "debut": "2025-12-18",
    "nb_seances": 252,
-   "taux_sans_risque_pct": 2.18,
+   "taux_sans_risque_pct": null,
    "etf": {
     "msci_world": {
      "perf_cumulee_pct": 17.81,
      "perf_annualisee_pct": null,
      "volatilite_pct": 13.17,
      "perte_max_pct": -7.57,
-     "sharpe": 1.19
+     "sharpe": null
     },
     "screened": {
      "perf_cumulee_pct": 16.87,
      "perf_annualisee_pct": null,
      "volatilite_pct": 14.16,
      "perte_max_pct": -8.15,
-     "sharpe": 1.04,
+     "sharpe": null,
      "perf_relative_pts": -0.95,
      "ecart_suivi_pct": 1.44
     },
@@ -454,7 +454,7 @@
      "perf_annualisee_pct": null,
      "volatilite_pct": 14.46,
      "perte_max_pct": -7.81,
-     "sharpe": 1.08,
+     "sharpe": null,
      "perf_relative_pts": -0.01,
      "ecart_suivi_pct": 4.8
     },
@@ -463,7 +463,7 @@
      "perf_annualisee_pct": null,
      "volatilite_pct": 13.56,
      "perte_max_pct": -8.94,
-     "sharpe": 0.92,
+     "sharpe": null,
      "perf_relative_pts": -3.2,
      "ecart_suivi_pct": 2.06
     },
@@ -472,7 +472,7 @@
      "perf_annualisee_pct": null,
      "volatilite_pct": 13.87,
      "perte_max_pct": -8.44,
-     "sharpe": 1.21,
+     "sharpe": null,
      "perf_relative_pts": 1.11,
      "ecart_suivi_pct": 4.76
     }
@@ -485,21 +485,21 @@
    "disponible": true,
    "debut": "2023-12-18",
    "nb_seances": 760,
-   "taux_sans_risque_pct": 2.75,
+   "taux_sans_risque_pct": null,
    "etf": {
     "msci_world": {
      "perf_cumulee_pct": 58.73,
      "perf_annualisee_pct": 16.65,
      "volatilite_pct": 13.92,
      "perte_max_pct": -21.73,
-     "sharpe": 1.0
+     "sharpe": null
     },
     "screened": {
      "perf_cumulee_pct": 59.44,
      "perf_annualisee_pct": 16.82,
      "volatilite_pct": 14.62,
      "perte_max_pct": -22.37,
-     "sharpe": 0.96,
+     "sharpe": null,
      "perf_relative_pts": 0.72,
      "ecart_suivi_pct": 1.28
     },
@@ -508,7 +508,7 @@
      "perf_annualisee_pct": 12.29,
      "volatilite_pct": 14.44,
      "perte_max_pct": -21.29,
-     "sharpe": 0.66,
+     "sharpe": null,
      "perf_relative_pts": -17.12,
      "ecart_suivi_pct": 3.87
     },
@@ -517,7 +517,7 @@
      "perf_annualisee_pct": 14.67,
      "volatilite_pct": 14.74,
      "perte_max_pct": -21.58,
-     "sharpe": 0.81,
+     "sharpe": null,
      "risque_fiabilite_reduite": true,
      "perf_relative_pts": -7.94,
      "ecart_suivi_pct": 5.7
@@ -527,7 +527,7 @@
      "perf_annualisee_pct": 11.09,
      "volatilite_pct": 13.72,
      "perte_max_pct": -20.15,
-     "sharpe": 0.61,
+     "sharpe": null,
      "perf_relative_pts": -21.61,
      "ecart_suivi_pct": 5.45
     }
@@ -540,21 +540,21 @@
    "disponible": true,
    "debut": "2021-12-17",
    "nb_seances": 1273,
-   "taux_sans_risque_pct": 2.27,
+   "taux_sans_risque_pct": null,
    "etf": {
     "msci_world": {
      "perf_cumulee_pct": 68.48,
      "perf_annualisee_pct": 10.99,
      "volatilite_pct": 14.38,
      "perte_max_pct": -21.73,
-     "sharpe": 0.61
+     "sharpe": null
     },
     "screened": {
      "perf_cumulee_pct": 69.33,
      "perf_annualisee_pct": 11.1,
      "volatilite_pct": 14.89,
      "perte_max_pct": -22.37,
-     "sharpe": 0.59,
+     "sharpe": null,
      "perf_relative_pts": 0.85,
      "ecart_suivi_pct": 1.29
     },
@@ -563,7 +563,7 @@
      "perf_annualisee_pct": 7.85,
      "volatilite_pct": 14.85,
      "perte_max_pct": -21.29,
-     "sharpe": 0.38,
+     "sharpe": null,
      "perf_relative_pts": -22.51,
      "ecart_suivi_pct": 3.65
     },
@@ -572,7 +572,7 @@
      "perf_annualisee_pct": 9.2,
      "volatilite_pct": 15.62,
      "perte_max_pct": -21.58,
-     "sharpe": 0.44,
+     "sharpe": null,
      "risque_fiabilite_reduite": true,
      "perf_relative_pts": -13.16,
      "ecart_suivi_pct": 8.41
@@ -582,7 +582,7 @@
      "perf_annualisee_pct": 6.15,
      "volatilite_pct": 14.45,
      "perte_max_pct": -20.46,
-     "sharpe": 0.27,
+     "sharpe": null,
      "perf_relative_pts": -33.67,
      "ecart_suivi_pct": 5.13
     }

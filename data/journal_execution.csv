@@ -1167,3 +1167,14 @@
 2026-12-22 10:33:42,flux:Google Actualités : ESG investing,avertissement,flux indisponible : 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=ESG+investing+when:1d&hl=en-US&gl=US&ceid=US:en
 2026-12-22 10:33:50,flux:Google Actualités : sustainable finance,avertissement,flux indisponible : 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22sustainable+finance%22+when:1d&hl=en-US&gl=US&ceid=US:en
 2026-12-22 10:33:56,collecte_titres,ok,"232 articles lus, 120 doublons, 112 nouveaux {'marche': 58, 'esg': 54}, 4 flux en panne"
+2026-12-22 12:07:33,bce:estr,echec,504 Server Error: Gateway Time-out for url: https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?startPeriod=2019-10-01&format=csvdata
+2026-12-22 12:07:35,performance,ok,"5 ETF, séance du 2026-12-18, 1444 séances communes"
+2026-12-22 12:07:35,secteurs:msci_world,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/251882/ishares-core-msci-world-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2026-12-22 12:07:35,secteurs:screened,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/305419/ishares-msci-world-screened-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2026-12-22 12:07:35,secteurs:sri,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/290846/ishares-msci-world-sri-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2026-12-22 12:07:36,secteurs:paris,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/318383/ishares-msci-world-paris-aligned-climate-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2026-12-22 12:07:37,secteurs,ok,"4 compositions, 4 mesures d'effet sectoriel"
+2026-12-22 12:07:38,sentiment,avertissement,Bloomberg pèse 38.6 % du groupe marche sur 20 séances (plafond de 25 % dépassé)
+2026-12-22 12:07:38,sentiment,ok,"journée du 2026-12-21 : marche neutre (solde -9.0, n=255), esg positif (solde 13.2, n=136)"
+2026-12-22 12:07:38,parallele,ok,27 / 60 jours exploitables (estimation : 2027-02-10)
+2026-12-22 12:07:38,synthese,ok,"Humeur du marché : neutre le lundi 21/12 (solde −9, marge ±10, 255 articles). Sur les 5 dernières journées de bourse : 2 négatives, 3 neutres. Actualité ESG : positive le lundi 21/12 (solde +13, marge ±8, 136 articles). Sur 5 séances, l'ETF World SRI surperforme le MSCI World de 0,1 point (+2,9 % co"
