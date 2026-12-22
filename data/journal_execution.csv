@@ -1158,3 +1158,7 @@
 2026-12-21 21:12:10,flux:Guardian Economics,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
 2026-12-21 21:12:11,flux:Euronews Business,avertissement,flux indisponible : 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=vertical&name=business
 2026-12-21 21:12:27,collecte_titres,ok,"253 articles lus, 163 doublons, 90 nouveaux {'marche': 57, 'esg': 33}, 3 flux en panne"
+2026-12-22 02:46:26,flux:Guardian Business,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss
+2026-12-22 02:46:26,flux:Guardian Economics,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+2026-12-22 02:46:26,flux:Euronews Business,avertissement,flux indisponible : 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=vertical&name=business
+2026-12-22 02:46:37,collecte_titres,ok,"256 articles lus, 215 doublons, 41 nouveaux {'marche': 34, 'esg': 7}, 3 flux en panne"
