@@ -3,24 +3,24 @@
   "screened": {
    "marche": {
     "progression": {
-     "jours_exploitables": 27,
+     "jours_exploitables": 28,
      "jours_requis": 60,
-     "pourcentage": 45,
+     "pourcentage": 47,
      "date_estimee": "2027-02-10",
      "hypothese": "si chaque séance à venir est exploitable (articles suffisants et relevés complets)"
     },
     "correlation_meme_jour": {
      "disponible": false,
-     "n": 27,
+     "n": 28,
      "statut": "exploratoire"
     },
     "test_decalage_j1": {
      "disponible": false,
-     "n": 26,
+     "n": 28,
      "statut": "exploratoire"
     },
     "comparaison_jours": {
-     "n_negatifs": 15,
+     "n_negatifs": 16,
      "n_positifs": 0,
      "requis_par_categorie": 15,
      "disponible": false,
@@ -195,25 +195,31 @@
       "solde": -9.0,
       "etiquette": "neutre",
       "relatif_j_pts": null
+     },
+     {
+      "seance": "2026-12-22",
+      "solde": -25.2,
+      "etiquette": "négatif",
+      "relatif_j_pts": -0.027
      }
     ]
    },
    "esg": {
     "progression": {
-     "jours_exploitables": 27,
+     "jours_exploitables": 28,
      "jours_requis": 60,
-     "pourcentage": 45,
+     "pourcentage": 47,
      "date_estimee": "2027-02-10",
      "hypothese": "si chaque séance à venir est exploitable (articles suffisants et relevés complets)"
     },
     "correlation_meme_jour": {
      "disponible": false,
-     "n": 27,
+     "n": 28,
      "statut": "exploratoire"
     },
     "test_decalage_j1": {
      "disponible": false,
-     "n": 26,
+     "n": 28,
      "statut": "exploratoire"
     },
     "comparaison_jours": {
@@ -392,6 +398,12 @@
       "solde": 13.2,
       "etiquette": "positif",
       "relatif_j_pts": null
+     },
+     {
+      "seance": "2026-12-22",
+      "solde": 6.6,
+      "etiquette": "neutre",
+      "relatif_j_pts": -0.027
      }
     ]
    }
@@ -399,24 +411,24 @@
   "sri": {
    "marche": {
     "progression": {
-     "jours_exploitables": 27,
+     "jours_exploitables": 28,
      "jours_requis": 60,
-     "pourcentage": 45,
+     "pourcentage": 47,
      "date_estimee": "2027-02-10",
      "hypothese": "si chaque séance à venir est exploitable (articles suffisants et relevés complets)"
     },
     "correlation_meme_jour": {
      "disponible": false,
-     "n": 27,
+     "n": 28,
      "statut": "exploratoire"
     },
     "test_decalage_j1": {
      "disponible": false,
-     "n": 26,
+     "n": 28,
      "statut": "principal"
     },
     "comparaison_jours": {
-     "n_negatifs": 15,
+     "n_negatifs": 16,
      "n_positifs": 0,
      "requis_par_categorie": 15,
      "disponible": false,
@@ -591,25 +603,31 @@
       "solde": -9.0,
       "etiquette": "neutre",
       "relatif_j_pts": null
+     },
+     {
+      "seance": "2026-12-22",
+      "solde": -25.2,
+      "etiquette": "négatif",
+      "relatif_j_pts": -0.95
      }
     ]
    },
    "esg": {
     "progression": {
-     "jours_exploitables": 27,
+     "jours_exploitables": 28,
      "jours_requis": 60,
-     "pourcentage": 45,
+     "pourcentage": 47,
      "date_estimee": "2027-02-10",
      "hypothese": "si chaque séance à venir est exploitable (articles suffisants et relevés complets)"
     },
     "correlation_meme_jour": {
      "disponible": false,
-     "n": 27,
+     "n": 28,
      "statut": "exploratoire"
     },
     "test_decalage_j1": {
      "disponible": false,
-     "n": 26,
+     "n": 28,
      "statut": "exploratoire"
     },
     "comparaison_jours": {
@@ -788,6 +806,12 @@
       "solde": 13.2,
       "etiquette": "positif",
       "relatif_j_pts": null
+     },
+     {
+      "seance": "2026-12-22",
+      "solde": 6.6,
+      "etiquette": "neutre",
+      "relatif_j_pts": -0.95
      }
     ]
    }
@@ -795,24 +819,24 @@
   "paris": {
    "marche": {
     "progression": {
-     "jours_exploitables": 27,
+     "jours_exploitables": 28,
      "jours_requis": 60,
-     "pourcentage": 45,
+     "pourcentage": 47,
      "date_estimee": "2027-02-10",
      "hypothese": "si chaque séance à venir est exploitable (articles suffisants et relevés complets)"
     },
     "correlation_meme_jour": {
      "disponible": false,
-     "n": 27,
+     "n": 28,
      "statut": "exploratoire"
     },
     "test_decalage_j1": {
      "disponible": false,
-     "n": 26,
+     "n": 28,
      "statut": "exploratoire"
     },
     "comparaison_jours": {
-     "n_negatifs": 15,
+     "n_negatifs": 16,
      "n_positifs": 0,
      "requis_par_categorie": 15,
      "disponible": false,
@@ -987,25 +1011,31 @@
       "solde": -9.0,
       "etiquette": "neutre",
       "relatif_j_pts": null
+     },
+     {
+      "seance": "2026-12-22",
+      "solde": -25.2,
+      "etiquette": "négatif",
+      "relatif_j_pts": -0.172
      }
     ]
    },
    "esg": {
     "progression": {
-     "jours_exploitables": 27,
+     "jours_exploitables": 28,
      "jours_requis": 60,
-     "pourcentage": 45,
+     "pourcentage": 47,
      "date_estimee": "2027-02-10",
      "hypothese": "si chaque séance à venir est exploitable (articles suffisants et relevés complets)"
     },
     "correlation_meme_jour": {
      "disponible": false,
-     "n": 27,
+     "n": 28,
      "statut": "exploratoire"
     },
     "test_decalage_j1": {
      "disponible": false,
-     "n": 26,
+     "n": 28,
      "statut": "exploratoire"
     },
     "comparaison_jours": {
@@ -1184,6 +1214,12 @@
       "solde": 13.2,
       "etiquette": "positif",
       "relatif_j_pts": null
+     },
+     {
+      "seance": "2026-12-22",
+      "solde": 6.6,
+      "etiquette": "neutre",
+      "relatif_j_pts": -0.172
      }
     ]
    }
@@ -1191,24 +1227,24 @@
   "bnp_sri_pab": {
    "marche": {
     "progression": {
-     "jours_exploitables": 27,
+     "jours_exploitables": 28,
      "jours_requis": 60,
-     "pourcentage": 45,
+     "pourcentage": 47,
      "date_estimee": "2027-02-10",
      "hypothese": "si chaque séance à venir est exploitable (articles suffisants et relevés complets)"
     },
     "correlation_meme_jour": {
      "disponible": false,
-     "n": 27,
+     "n": 28,
      "statut": "exploratoire"
     },
     "test_decalage_j1": {
      "disponible": false,
-     "n": 26,
+     "n": 28,
      "statut": "exploratoire"
     },
     "comparaison_jours": {
-     "n_negatifs": 15,
+     "n_negatifs": 16,
      "n_positifs": 0,
      "requis_par_categorie": 15,
      "disponible": false,
@@ -1383,25 +1419,31 @@
       "solde": -9.0,
       "etiquette": "neutre",
       "relatif_j_pts": null
+     },
+     {
+      "seance": "2026-12-22",
+      "solde": -25.2,
+      "etiquette": "négatif",
+      "relatif_j_pts": -1.051
      }
     ]
    },
    "esg": {
     "progression": {
-     "jours_exploitables": 27,
+     "jours_exploitables": 28,
      "jours_requis": 60,
-     "pourcentage": 45,
+     "pourcentage": 47,
      "date_estimee": "2027-02-10",
      "hypothese": "si chaque séance à venir est exploitable (articles suffisants et relevés complets)"
     },
     "correlation_meme_jour": {
      "disponible": false,
-     "n": 27,
+     "n": 28,
      "statut": "exploratoire"
     },
     "test_decalage_j1": {
      "disponible": false,
-     "n": 26,
+     "n": 28,
      "statut": "exploratoire"
     },
     "comparaison_jours": {
@@ -1580,6 +1622,12 @@
       "solde": 13.2,
       "etiquette": "positif",
       "relatif_j_pts": null
+     },
+     {
+      "seance": "2026-12-22",
+      "solde": 6.6,
+      "etiquette": "neutre",
+      "relatif_j_pts": -1.051
      }
     ]
    }
@@ -1588,15 +1636,15 @@
  "validation": {
   "description": "Lien entre le sentiment « marché » du jour et la performance du MSCI World le même jour. Un lien positif indique que l'indicateur capte bien l'humeur du marché. C'est un contrôle de validité, pas une prévision.",
   "progression": {
-   "jours_exploitables": 27,
+   "jours_exploitables": 28,
    "jours_requis": 60,
-   "pourcentage": 45,
+   "pourcentage": 47,
    "date_estimee": "2027-02-10",
    "hypothese": "si chaque séance à venir est exploitable (articles suffisants et relevés complets)"
   },
   "correlation": {
    "disponible": false,
-   "n": 27,
+   "n": 28,
    "statut": "contrôle"
   }
  },
@@ -1614,13 +1662,13 @@
   },
   "resultat": {
    "disponible": false,
-   "n": 26,
+   "n": 28,
    "statut": "principal"
   },
   "progression": {
-   "jours_exploitables": 27,
+   "jours_exploitables": 28,
    "jours_requis": 60,
-   "pourcentage": 45,
+   "pourcentage": 47,
    "date_estimee": "2027-02-10",
    "hypothese": "si chaque séance à venir est exploitable (articles suffisants et relevés complets)"
   }
@@ -1631,7 +1679,7 @@
   "seuil": 0.361,
   "explication": "Sur 30 séances, une corrélation comprise entre −seuil et +seuil peut apparaître par pur hasard (95 % des cas) : la courbe ne dit rien tant qu'elle reste dans cette zone."
  },
- "genere_le_utc": "2026-12-22T12:07:38Z",
+ "genere_le_utc": "2026-12-23T11:50:58Z",
  "parametres": {
   "jours_min": 60,
   "jours_min_par_categorie": 15,

@@ -1,5 +1,5 @@
 {
- "genere_le_utc": "2026-12-22T12:07:35Z",
+ "genere_le_utc": "2026-12-23T11:50:56Z",
  "avertissement_periode": "Ces résultats dépendent fortement de la période observée. De 2023 à 2026, les grandes valeurs technologiques américaines ont porté le marché : un indice qui les sous-pondère a mécaniquement fait moins bien. Sur une autre période (par exemple une baisse de la technologie ou une hausse de l'énergie), le classement peut s'inverser.",
  "compositions": {
   "msci_world": {
@@ -130,92 +130,92 @@
  },
  "effet_sectoriel": {
   "screened": {
-   "debut": "2023-12-18",
-   "fin": "2026-12-17",
-   "nb_seances": 759,
-   "r2_pct": 50.7,
+   "debut": "2023-12-22",
+   "fin": "2026-12-22",
+   "nb_seances": 756,
+   "r2_pct": 50.8,
    "sensibilites": {
     "grandes_tech": 0.035,
     "energie": -0.029
    },
-   "ecart_relatif_pct": 0.51,
-   "ecart_somme_quotidienne_pts": 0.81,
+   "ecart_relatif_pct": 0.4,
+   "ecart_somme_quotidienne_pts": 0.7,
    "contributions_pts": {
-    "grandes_tech": 1.15,
-    "energie": -0.08,
-    "autres_facteurs": -0.25
+    "grandes_tech": 1.2,
+    "energie": -0.2,
+    "autres_facteurs": -0.31
    },
    "parts_de_l_ecart_pct": {
-    "grandes_tech": 141,
-    "energie": -10,
-    "autres_facteurs": -30
+    "grandes_tech": 172,
+    "energie": -28,
+    "autres_facteurs": -44
    }
   },
   "sri": {
-   "debut": "2023-12-18",
-   "fin": "2026-12-17",
-   "nb_seances": 759,
-   "r2_pct": 18.5,
+   "debut": "2023-12-22",
+   "fin": "2026-12-22",
+   "nb_seances": 756,
+   "r2_pct": 19.4,
    "sensibilites": {
-    "grandes_tech": -0.119,
-    "energie": -0.054
+    "grandes_tech": -0.122,
+    "energie": -0.056
    },
-   "ecart_relatif_pct": -10.69,
-   "ecart_somme_quotidienne_pts": -11.08,
+   "ecart_relatif_pct": -11.7,
+   "ecart_somme_quotidienne_pts": -12.24,
    "contributions_pts": {
-    "grandes_tech": -3.93,
-    "energie": -0.16,
-    "autres_facteurs": -6.99
+    "grandes_tech": -4.24,
+    "energie": -0.38,
+    "autres_facteurs": -7.62
    },
    "parts_de_l_ecart_pct": {
     "grandes_tech": 35,
-    "energie": 1,
-    "autres_facteurs": 63
+    "energie": 3,
+    "autres_facteurs": 62
    }
   },
   "paris": {
-   "debut": "2023-12-18",
-   "fin": "2026-12-17",
-   "nb_seances": 759,
+   "debut": "2023-12-22",
+   "fin": "2026-12-22",
+   "nb_seances": 756,
    "r2_pct": 2.7,
    "sensibilites": {
     "grandes_tech": 0.028,
     "energie": -0.033
    },
-   "ecart_relatif_pct": -5.06,
-   "ecart_somme_quotidienne_pts": -4.84,
+   "ecart_relatif_pct": -5.08,
+   "ecart_somme_quotidienne_pts": -4.87,
    "contributions_pts": {
-    "grandes_tech": 0.93,
-    "energie": -0.1,
-    "autres_facteurs": -5.68
+    "grandes_tech": 0.98,
+    "energie": -0.23,
+    "autres_facteurs": -5.63
    },
    "parts_de_l_ecart_pct": {
-    "grandes_tech": -19,
-    "energie": 2,
-    "autres_facteurs": 117
+    "grandes_tech": -20,
+    "energie": 5,
+    "autres_facteurs": 116
    },
    "fiabilite_reduite": "cours quotidiens bruités avant le 2025-08-25 (cotation d'Amsterdam convertie) : mesure peu fiable"
   },
   "bnp_sri_pab": {
-   "debut": "2023-12-18",
-   "fin": "2026-12-17",
-   "nb_seances": 759,
-   "r2_pct": 28.0,
+   "debut": "2023-12-22",
+   "fin": "2026-12-22",
+   "nb_seances": 756,
+   "r2_pct": 28.7,
    "sensibilites": {
-    "grandes_tech": -0.222,
-    "energie": -0.054
+    "grandes_tech": -0.225,
+    "energie": -0.057
    },
-   "ecart_relatif_pct": -13.56,
-   "ecart_somme_quotidienne_pts": -14.66,
+   "ecart_relatif_pct": -14.88,
+   "ecart_somme_quotidienne_pts": -16.22,
    "contributions_pts": {
-    "grandes_tech": -7.31,
-    "energie": -0.16,
-    "autres_facteurs": -7.19
+    "grandes_tech": -7.8,
+    "energie": -0.38,
+    "autres_facteurs": -8.03
    },
    "parts_de_l_ecart_pct": {
-    "grandes_tech": 50,
-    "energie": 1,
-    "autres_facteurs": 49
+    "grandes_tech": 48,
+    "energie": 2,
+    "autres_facteurs": 50
    }
   }
  },
