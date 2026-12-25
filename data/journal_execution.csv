@@ -1259,3 +1259,6 @@
 2026-12-25 11:48:43,sentiment,ok,"journée du 2026-12-23 : marche neutre (solde 5.5, n=145), esg positif (solde 12.9, n=116)"
 2026-12-25 11:48:43,parallele,ok,29 / 60 jours exploitables (estimation : 2027-02-10)
 2026-12-25 11:48:43,synthese,ok,"Humeur du marché : neutre le mercredi 23/12 (solde +6, marge ±14, 145 articles). Sur les 5 dernières journées de bourse : 1 négative, 4 neutres. Actualité ESG : positive le mercredi 23/12 (solde +13, marge ±9, 116 articles). Sur 5 séances, l'ETF World SRI sous-performe le MSCI World de 1,0 point (+4"
+2026-12-25 18:53:54,flux:Guardian Business,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss
+2026-12-25 18:53:54,flux:Guardian Economics,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+2026-12-25 18:54:06,collecte_titres,ok,"95 articles lus, 85 doublons, 10 nouveaux {'marche': 9, 'esg': 1}, 2 flux en panne"
