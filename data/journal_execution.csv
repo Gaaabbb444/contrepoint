@@ -1411,3 +1411,9 @@
 2026-12-30 17:12:27,flux:Guardian Business,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss
 2026-12-30 17:12:27,flux:Guardian Economics,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
 2026-12-30 17:12:48,collecte_titres,ok,"220 articles lus, 120 doublons, 100 nouveaux {'marche': 58, 'esg': 42}, 2 flux en panne"
+2026-12-30 23:51:09,flux:Guardian Business,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss
+2026-12-30 23:51:09,flux:Guardian Economics,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+2026-12-30 23:51:10,flux:Euronews Business,avertissement,flux indisponible : 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=vertical&name=business
+2026-12-30 23:51:18,flux:Google Actualités : ESG investing,avertissement,flux indisponible : 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=ESG+investing+when:1d&hl=en-US&gl=US&ceid=US:en
+2026-12-30 23:51:18,flux:Google Actualités : sustainable finance,avertissement,flux indisponible : 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22sustainable+finance%22+when:1d&hl=en-US&gl=US&ceid=US:en
+2026-12-30 23:51:22,collecte_titres,ok,"172 articles lus, 142 doublons, 30 nouveaux {'marche': 26, 'esg': 4}, 5 flux en panne"
