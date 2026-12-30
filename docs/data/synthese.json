@@ -1,53 +1,53 @@
 {
- "genere_le_utc": "2026-12-29T13:06:25Z",
+ "genere_le_utc": "2026-12-30T12:18:24Z",
  "methode": "Phrases générées par des règles fixes (aucune intelligence artificielle) : voir pipeline/synthese.py.",
  "defaut": "sri",
  "par_etf": {
   "screened": [
-   "Humeur du marché : négative le lundi 28/12 (solde −21, marge ±8, 324 articles).",
+   "Humeur du marché : neutre le mardi 29/12 (solde −9, marge ±16, 100 articles) — journée partiellement relevée.",
    "Sur les 5 dernières journées de bourse : 2 négatives, 3 neutres.",
-   "Actualité ESG : neutre le lundi 28/12 (solde +6, marge ±8, 179 articles).",
-   "Sur 5 séances, l'ETF World Screened sous-performe le MSCI World de 0,1 point (+3,5 % contre +3,6 %) ; sur un an, l'écart est de −1,1 point.",
-   "Test principal (sentiment du marché du jour et performance relative de l'ETF World SRI le lendemain) : pas encore interprétable (31 / 60 jours de bourse exploitables ; résultats attendus vers le 09/02/2027)."
+   "Actualité ESG : positive le mardi 29/12 (solde +11, marge ±6, 107 articles) — journée partiellement relevée.",
+   "Sur 5 séances, l'ETF World Screened sous-performe le MSCI World de 0,1 point (+1,8 % contre +1,9 %) ; sur un an, l'écart est de −1,1 point.",
+   "Test principal (sentiment du marché du jour et performance relative de l'ETF World SRI le lendemain) : pas encore interprétable (31 / 60 jours de bourse exploitables ; résultats attendus vers le 10/02/2027)."
   ],
   "sri": [
-   "Humeur du marché : négative le lundi 28/12 (solde −21, marge ±8, 324 articles).",
+   "Humeur du marché : neutre le mardi 29/12 (solde −9, marge ±16, 100 articles) — journée partiellement relevée.",
    "Sur les 5 dernières journées de bourse : 2 négatives, 3 neutres.",
-   "Actualité ESG : neutre le lundi 28/12 (solde +6, marge ±8, 179 articles).",
-   "Sur 5 séances, l'ETF World SRI sous-performe le MSCI World de 0,9 point (+2,7 % contre +3,6 %) ; sur un an, l'écart est de −0,7 point.",
-   "Test principal (sentiment du marché du jour et performance relative de l'ETF World SRI le lendemain) : pas encore interprétable (31 / 60 jours de bourse exploitables ; résultats attendus vers le 09/02/2027)."
+   "Actualité ESG : positive le mardi 29/12 (solde +11, marge ±6, 107 articles) — journée partiellement relevée.",
+   "Sur 5 séances, l'ETF World SRI sous-performe le MSCI World de 0,9 point (+1,0 % contre +1,9 %) ; sur un an, l'écart est de −0,8 point.",
+   "Test principal (sentiment du marché du jour et performance relative de l'ETF World SRI le lendemain) : pas encore interprétable (31 / 60 jours de bourse exploitables ; résultats attendus vers le 10/02/2027)."
   ],
   "paris": [
-   "Humeur du marché : négative le lundi 28/12 (solde −21, marge ±8, 324 articles).",
+   "Humeur du marché : neutre le mardi 29/12 (solde −9, marge ±16, 100 articles) — journée partiellement relevée.",
    "Sur les 5 dernières journées de bourse : 2 négatives, 3 neutres.",
-   "Actualité ESG : neutre le lundi 28/12 (solde +6, marge ±8, 179 articles).",
-   "Sur 5 séances, l'ETF World Paris-Aligned sous-performe le MSCI World de 0,1 point (+3,5 % contre +3,6 %) ; sur un an, l'écart est de −3,6 points.",
-   "Test principal (sentiment du marché du jour et performance relative de l'ETF World SRI le lendemain) : pas encore interprétable (31 / 60 jours de bourse exploitables ; résultats attendus vers le 09/02/2027)."
+   "Actualité ESG : positive le mardi 29/12 (solde +11, marge ±6, 107 articles) — journée partiellement relevée.",
+   "Sur 5 séances, l'ETF World Paris-Aligned sous-performe le MSCI World de 0,2 point (+1,7 % contre +1,9 %) ; sur un an, l'écart est de −3,7 points.",
+   "Test principal (sentiment du marché du jour et performance relative de l'ETF World SRI le lendemain) : pas encore interprétable (31 / 60 jours de bourse exploitables ; résultats attendus vers le 10/02/2027)."
   ],
   "bnp_sri_pab": [
-   "Humeur du marché : négative le lundi 28/12 (solde −21, marge ±8, 324 articles).",
+   "Humeur du marché : neutre le mardi 29/12 (solde −9, marge ±16, 100 articles) — journée partiellement relevée.",
    "Sur les 5 dernières journées de bourse : 2 négatives, 3 neutres.",
-   "Actualité ESG : neutre le lundi 28/12 (solde +6, marge ±8, 179 articles).",
-   "Sur 5 séances, l'ETF BNP Easy SRI PAB sous-performe le MSCI World de 1,1 point (+2,5 % contre +3,6 %) ; sur un an, l'écart est de +0,1 point.",
-   "Test principal (sentiment du marché du jour et performance relative de l'ETF World SRI le lendemain) : pas encore interprétable (31 / 60 jours de bourse exploitables ; résultats attendus vers le 09/02/2027)."
+   "Actualité ESG : positive le mardi 29/12 (solde +11, marge ±6, 107 articles) — journée partiellement relevée.",
+   "Sur 5 séances, l'ETF BNP Easy SRI PAB sous-performe le MSCI World de 1,1 point (+0,8 % contre +1,9 %) ; sur un an, l'écart est de −0,1 point.",
+   "Test principal (sentiment du marché du jour et performance relative de l'ETF World SRI le lendemain) : pas encore interprétable (31 / 60 jours de bourse exploitables ; résultats attendus vers le 10/02/2027)."
   ]
  },
  "essentiel_par_etf": {
   "screened": [
-   "Humeur du marché : négative le lundi 28/12 (solde −21, marge ±8, 324 articles).",
-   "Sur 5 séances, l'ETF World Screened sous-performe le MSCI World de 0,1 point (+3,5 % contre +3,6 %) ; sur un an, l'écart est de −1,1 point."
+   "Humeur du marché : neutre le mardi 29/12 (solde −9, marge ±16, 100 articles) — journée partiellement relevée.",
+   "Sur 5 séances, l'ETF World Screened sous-performe le MSCI World de 0,1 point (+1,8 % contre +1,9 %) ; sur un an, l'écart est de −1,1 point."
   ],
   "sri": [
-   "Humeur du marché : négative le lundi 28/12 (solde −21, marge ±8, 324 articles).",
-   "Sur 5 séances, l'ETF World SRI sous-performe le MSCI World de 0,9 point (+2,7 % contre +3,6 %) ; sur un an, l'écart est de −0,7 point."
+   "Humeur du marché : neutre le mardi 29/12 (solde −9, marge ±16, 100 articles) — journée partiellement relevée.",
+   "Sur 5 séances, l'ETF World SRI sous-performe le MSCI World de 0,9 point (+1,0 % contre +1,9 %) ; sur un an, l'écart est de −0,8 point."
   ],
   "paris": [
-   "Humeur du marché : négative le lundi 28/12 (solde −21, marge ±8, 324 articles).",
-   "Sur 5 séances, l'ETF World Paris-Aligned sous-performe le MSCI World de 0,1 point (+3,5 % contre +3,6 %) ; sur un an, l'écart est de −3,6 points."
+   "Humeur du marché : neutre le mardi 29/12 (solde −9, marge ±16, 100 articles) — journée partiellement relevée.",
+   "Sur 5 séances, l'ETF World Paris-Aligned sous-performe le MSCI World de 0,2 point (+1,7 % contre +1,9 %) ; sur un an, l'écart est de −3,7 points."
   ],
   "bnp_sri_pab": [
-   "Humeur du marché : négative le lundi 28/12 (solde −21, marge ±8, 324 articles).",
-   "Sur 5 séances, l'ETF BNP Easy SRI PAB sous-performe le MSCI World de 1,1 point (+2,5 % contre +3,6 %) ; sur un an, l'écart est de +0,1 point."
+   "Humeur du marché : neutre le mardi 29/12 (solde −9, marge ±16, 100 articles) — journée partiellement relevée.",
+   "Sur 5 séances, l'ETF BNP Easy SRI PAB sous-performe le MSCI World de 1,1 point (+0,8 % contre +1,9 %) ; sur un an, l'écart est de −0,1 point."
   ]
  }
 }

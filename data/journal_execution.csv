@@ -1391,3 +1391,20 @@
 2026-12-30 06:55:25,flux:Guardian Business,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss
 2026-12-30 06:55:25,flux:Guardian Economics,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
 2026-12-30 06:55:32,collecte_titres,ok,"205 articles lus, 153 doublons, 52 nouveaux {'marche': 36, 'esg': 16}, 2 flux en panne"
+2026-12-30 12:18:21,prix:EUNL.DE,avertissement,clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)
+2026-12-30 12:18:21,prix:SNAW.DE,avertissement,clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)
+2026-12-30 12:18:21,prix:2B7K.DE,avertissement,clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)
+2026-12-30 12:18:21,prix:WPAB.DE,avertissement,clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)
+2026-12-30 12:18:21,prix:WPAB.AS,avertissement,clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)
+2026-12-30 12:18:21,prix:EMWE.PA,avertissement,clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)
+2026-12-30 12:18:21,performance,ok,"5 ETF, séance du 2026-12-29, 1449 séances communes"
+2026-12-30 12:18:21,secteurs:msci_world,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/251882/ishares-core-msci-world-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2026-12-30 12:18:21,secteurs:screened,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/305419/ishares-msci-world-screened-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2026-12-30 12:18:22,secteurs:sri,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/290846/ishares-msci-world-sri-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2026-12-30 12:18:22,secteurs:paris,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/318383/ishares-msci-world-paris-aligned-climate-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2026-12-30 12:18:24,secteurs,ok,"4 compositions, 4 mesures d'effet sectoriel"
+2026-12-30 12:18:24,sentiment,avertissement,Bloomberg pèse 39.8 % du groupe marche sur 20 séances (plafond de 25 % dépassé)
+2026-12-30 12:18:24,sentiment,avertissement,ESG News pèse 35.9 % du groupe esg sur 20 séances (plafond de 25 % dépassé)
+2026-12-30 12:18:24,sentiment,ok,"journée du 2026-12-29 : marche neutre (solde -9.0, n=100), esg positif (solde 11.2, n=107)"
+2026-12-30 12:18:24,parallele,ok,31 / 60 jours exploitables (estimation : 2027-02-10)
+2026-12-30 12:18:24,synthese,ok,"Humeur du marché : neutre le mardi 29/12 (solde −9, marge ±16, 100 articles) — journée partiellement relevée. Sur les 5 dernières journées de bourse : 2 négatives, 3 neutres. Actualité ESG : positive le mardi 29/12 (solde +11, marge ±6, 107 articles) — journée partiellement relevée. Sur 5 séances, l"

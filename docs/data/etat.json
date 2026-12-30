@@ -1,98 +1,110 @@
 {
- "derniere_execution_utc": "2026-12-29T13:06:25Z",
+ "derniere_execution_utc": "2026-12-30T12:18:24Z",
  "donnees": {
-  "performance_derniere_seance": "2026-12-28",
+  "performance_derniere_seance": "2026-12-29",
   "performance_provisoire": false,
-  "sentiment_derniere_journee": "2026-12-28"
+  "sentiment_derniere_journee": "2026-12-29"
  },
  "etapes": {
   "performance": {
    "statut": "ok",
-   "message": "5 ETF, séance du 2026-12-28, 1448 séances communes",
-   "derniere_reussite_utc": "2026-12-29T13:06:25Z"
+   "message": "5 ETF, séance du 2026-12-29, 1449 séances communes",
+   "derniere_reussite_utc": "2026-12-30T12:18:24Z"
   },
   "secteurs": {
    "statut": "ok",
    "message": "4 compositions, 4 mesures d'effet sectoriel",
-   "derniere_reussite_utc": "2026-12-29T13:06:25Z"
+   "derniere_reussite_utc": "2026-12-30T12:18:24Z"
   },
   "sentiment": {
    "statut": "ok",
-   "message": "journée du 2026-12-28 : marche négatif (solde -21.3, n=324), esg neutre (solde 6.1, n=179)",
-   "derniere_reussite_utc": "2026-12-29T13:06:25Z"
+   "message": "journée du 2026-12-29 : marche neutre (solde -9.0, n=100), esg positif (solde 11.2, n=107)",
+   "derniere_reussite_utc": "2026-12-30T12:18:24Z"
   },
   "parallele": {
    "statut": "ok",
-   "message": "31 / 60 jours exploitables (estimation : 2027-02-09)",
-   "derniere_reussite_utc": "2026-12-29T13:06:25Z"
+   "message": "31 / 60 jours exploitables (estimation : 2027-02-10)",
+   "derniere_reussite_utc": "2026-12-30T12:18:24Z"
   },
   "synthese": {
    "statut": "ok",
-   "message": "Humeur du marché : négative le lundi 28/12 (solde −21, marge ±8, 324 articles). Sur les 5 dernières journées de bourse : 2 négatives, 3 neutres. Actualité ESG : neutre le lundi 28/12 (solde +6, marge ±8, 179 articles). Sur 5 séances, l'ETF World SRI sous-performe le MSCI World de 0,9 point (+2,7 % c",
-   "derniere_reussite_utc": "2026-12-29T13:06:25Z"
+   "message": "Humeur du marché : neutre le mardi 29/12 (solde −9, marge ±16, 100 articles) — journée partiellement relevée. Sur les 5 dernières journées de bourse : 2 négatives, 3 neutres. Actualité ESG : positive le mardi 29/12 (solde +11, marge ±6, 107 articles) — journée partiellement relevée. Sur 5 séances, l",
+   "derniere_reussite_utc": "2026-12-30T12:18:24Z"
   }
  },
  "tout_va_bien": true,
  "alertes_24h": [
   {
-   "horodatage_utc": "2026-12-29 13:06:22",
+   "horodatage_utc": "2026-12-30 12:18:21",
    "etape": "prix:EUNL.DE",
    "statut": "avertissement",
    "message": "clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)"
   },
   {
-   "horodatage_utc": "2026-12-29 13:06:22",
+   "horodatage_utc": "2026-12-30 12:18:21",
    "etape": "prix:SNAW.DE",
    "statut": "avertissement",
    "message": "clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)"
   },
   {
-   "horodatage_utc": "2026-12-29 13:06:22",
+   "horodatage_utc": "2026-12-30 12:18:21",
    "etape": "prix:2B7K.DE",
    "statut": "avertissement",
    "message": "clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)"
   },
   {
-   "horodatage_utc": "2026-12-29 13:06:22",
+   "horodatage_utc": "2026-12-30 12:18:21",
    "etape": "prix:WPAB.DE",
    "statut": "avertissement",
    "message": "clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)"
   },
   {
-   "horodatage_utc": "2026-12-29 13:06:22",
+   "horodatage_utc": "2026-12-30 12:18:21",
    "etape": "prix:WPAB.AS",
    "statut": "avertissement",
    "message": "clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)"
   },
   {
-   "horodatage_utc": "2026-12-29 13:06:22",
+   "horodatage_utc": "2026-12-30 12:18:21",
    "etape": "prix:EMWE.PA",
    "statut": "avertissement",
    "message": "clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)"
   },
   {
-   "horodatage_utc": "2026-12-29 13:06:23",
+   "horodatage_utc": "2026-12-30 12:18:21",
    "etape": "secteurs:msci_world",
    "statut": "avertissement",
    "message": "composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/251882/ishares-core-msci-world-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe"
   },
   {
-   "horodatage_utc": "2026-12-29 13:06:23",
+   "horodatage_utc": "2026-12-30 12:18:21",
    "etape": "secteurs:screened",
    "statut": "avertissement",
    "message": "composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/305419/ishares-msci-world-screened-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe"
   },
   {
-   "horodatage_utc": "2026-12-29 13:06:23",
+   "horodatage_utc": "2026-12-30 12:18:22",
    "etape": "secteurs:sri",
    "statut": "avertissement",
    "message": "composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/290846/ishares-msci-world-sri-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe"
   },
   {
-   "horodatage_utc": "2026-12-29 13:06:23",
+   "horodatage_utc": "2026-12-30 12:18:22",
    "etape": "secteurs:paris",
    "statut": "avertissement",
    "message": "composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/318383/ishares-msci-world-paris-aligned-climate-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe"
+  },
+  {
+   "horodatage_utc": "2026-12-30 12:18:24",
+   "etape": "sentiment",
+   "statut": "avertissement",
+   "message": "Bloomberg pèse 39.8 % du groupe marche sur 20 séances (plafond de 25 % dépassé)"
+  },
+  {
+   "horodatage_utc": "2026-12-30 12:18:24",
+   "etape": "sentiment",
+   "statut": "avertissement",
+   "message": "ESG News pèse 35.9 % du groupe esg sur 20 séances (plafond de 25 % dépassé)"
   },
   {
    "horodatage_utc": "2026-12-29 13:06:25",
@@ -107,55 +119,19 @@
    "message": "ESG News pèse 33.2 % du groupe esg sur 20 séances (plafond de 25 % dépassé)"
   },
   {
-   "horodatage_utc": "2026-12-28 13:43:01",
-   "etape": "fraicheur:msci_world",
-   "statut": "avertissement",
-   "message": "dernier cours au 2026-12-23 contre 2026-12-24 pour les autres"
-  },
-  {
-   "horodatage_utc": "2026-12-28 13:43:01",
-   "etape": "fraicheur:screened",
-   "statut": "avertissement",
-   "message": "dernier cours au 2026-12-23 contre 2026-12-24 pour les autres"
-  },
-  {
-   "horodatage_utc": "2026-12-28 13:43:01",
-   "etape": "fraicheur:sri",
-   "statut": "avertissement",
-   "message": "dernier cours au 2026-12-23 contre 2026-12-24 pour les autres"
-  },
-  {
-   "horodatage_utc": "2026-12-28 13:43:01",
-   "etape": "fraicheur:paris",
-   "statut": "avertissement",
-   "message": "dernier cours au 2026-12-23 contre 2026-12-24 pour les autres"
-  },
-  {
-   "horodatage_utc": "2026-12-28 13:43:04",
-   "etape": "sentiment",
-   "statut": "avertissement",
-   "message": "Bloomberg pèse 39.3 % du groupe marche sur 20 séances (plafond de 25 % dépassé)"
-  },
-  {
-   "horodatage_utc": "2026-12-28 13:43:04",
-   "etape": "sentiment",
-   "statut": "avertissement",
-   "message": "ESG News pèse 29.2 % du groupe esg sur 20 séances (plafond de 25 % dépassé)"
-  },
-  {
-   "horodatage_utc": "2026-12-28 22:48:50",
+   "horodatage_utc": "2026-12-29 17:27:31",
    "etape": "flux:Guardian Business",
    "statut": "avertissement",
    "message": "flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
   },
   {
-   "horodatage_utc": "2026-12-28 22:48:50",
+   "horodatage_utc": "2026-12-29 17:27:31",
    "etape": "flux:Guardian Economics",
    "statut": "avertissement",
    "message": "flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss"
   },
   {
-   "horodatage_utc": "2026-12-28 22:48:51",
+   "horodatage_utc": "2026-12-29 23:49:18",
    "etape": "flux:Euronews Business",
    "statut": "avertissement",
    "message": "flux indisponible : 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=vertical&name=business"
