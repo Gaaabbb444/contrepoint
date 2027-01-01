@@ -1452,3 +1452,24 @@
 2027-01-01 07:21:32,flux:Guardian Economics,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
 2027-01-01 07:21:33,flux:Euronews Business,avertissement,flux indisponible : 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=vertical&name=business
 2027-01-01 07:21:45,collecte_titres,ok,"167 articles lus, 131 doublons, 36 nouveaux {'marche': 23, 'esg': 13}, 3 flux en panne"
+2027-01-01 13:13:24,prix:EUNL.DE,avertissement,clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)
+2027-01-01 13:13:24,prix:SNAW.DE,avertissement,clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)
+2027-01-01 13:13:24,prix:2B7K.DE,avertissement,clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)
+2027-01-01 13:13:24,prix:WPAB.DE,avertissement,clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)
+2027-01-01 13:13:24,prix:WPAB.AS,avertissement,clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)
+2027-01-01 13:13:24,prix:EMWE.PA,avertissement,clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)
+2027-01-01 13:13:24,fraicheur:msci_world,avertissement,dernier cours au 2026-12-30 contre 2026-12-31 pour les autres
+2027-01-01 13:13:24,fraicheur:screened,avertissement,dernier cours au 2026-12-30 contre 2026-12-31 pour les autres
+2027-01-01 13:13:24,fraicheur:sri,avertissement,dernier cours au 2026-12-30 contre 2026-12-31 pour les autres
+2027-01-01 13:13:24,fraicheur:paris,avertissement,dernier cours au 2026-12-30 contre 2026-12-31 pour les autres
+2027-01-01 13:13:24,performance,ok,"5 ETF, séance du 2026-12-30, 1450 séances communes"
+2027-01-01 13:13:25,secteurs:msci_world,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/251882/ishares-core-msci-world-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2027-01-01 13:13:25,secteurs:screened,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/305419/ishares-msci-world-screened-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2027-01-01 13:13:25,secteurs:sri,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/290846/ishares-msci-world-sri-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2027-01-01 13:13:25,secteurs:paris,avertissement,composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/318383/ishares-msci-world-paris-aligned-climate-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe
+2027-01-01 13:13:26,secteurs,ok,"4 compositions, 4 mesures d'effet sectoriel"
+2027-01-01 13:13:27,sentiment,avertissement,Bloomberg pèse 39.4 % du groupe marche sur 20 séances (plafond de 25 % dépassé)
+2027-01-01 13:13:27,sentiment,avertissement,ESG News pèse 39.0 % du groupe esg sur 20 séances (plafond de 25 % dépassé)
+2027-01-01 13:13:27,sentiment,ok,"journée du 2026-12-30 : marche négatif (solde -26.9, n=78), esg positif (solde 16.4, n=61)"
+2027-01-01 13:13:27,parallele,ok,32 / 60 jours exploitables (estimation : 2027-02-10)
+2027-01-01 13:13:27,synthese,ok,"Humeur du marché : négative le mercredi 30/12 (solde −27, marge ±18, 78 articles). Sur les 5 dernières journées de bourse : 3 négatives, 2 neutres. Actualité ESG : positive le mercredi 30/12 (solde +16, marge ±13, 61 articles). Sur 5 séances, l'ETF World SRI fait jeu égal avec le MSCI World (+2,1 % "

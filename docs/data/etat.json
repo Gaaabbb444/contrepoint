@@ -1,5 +1,5 @@
 {
- "derniere_execution_utc": "2026-12-31T12:44:28Z",
+ "derniere_execution_utc": "2027-01-01T13:13:27Z",
  "donnees": {
   "performance_derniere_seance": "2026-12-30",
   "performance_provisoire": false,
@@ -9,132 +9,156 @@
   "performance": {
    "statut": "ok",
    "message": "5 ETF, séance du 2026-12-30, 1450 séances communes",
-   "derniere_reussite_utc": "2026-12-31T12:44:28Z"
+   "derniere_reussite_utc": "2027-01-01T13:13:27Z"
   },
   "secteurs": {
    "statut": "ok",
    "message": "4 compositions, 4 mesures d'effet sectoriel",
-   "derniere_reussite_utc": "2026-12-31T12:44:28Z"
+   "derniere_reussite_utc": "2027-01-01T13:13:27Z"
   },
   "sentiment": {
    "statut": "ok",
    "message": "journée du 2026-12-30 : marche négatif (solde -26.9, n=78), esg positif (solde 16.4, n=61)",
-   "derniere_reussite_utc": "2026-12-31T12:44:28Z"
+   "derniere_reussite_utc": "2027-01-01T13:13:27Z"
   },
   "parallele": {
    "statut": "ok",
    "message": "32 / 60 jours exploitables (estimation : 2027-02-10)",
-   "derniere_reussite_utc": "2026-12-31T12:44:28Z"
+   "derniere_reussite_utc": "2027-01-01T13:13:27Z"
   },
   "synthese": {
    "statut": "ok",
    "message": "Humeur du marché : négative le mercredi 30/12 (solde −27, marge ±18, 78 articles). Sur les 5 dernières journées de bourse : 3 négatives, 2 neutres. Actualité ESG : positive le mercredi 30/12 (solde +16, marge ±13, 61 articles). Sur 5 séances, l'ETF World SRI fait jeu égal avec le MSCI World (+2,1 % ",
-   "derniere_reussite_utc": "2026-12-31T12:44:28Z"
+   "derniere_reussite_utc": "2027-01-01T13:13:27Z"
   }
  },
  "tout_va_bien": true,
  "alertes_24h": [
   {
-   "horodatage_utc": "2026-12-31 12:44:25",
+   "horodatage_utc": "2027-01-01 13:13:24",
    "etape": "prix:EUNL.DE",
    "statut": "avertissement",
    "message": "clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)"
   },
   {
-   "horodatage_utc": "2026-12-31 12:44:25",
+   "horodatage_utc": "2027-01-01 13:13:24",
    "etape": "prix:SNAW.DE",
    "statut": "avertissement",
    "message": "clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)"
   },
   {
-   "horodatage_utc": "2026-12-31 12:44:25",
+   "horodatage_utc": "2027-01-01 13:13:24",
    "etape": "prix:2B7K.DE",
    "statut": "avertissement",
    "message": "clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)"
   },
   {
-   "horodatage_utc": "2026-12-31 12:44:25",
+   "horodatage_utc": "2027-01-01 13:13:24",
    "etape": "prix:WPAB.DE",
    "statut": "avertissement",
    "message": "clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)"
   },
   {
-   "horodatage_utc": "2026-12-31 12:44:25",
+   "horodatage_utc": "2027-01-01 13:13:24",
    "etape": "prix:WPAB.AS",
    "statut": "avertissement",
    "message": "clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)"
   },
   {
-   "horodatage_utc": "2026-12-31 12:44:25",
+   "horodatage_utc": "2027-01-01 13:13:24",
    "etape": "prix:EMWE.PA",
    "statut": "avertissement",
    "message": "clôture officielle du 2026-12-18 toujours absente chez Yahoo (valeur provisoire conservée)"
   },
   {
-   "horodatage_utc": "2026-12-31 12:44:25",
+   "horodatage_utc": "2027-01-01 13:13:24",
+   "etape": "fraicheur:msci_world",
+   "statut": "avertissement",
+   "message": "dernier cours au 2026-12-30 contre 2026-12-31 pour les autres"
+  },
+  {
+   "horodatage_utc": "2027-01-01 13:13:24",
+   "etape": "fraicheur:screened",
+   "statut": "avertissement",
+   "message": "dernier cours au 2026-12-30 contre 2026-12-31 pour les autres"
+  },
+  {
+   "horodatage_utc": "2027-01-01 13:13:24",
+   "etape": "fraicheur:sri",
+   "statut": "avertissement",
+   "message": "dernier cours au 2026-12-30 contre 2026-12-31 pour les autres"
+  },
+  {
+   "horodatage_utc": "2027-01-01 13:13:24",
+   "etape": "fraicheur:paris",
+   "statut": "avertissement",
+   "message": "dernier cours au 2026-12-30 contre 2026-12-31 pour les autres"
+  },
+  {
+   "horodatage_utc": "2027-01-01 13:13:25",
    "etape": "secteurs:msci_world",
    "statut": "avertissement",
    "message": "composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/251882/ishares-core-msci-world-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe"
   },
   {
-   "horodatage_utc": "2026-12-31 12:44:25",
+   "horodatage_utc": "2027-01-01 13:13:25",
    "etape": "secteurs:screened",
    "statut": "avertissement",
    "message": "composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/305419/ishares-msci-world-screened-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe"
   },
   {
-   "horodatage_utc": "2026-12-31 12:44:26",
+   "horodatage_utc": "2027-01-01 13:13:25",
    "etape": "secteurs:sri",
    "statut": "avertissement",
    "message": "composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/290846/ishares-msci-world-sri-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe"
   },
   {
-   "horodatage_utc": "2026-12-31 12:44:26",
+   "horodatage_utc": "2027-01-01 13:13:25",
    "etape": "secteurs:paris",
    "statut": "avertissement",
    "message": "composition non mise à jour (400 Client Error: Bad Request for url: https://www.ishares.com/uk/individual/en/products/318383/ishares-msci-world-paris-aligned-climate-ucits-etf/latest-holdings.csv) ; ancienne version conservée si elle existe"
   },
   {
-   "horodatage_utc": "2026-12-31 12:44:28",
+   "horodatage_utc": "2027-01-01 13:13:27",
    "etape": "sentiment",
    "statut": "avertissement",
    "message": "Bloomberg pèse 39.4 % du groupe marche sur 20 séances (plafond de 25 % dépassé)"
   },
   {
-   "horodatage_utc": "2026-12-31 12:44:28",
+   "horodatage_utc": "2027-01-01 13:13:27",
    "etape": "sentiment",
    "statut": "avertissement",
    "message": "ESG News pèse 39.0 % du groupe esg sur 20 séances (plafond de 25 % dépassé)"
   },
   {
-   "horodatage_utc": "2026-12-30 17:12:27",
+   "horodatage_utc": "2026-12-31 17:25:02",
    "etape": "flux:Guardian Business",
    "statut": "avertissement",
    "message": "flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
   },
   {
-   "horodatage_utc": "2026-12-30 17:12:27",
+   "horodatage_utc": "2026-12-31 17:25:02",
    "etape": "flux:Guardian Economics",
    "statut": "avertissement",
    "message": "flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss"
   },
   {
-   "horodatage_utc": "2026-12-30 23:51:10",
+   "horodatage_utc": "2026-12-31 17:25:02",
    "etape": "flux:Euronews Business",
    "statut": "avertissement",
    "message": "flux indisponible : 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=vertical&name=business"
   },
   {
-   "horodatage_utc": "2026-12-30 23:51:18",
+   "horodatage_utc": "2026-12-31 17:25:13",
    "etape": "flux:Google Actualités : ESG investing",
    "statut": "avertissement",
-   "message": "flux indisponible : 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=ESG+investing+when:1d&hl=en-US&gl=US&ceid=US:en"
+   "message": "flux indisponible : 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=ESG+investing+when:1d&hl=en-US&gl=US&ceid=US:en"
   },
   {
-   "horodatage_utc": "2026-12-30 23:51:18",
+   "horodatage_utc": "2026-12-31 17:25:21",
    "etape": "flux:Google Actualités : sustainable finance",
    "statut": "avertissement",
-   "message": "flux indisponible : 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22sustainable+finance%22+when:1d&hl=en-US&gl=US&ceid=US:en"
+   "message": "flux indisponible : 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22sustainable+finance%22+when:1d&hl=en-US&gl=US&ceid=US:en"
   }
  ],
  "credits": [
