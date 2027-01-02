@@ -1505,3 +1505,7 @@
 2027-01-02 11:46:39,sentiment,ok,"journée du 2026-12-30 : marche négatif (solde -26.9, n=78), esg positif (solde 16.4, n=61)"
 2027-01-02 11:46:39,parallele,ok,32 / 60 jours exploitables (estimation : 2027-02-10)
 2027-01-02 11:46:39,synthese,ok,"Humeur du marché : négative le mercredi 30/12 (solde −27, marge ±18, 78 articles). Sur les 5 dernières journées de bourse : 3 négatives, 2 neutres. Actualité ESG : positive le mercredi 30/12 (solde +16, marge ±13, 61 articles). Sur 5 séances, l'ETF World SRI fait jeu égal avec le MSCI World (+2,1 % "
+2027-01-02 16:28:46,flux:Guardian Business,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss
+2027-01-02 16:28:46,flux:Guardian Economics,avertissement,flux indisponible : 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+2027-01-02 16:28:47,flux:Euronews Business,avertissement,flux indisponible : 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=vertical&name=business
+2027-01-02 16:28:58,collecte_titres,ok,"75 articles lus, 39 doublons, 36 nouveaux {'marche': 28, 'esg': 8}, 3 flux en panne"
